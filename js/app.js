@@ -1824,12 +1824,23 @@
   var NAV = [], navReplay = false, navTiefe = 0, NAV_CAP = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
   function navSnap() { return { rz: rueckZiel, gz: gewZiel, sz: startZiel, sf: SW_FACH, sl: SW_LABEL, sc: SW_CUR, fl: Object.assign({}, FL) }; }
   function navHerstellen(x) { rueckZiel = x.rz; gewZiel = x.gz; startZiel = x.sz; SW_FACH = x.sf; SW_LABEL = x.sl; SW_CUR = x.sc; Object.assign(FL, x.fl); }
+  function webPfad(e) {
+    try {
+      var g = e.g, a = e.a || [];
+      if (g === "zeigeHoersaal") return "/app/fach/" + a[0];
+      if (g === "schritt") return "/app/fach/" + a[0].id + "/" + a[1].id;
+      if (g === "zeigeKarte") return "/app/karte";
+      if (g === "zeigeAuswertung") return "/app/orbit";
+      if (g === "wischen") return "/app/wischen";
+      return "/app/" + g.replace(/^zeige/, "").toLowerCase();
+    } catch (x) { return "/app/"; }
+  }
   function navMerken(e) {
     var k = -1; NAV.forEach(function (x, j) { if (k < 0 && x.g === e.g) k = j; });
     if (e.tab) NAV = e.g === "zeigeKarte" ? [] : [{ g: "zeigeKarte", fn: zeigeKarte, a: [], s: navSnap(), tab: true }];
     else if (k >= 0) NAV.length = k;
     NAV.push(e);
-    if (!NAV_CAP && window.history && history.pushState) { try { history.pushState({ n: NAV.length }, ""); } catch (x) {} }
+    if (!NAV_CAP && window.history && history.pushState) { try { history.pushState({ n: NAV.length }, "", webPfad(e)); } catch (x) {} }
   }
   function navHuelle(name, fn, gruppe, tab) {
     return function () {
