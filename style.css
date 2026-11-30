@@ -327,10 +327,10 @@ body.mit-testband #toast { bottom: 76px; }
 .planeten .sonne-t { font-size: 12px; font-weight: 800; fill: #1c2233; }
 .planeten .planet { cursor: pointer; }
 .planeten .planet text { font-size: 13px; font-weight: 600; fill: var(--tx); }
-.planeten .planet.unsicher circle { stroke: var(--tx2); stroke-width: 2; stroke-dasharray: 3 2; fill-opacity: .7; }
-.planeten .planet.unsicher circle[fill="transparent"] { stroke: none; }   /* nur ein gepunkteter Rahmen: der unsichtbare Tipp-Kreis bekommt keinen */
+.planeten .planet.unsicher > circle { stroke: var(--tx2); stroke-width: 2; stroke-dasharray: 3 2; fill-opacity: .7; }
+.planeten .planet.unsicher > circle[fill="transparent"] { stroke: none; }   /* nur ein gepunkteter Rahmen: der unsichtbare Tipp-Kreis bekommt keinen */
 .planeten .planet:focus-visible { outline: none; }
-.planeten .planet:focus-visible circle { stroke: var(--ak); stroke-width: 3; }
+.planeten .planet:focus-visible > circle { stroke: var(--ak); stroke-width: 3; }
 .ansicht-schalter .knopf { padding: 8px 4px; font-size: .82rem; }
 .wolke-wort { max-width: 100%; overflow-wrap: anywhere; }
 .ausw-wolke { overflow: hidden; }
@@ -637,8 +637,8 @@ body.mit-reiter.mit-testband #toast { bottom: calc(var(--tb, 54px) + 88px); }
 .himmel .planeten .bahn { stroke: rgba(255, 255, 255, .24); }
 .himmel .planeten .sonne { fill: #f0a81c; filter: drop-shadow(0 0 12px rgba(240, 168, 28, .85)); }
 .himmel .planeten .plabel { fill: #fff; stroke: var(--nacht); }
-.himmel .planeten .planet.unsicher circle { stroke: #fff; }
-.himmel .planeten .planet.unsicher circle[fill="transparent"] { stroke: none; }
+.himmel .planeten .planet.unsicher > circle { stroke: #fff; }
+.himmel .planeten .planet.unsicher > circle[fill="transparent"] { stroke: none; }
 .himmel .tipp, .himmel .lead { color: #c9cfe4; }
 .himmel .tipp { text-align: center; margin: 0; }
 .zug { position: relative; background: var(--bg); border-radius: 22px 22px 0 0; margin-top: -20px; padding: 10px 16px 16px; }

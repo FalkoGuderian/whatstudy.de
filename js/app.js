@@ -418,8 +418,8 @@
   function icSvg(inner, px) { return '<svg viewBox="0 0 24 24" width="' + px + '" height="' + px + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>'; }
   function symbolBox(f) {   /* alle Fachsymbole gleich groß, gleicher Abstand; Kreuz als Vektor, damit keine Emoji-Schrift greift */
     var d = el("div", { "class": "sym", "aria-hidden": "true" });
-    if (f.symbol === "✚") d.innerHTML = '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="9" y="3" width="6" height="18" rx="1"/><rect x="3" y="9" width="18" height="6" rx="1"/></svg>';
-    else if (f.symbolSvg) d.innerHTML = '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + f.symbolSvg + '</svg>';
+    if (f.symbolSvg) d.innerHTML = '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + f.symbolSvg + '</svg>';
+    else if (f.symbol === "✚") d.innerHTML = '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><rect x="9" y="3" width="6" height="18" rx="1"/><rect x="3" y="9" width="18" height="6" rx="1"/></svg>';
     else d.textContent = f.symbol;
     return d;
   }
@@ -1481,10 +1481,14 @@
     }
     function fachSymbolSvg(f, gr, NS) {   /* Symbol in dunklem Nachtblau auf dem hellen Planeten; Textsymbole (§, Φ, Ψ, 01) als Text */
       var farbe = "#0d1122", e;
-      if (f.symbolSvg || f.symbol === "✚") {
+      if (f.symbolSvg) {
         e = document.createElementNS(NS, "svg"); e.setAttribute("viewBox", "0 0 24 24"); e.setAttribute("width", gr * 1.5); e.setAttribute("height", gr * 1.5);
         e.setAttribute("fill", "none"); e.setAttribute("stroke", farbe); e.setAttribute("stroke-width", "2"); e.setAttribute("stroke-linecap", "round"); e.setAttribute("stroke-linejoin", "round");
-        e.innerHTML = f.symbol === "✚" ? '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="' + farbe + '" stroke-width="1"/>' : f.symbolSvg;
+        e.innerHTML = f.symbolSvg;
+      } else if (f.symbol === "✚") {
+        e = document.createElementNS(NS, "svg"); e.setAttribute("viewBox", "0 0 24 24"); e.setAttribute("width", gr * 1.5); e.setAttribute("height", gr * 1.5);
+        e.setAttribute("fill", "none"); e.setAttribute("stroke", farbe); e.setAttribute("stroke-width", "2"); e.setAttribute("stroke-linecap", "round"); e.setAttribute("stroke-linejoin", "round");
+        e.innerHTML = '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="' + farbe + '" stroke-width="1"/>';
       } else {
         e = document.createElementNS(NS, "text"); e.textContent = f.symbol; e.setAttribute("text-anchor", "middle"); e.setAttribute("dominant-baseline", "central");
         e.style.cssText = "font-size:" + (gr * (String(f.symbol).length > 1 ? 1.0 : 1.25)).toFixed(1) + "px;font-weight:800;fill:" + farbe + ";stroke:none";
