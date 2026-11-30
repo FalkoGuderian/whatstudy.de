@@ -1824,6 +1824,7 @@
   var NAV = [], navReplay = false, navTiefe = 0, NAV_CAP = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
   function navSnap() { return { rz: rueckZiel, gz: gewZiel, sz: startZiel, sf: SW_FACH, sl: SW_LABEL, sc: SW_CUR, fl: Object.assign({}, FL) }; }
   function navHerstellen(x) { rueckZiel = x.rz; gewZiel = x.gz; startZiel = x.sz; SW_FACH = x.sf; SW_LABEL = x.sl; SW_CUR = x.sc; Object.assign(FL, x.fl); }
+  /* Adresse je Seite für die Reichweitenmessung (Web: veroeffentlichen.py, App: js/zaehlung.js) */
   function webPfad(e) {
     try {
       var g = e.g, a = e.a || [];
@@ -1841,6 +1842,7 @@
     else if (k >= 0) NAV.length = k;
     NAV.push(e);
     if (!NAV_CAP && window.history && history.pushState) { try { history.pushState({ n: NAV.length }, "", webPfad(e)); } catch (x) {} }
+    else if (NAV_CAP && window.appZaehlung) { try { window.appZaehlung(webPfad(e)); } catch (x) {} }
   }
   function navHuelle(name, fn, gruppe, tab) {
     return function () {

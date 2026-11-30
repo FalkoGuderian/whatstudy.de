@@ -109,14 +109,14 @@
     function lege() {
       var s = schritte[i], ziel = document.querySelector(s.sel); if (!ziel) { ende(); return; }
       var r = ziel.getBoundingClientRect(), pad = 6;
-      loch.style.cssText = "top:" + (r.top - pad) + "px;left:" + (r.left - pad) + "px;width:" + (r.width + 2 * pad) + "px;height:" + (r.height + 2 * pad) + "px";
+      loch.style.cssText = "transform:translate(" + (r.left - pad) + "px," + (r.top - pad) + "px);width:" + (r.width + 2 * pad) + "px;height:" + (r.height + 2 * pad) + "px";
       var vw = window.innerWidth, vh = window.innerHeight, tb = Math.min(320, vw - 32);
       tip.style.width = tb + "px";
       var th = tip.offsetHeight, top = s.pos === "oben" ? r.top - pad - th - 14 : r.bottom + pad + 14;
       if (top + th > vh - 8) top = r.top - pad - th - 14;
       if (top < 8) top = Math.min(vh - th - 8, r.bottom + pad + 14);
       var left = Math.max(16, Math.min(vw - tb - 16, r.left + r.width / 2 - tb / 2));
-      tip.style.top = Math.max(8, top) + "px"; tip.style.left = left + "px";
+      tip.style.top = Math.max(8, top) + "px"; tip.style.left = left + "px"; tip.style.visibility = "visible";
     }
     function zeichne() {
       var s = schritte[i], ziel = document.querySelector(s.sel), letzte = i === schritte.length - 1;
