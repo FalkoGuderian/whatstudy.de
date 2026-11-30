@@ -1,0 +1,6 @@
+/* Reihenfolge der Hörsäle nach Studierendenzahl (erzeugt von tools/gen/build.py) */
+(function () {
+  "use strict";
+  var REIHE = ["bwl", "informatik", "medizin", "psychologie", "jura", "sozialearbeit", "maschinenbau", "philosophie", "wirtschaftsinformatik", "elektrotechnik", "germanistik", "wirtschaftsingenieur", "bauingenieur", "biologie", "erziehung", "anglistik", "mathematik", "gesundheit", "physik", "architektur", "chemie", "politik", "geschichte", "grafikdesign", "sport", "vwl", "wirtschaftsrecht", "geografie", "verwaltung", "soziologie", "sonderpaedagogik", "mechatronik", "kommunikationswissenschaft", "technischeinformatik", "pflege", "pharmazie", "medieninformatik", "zahnmedizin", "biotechnologie", "medienwissenschaft", "agrar", "grundschulpaedagogik", "kunstgeschichte", "fahrzeugtechnik", "geowissenschaften", "biochemie", "tourismus", "luftraumfahrt", "musik", "tiermedizin", "verfahrenstechnik", "ernaehrung", "theologie", "medientechnik", "forst", "hebammen", "raumplanung", "kindheitspaedagogik", "kunstpaedagogik", "umwelttechnik", "archaeologie", "wirtschaftspaedagogik", "landschaftsarchitektur", "sprachwissenschaft", "vermessung", "innenarchitektur", "physiotherapie", "industriedesign", "medizintechnik"];
+  window.FAECHER.sort(function (a, b) { return REIHE.indexOf(a.id) - REIHE.indexOf(b.id); });
+})();
