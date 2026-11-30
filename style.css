@@ -807,3 +807,6 @@ body.mit-reiter.mit-testband #toast { bottom: calc(var(--tb, 54px) + 88px); }
 /* 2026-11-22: „Mehr dazu“ ist immer ausgeklappt (kein Einklappen mehr) */
 .swipe-mehr-kopf { display: inline-flex; align-items: center; padding: 4px 14px; border-radius: 999px; background: rgba(255, 255, 255, .22); color: #fff; font-weight: 700; font-size: .9rem; align-self: flex-start; }
 .swipe-karte .sym { opacity: .1; pointer-events: none; }
+
+/* Willkommens-Folien: Vorlesen-Knopf ausblenden (liegt sonst unter dem Dialog bzw. an dessen Kante) */
+body:has(.onb-voll) .stimme-knopf { display: none; }
