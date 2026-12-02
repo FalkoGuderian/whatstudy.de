@@ -1887,8 +1887,13 @@
   lastPunkte = punktzahl();
   testBand();
   stimmeStart();
+  var direktFach = null;
+  try { var dq = new URLSearchParams(location.search).get("fach"); var df = dq && fach(dq); if (df && df.aktiv) direktFach = df.id; } catch (e) {}
+  if (direktFach && !testModus) { zeigeKarte(); zeigeHoersaal(direktFach); }
+  else {
   var hatVerlauf = !!(S.name || S.eingerichtet || (!testModus && Object.keys(S.erledigt).length));
   if (hatVerlauf) { if (window.Onboarding && !window.Onboarding.gesehen()) window.Onboarding.alsGesehen(); zeigeKarte(); }
   else if (window.Onboarding) window.Onboarding.willkommen(zeigeStart); else zeigeStart();
+  }
   if ("serviceWorker" in navigator && !window.Capacitor && location.protocol.indexOf("http") === 0 && !testModus) navigator.serviceWorker.register("sw.js").catch(function () {});
 })();

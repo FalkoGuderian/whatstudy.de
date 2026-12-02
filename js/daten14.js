@@ -168,7 +168,7 @@
           "typ": "text",
           "titel": "Was reinkommt, was rausgeht",
           "absaetze": [
-            "Stickstoff ist das Schlüssel-Element: Pflanzen brauchen ihn zum Wachsen. Ein Betrieb mit 50 Kühen füttert die Tiere mit Heu und Kraft, das kommt vom Feld oder von außen. Die Kühe machen Mist. Der Mist geht auf die Wiese, schließt den Kreis – oder wird überflüssig und pollut den Bach, wenn zu viel kommt.",
+            "Stickstoff ist das Schlüssel-Element: Pflanzen brauchen ihn zum Wachsen. Ein Betrieb mit 50 Kühen füttert die Tiere mit Heu und Kraft, das kommt vom Feld oder von außen. Die Kühe machen Mist. Der Mist geht auf die Wiese, schließt den Kreis – oder wird überflüssig und verschmutzt den Bach, wenn zu viel kommt.",
             "Eine Stickstoff-Bilanz addiert: Input (gekauftes Futter, Mineraldünger, Deposition) minus Output (Ernte, Verkauf von Produkten). Das Reste-N sagt, ob der Hof nachhaltig arbeitet oder Risiken hat."
           ]
         },
@@ -196,7 +196,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "5000 + 4000 + 500 = 9500 kg rein. Nur 500 kg gehen mit dem Produkt raus. Ein großer Überschuss; der Betrieb muss prüfen, ob Stickstoff in Grund- oder Oberflächenwasser läuft."
+          "erklaerung": "1000 + 4000 + 500 = 5500 kg rein. Nur 500 kg gehen mit dem Produkt raus. Ein großer Überschuss; der Betrieb muss prüfen, ob Stickstoff in Grund- oder Oberflächenwasser läuft."
         }
       ]
     },
@@ -212,7 +212,7 @@
           "titel": "Was ist eine gute neue Sorte?",
           "absaetze": [
             "In der Pflanzenzüchtung gibt es kein Optimum, das alle Ziele erfüllt. Eine Sorte, die extreme Erträge bringt, kann anfälliger gegen Krankheiten sein. Eine, die Dürre aushält, braucht vielleicht länger zum Reifen. Der Züchter wägt ab: Für welchen Markt? Für welches Klima?",
-            "Merkmale sind genetisch verflochten (Linkage). Ein Gen, das Größe fördert, kann auch Krankheitsanfälligkeit mitbringen. Der Züchter muss über mehrere Generationen auslesen, testen und wieder kreuzten."
+            "Merkmale sind genetisch verflochten (Linkage). Ein Gen, das Größe fördert, kann auch Krankheitsanfälligkeit mitbringen. Der Züchter muss über mehrere Generationen auslesen, testen und wieder kreuzen."
           ]
         },
         {
@@ -244,7 +244,7 @@
               "k": 1
             }
           ],
-          "hinweis": "Einfache Merkmale (Größe, Farbe) sind schneller; komplexe (Toleranzen, Resiszenzen) brauchen viele Kreuzungen.",
+          "hinweis": "Einfache Merkmale (Größe, Farbe) sind schneller; komplexe (Toleranzen, Resistenzen) brauchen viele Kreuzungen.",
           "erklaerung": "Frage dich: Wie viele Gene sind beteiligt, und wie viele Umweltfaktoren beeinflussen das Merkmal?"
         },
         {
@@ -296,19 +296,19 @@
           "hinweis": "A: 2 × (1800 - 500) = 2 × 1300. B: 1300 + 1100 = 2400.",
           "felder": [
             {
-              "label": "Betrieb mit höherem Netto-Gewinn",
+              "label": "Betrieb mit höherem Netto-Gewinn (Gewinn in €)",
               "einheit": "€",
-              "loesung": 2400,
+              "loesung": 2600,
               "tol": 0
             },
             {
               "label": "Unterschied",
               "einheit": "€",
-              "loesung": 100,
+              "loesung": 200,
               "tol": 0
             }
           ],
-          "erklaerung": "A bringt 2600, B bringt 2400. B hat ein diverseres Risiko, verdient aber weniger. A setzt auf Spezialisierung."
+          "erklaerung": "A bringt 2600, B bringt 2400. A verdient 200 Euro mehr, B hat dafür ein diverseres Risiko."
         },
         {
           "typ": "rechnen",
@@ -335,7 +335,7 @@
   ],
   "alltag": {
     "titel": "Alltag im ersten Studienjahr",
-    "beispiel": "Beispiel: TU Bonn, Bachelor Agrarwissenschaften (2025). Das Fach wird mit Spezialisierungen angeboten (Pflanzenbau, Tierhaltung, Wirtschaft); die Beispiele folgen dem Bonn-Plan.",
+    "beispiel": "Beispiel: Universität Bonn, Bachelor Agrarwissenschaften (2025). Das Fach wird mit Spezialisierungen angeboten (Pflanzenbau, Tierhaltung, Wirtschaft); die Beispiele folgen dem Bonn-Plan.",
     "punkte": [
       "Im 1. Semester stehen Grundlagen: Allgemeine Botanik und Pflanzenbau (5 Leistungspunkte, Vorlesung + Übung), Bodenkunde (5 LP), Chemie für Agrar (5 LP), Allgemeine Betriebswirtschaftslehre (5 LP). Summe: 20 Leistungspunkte, Rest kommt aus anderen Modulen.",
       "Das Praktikum ist Pflicht: 4 Wochen auf einem Betrieb, dokumentiert und bewertet.",
@@ -407,7 +407,7 @@
   "arbeitsweise": {
     "titel": "Wie Archäologie arbeitet",
     "absaetze": [
-      "Archäologie ist Wissenschaft, nicht Schatz-Jagd. Sie verbindet Feldforschung (Grabungen), Analyse (Datierung, Materialkundepflege und Theorie (Wie geben wir die Vergangenheit Sinn?). Ein Archäolog arbeitet mit Scherben, nicht mit Schätzen.",
+      "Archäologie ist Wissenschaft, nicht Schatz-Jagd. Sie verbindet Feldforschung (Grabungen), Analyse (Datierung, Materialkundepflege und Theorie (Wie geben wir die Vergangenheit Sinn?). Ein Archäologe arbeitet mit Scherben, nicht mit Schätzen.",
       "Im Studium wird deutlich: Ein Fundstück ist sinnlos ohne Kontext. Die Tiefe, in der es liegt; die anderen Funde neben ihm; die Schicht-Folge – das erzählt Geschichte. Die Archäologie ist Detektiv-Arbeit mit statistischem Handwerk.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
@@ -439,7 +439,7 @@
         {
           "typ": "rechnen",
           "frage": "Eine Grabung zeigt 5 Schichten (von oben): 1) Humus (neuzeitlich), 2) Bauschutt (Mittelalter), 3) Lehmziegelboden (Römer), 4) Feuerstellenschicht (keltisch), 5) Felsboden. Welche ist am ältesten, und welche Höhe hat die römische Schicht ungefähr über dem Fels?",
-          "hinweis": "Älteste: Fels (Natur). Römisch-Höhe: Schichten 2 und 1 darüber (3 Schichten).",
+          "hinweis": "Älteste: Fels (Natur). Über der römischen Schicht liegen Schicht 2 und Schicht 1 (2 Schichten).",
           "felder": [
             {
               "label": "Älteste Schicht",
@@ -448,9 +448,9 @@
               "tol": 0
             },
             {
-              "label": "Schichten über Fels bis römisch",
+              "label": "Schichten über der römischen Schicht",
               "einheit": "Schichten",
-              "loesung": 3,
+              "loesung": 2,
               "tol": 0
             },
             {
@@ -616,9 +616,9 @@
               "warum": "Aber es ist nicht sein Gut."
             },
             {
-              "t": "Aborigines haben Recht, das ist Reparation.",
+              "t": "Die Knochen gehören dem Museum, weil es sie gesammelt hat.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Beide Positionen sind legitim."
+              "warum": "Nicht ganz: Entscheidend ist nicht, wer sie gesammelt hat, sondern die Würde der Verstorbenen und das Recht der Nachfahren."
             },
             {
               "t": "Die Knochen sollten bleiben, für Forschung.",
@@ -704,7 +704,7 @@
         "Es bedeutet Ethik. Wissenschaft kann mit lokalen Partnern arbeiten; das ist besser."
       ],
       [
-        "Radiokohlenstoff ist das Zaubermittel – aber es liegt falsch.",
+        "Radiokohlenstoff ist wertvoll, aber kein Zaubermittel.",
         "C14 ist wertvoll, aber es hat Grenzen (Kalibrierung, Kontamination). Stratigraphie ist älter und zuverlässiger."
       ],
       [
@@ -720,7 +720,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Berufsfelder: Universitäts-Archäologie (Forschung, Lehre), Museen (Kuratierung, Restaurierung), Denkmalschutz und Grabungs-Leitung, Kulturerbe-Management, archäologische Surveylei Verwaltung.",
+      "Berufsfelder: Universitäts-Archäologie (Forschung, Lehre), Museen (Kuratierung, Restaurierung), Denkmalschutz und Grabungs-Leitung, Kulturerbe-Management, archäologische Survey und Verwaltung.",
       "Spezialisierung: Regionale Spezialisierungen (Ägyptologie, Klassische Archäologie, Vorderasien, Prähistorie) oder Methoden (Geodäsie, Restaurierung, Naturwissenschaften).",
       "Stellen- und Gehaltszahl speziell für Archäologie nicht verfügbar. Beobachtung: Universität, Museum und Denkmalamt sind Haupt-Arbeitgeber; Stellen sind begrenzt, aber stabil."
     ],
@@ -844,7 +844,7 @@
               "warum": "Proteine sind die Arbeitstiere der Zelle; ohne sie läuft nichts."
             }
           ],
-          "erklaerung": "Bei Sichelzellanämie ist eine einzige Amino-Säure falsch (Glutamat statt Valin in β-Globin). Das reicht, um das Hämoglobin zu verformen."
+          "erklaerung": "Bei Sichelzellanämie ist eine einzige Amino-Säure falsch (Valin statt Glutamat an Position 6 des β-Globins). Das reicht, um das Hämoglobin zu verformen."
         }
       ]
     },
@@ -902,7 +902,7 @@
           "frage": "Warum ist Km ein wichtiger Parameter?",
           "optionen": [
             {
-              "t": "Weil Km zeigt, bei welcher Substrat-Konzentratin das Enzym am empfindlichsten ist (halbe Aktivität); ein niedriges Km bedeutet hohes Affinity.",
+              "t": "Weil Km die Substratkonzentration angibt, bei der das Enzym halb so schnell arbeitet wie maximal; ein niedriges Km bedeutet hohe Affinität.",
               "ok": true
             },
             {
@@ -921,7 +921,7 @@
               "warum": "Auch in der Zelle ist Km relevant: Es sagt, wie effizient das Enzym bei physiologischen [S] ist."
             }
           ],
-          "erklaerung": "Enzyme mit niedrigem Km sind effizient schon bei niedriger Substrat-Konz. (z.B. Glucose-Hexokinase in Gehirn); solche mit hohem Km brauchen viel Substrat."
+          "erklaerung": "Enzyme mit niedrigem Km sind effizient schon bei niedriger Substrat-Konz. (z.B. Glucose-Hexokinase im Gehirn); solche mit hohem Km brauchen viel Substrat."
         }
       ]
     },
@@ -977,7 +977,7 @@
           ],
           "items": [
             {
-              "t": "Der Zitronensäure-Zyklus findet in der Mitochondrie statt.",
+              "t": "Der Zitronensäure-Zyklus findet im Mitochondrium statt.",
               "k": 0
             },
             {
@@ -1007,7 +1007,7 @@
       "schritte": [
         {
           "typ": "text",
-          "titel": "Wenn ein Inhibitor den Enzyme blockiert",
+          "titel": "Wenn ein Inhibitor das Enzym blockiert",
           "absaetze": [
             "Kompetitive Inhibition: Der Inhibitor konkurriert mit dem Substrat um das aktive Zentrum. Vmax sinkt nicht, aber Km steigt (braucht mehr Substrat). Nicht-kompetitive Inhibition: Der Inhibitor bindet an eine andere Stelle und senkt Vmax, aber Km bleibt gleich.",
             "Viele Medikamente sind Enzyme-Inhibitoren: Statine hemmen HMG-CoA-Reduktase (Cholesterin-Synthese), ACE-Hemmer blockieren ein Blutdruck-Enzym."
@@ -1123,7 +1123,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Eine Person mit Phenylketonurie (PKU) kann das Amino das Amino Phenylalanin nicht zu Tyrosin umwandeln (Enzym fehlend). Was passiert mit dem Phenylalanin?",
+          "frage": "Eine Person mit Phenylketonurie (PKU) kann die Aminosäure Phenylalanin nicht zu Tyrosin umwandeln (Enzym fehlend). Was passiert mit dem Phenylalanin?",
           "optionen": [
             {
               "t": "Es sammelt sich an und ist toxisch für das Gehirn; daher eine spezielle Diät ohne Phenylalanin.",
@@ -1291,18 +1291,18 @@
           "felder": [
             {
               "label": "Nach 1 Stunde",
-              "einheit": "Millionen",
-              "loesung": 8,
+              "einheit": "Zellen",
+              "loesung": 8000,
               "tol": 0
             },
             {
               "label": "Nach 2 Stunden",
-              "einheit": "Millionen",
-              "loesung": 64,
+              "einheit": "Zellen",
+              "loesung": 64000,
               "tol": 0
             }
           ],
-          "erklaerung": "Nach 20 min: 2.000. Nach 40 min: 4.000. Nach 60 min: 8.000 (8 Millionen). Nach 120 min: 64.000 (64 Millionen)."
+          "erklaerung": "Nach 20 min: 2.000. Nach 40 min: 4.000. Nach 60 min: 8.000 Zellen. Nach 120 min: 64.000 Zellen."
         },
         {
           "typ": "wahl",
@@ -1341,7 +1341,7 @@
       "schritte": [
         {
           "typ": "text",
-          "titel": "Fermentation ist eine Fabrik im Miniatur",
+          "titel": "Fermentation ist eine Fabrik im Miniaturformat",
           "absaetze": [
             "In einem Bioreaktor mit 10 Litern Nährmedium wachsen Bakterien und produzieren ein Protein. Nach 20 Stunden werden die Zellen geerntet. Aus dem Überstand wird das Protein aufgereinigt. Ausbeute = Produktmenge (g) geteilt durch Substratmenge (g). Produktivität = Produktmenge pro Liter pro Stunde.",
             "Eine hohe Ausbeute ist wirtschaftlich: je mehr Produkt pro Nährstoff, desto billiger. Daher optimieren Verfahrens-Ingenieure ständig."
@@ -1417,22 +1417,22 @@
           "titel": "Wie man ein Zielmolekül aus der Suppe isoliert",
           "absaetze": [
             "Nach einer Fermentation gibt es im Überstand das Zielprotein (z.B. 50 kDa, 2 g/l), daneben aber hunderte andere Proteine, Glucose-Reste, Salze. Mit Gel-Filtrations-Chromatographie (auch Größen-Ausschluss-Chromatographie genannt) kann man Proteine nach Größe trennen: große Moleküle eluieren zuerst, kleine zuletzt.",
-            "Mit einer Säule und Pufferflusss kann man die Fraktionen sammeln und das Zielprotein isolieren."
+            "Mit einer Säule und Pufferfluss kann man die Fraktionen sammeln und das Zielprotein isolieren."
           ]
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Chromatographie-Säule mit 50 ml Volumen lädt man mit 10 ml Rohkulturüberstand (10 g/l Protein insgesamt). Nach Aufreinigung sammelt man 20 ml Zielprotein-haltige Fraktion mit 50 g/l Zielprotein. Wie hoch ist die Ausbeute dieser Aufreinigung (Zielprotein am Ende : am Anfang)?",
-          "hinweis": "Anfang: 10 ml × 10 g/l = 100 mg. Ende: 20 ml × 50 g/l = 1000 mg? Nein, das ist das Konzentrationsprodukt, nicht die Ausbeute.",
+          "frage": "Eine Chromatographie-Säule mit 50 ml Volumen lädt man mit 10 ml Rohkulturüberstand (5 g/l Zielprotein). Nach Aufreinigung sammelt man 8 ml Fraktion mit 4 g/l Zielprotein. Wie hoch ist die Ausbeute dieser Aufreinigung (Zielprotein am Ende : am Anfang)?",
+          "hinweis": "Anfang: 10 ml × 5 g/l = 50 mg. Ende: 8 ml × 4 g/l = 32 mg.",
           "felder": [
             {
               "label": "Ausbeute",
               "einheit": "%",
-              "loesung": 100,
+              "loesung": 64,
               "tol": 0
             }
           ],
-          "erklaerung": "Wenn die Fraktion 1000 mg Zielprotein enthält, aber am Anfang nur 100 mg waren, ist die Berechnung falsch. Realistisch: Ausbeute etwa 50–80 %. Hier angenommen 100 % zum Verstehen der Rechnung."
+          "erklaerung": "32 mg : 50 mg = 64 %. Die Ausbeute ist das Zielprotein am Ende geteilt durch das Zielprotein am Anfang. Realistisch liegt sie bei Aufreinigungen oft bei 50 bis 80 %."
         },
         {
           "typ": "rechnen",
@@ -1512,7 +1512,7 @@
               "rechts": "Nein, für 100 l braucht man 100-mal mehr Rohstoffe als 1 l"
             }
           ],
-          "erklaerung": "Scale-up ist nicht nur Vergrößerung; die Physik ändert sich. Jede Achtzehnerordnung braucht neue Validierung."
+          "erklaerung": "Scale-up ist nicht nur Vergrößerung; die Physik ändert sich. Jede Größenordnung braucht neue Validierung."
         },
         {
           "typ": "rechnen",
@@ -1573,7 +1573,7 @@
           "typ": "text",
           "titel": "Nicht alle Fermentationen sind grün",
           "absaetze": [
-            "Biotechnologie als ‚grüne Chemie' verspricht: statt Erdöl-basierte Synthese mit giftigen Lösemitteln einfach Zellen arbeiten lassen. Aber: Ein Bioreaktor braucht viel Wasser, Energie zum Rühren und Kühlen, Rohstoffe (Zucker). Wenn die Energie aus Kohle kommt, ist die Bilanz nicht grüner als klassische Chemie.",
+            "Biotechnologie als ‚grüne Chemie' verspricht: statt erdölbasierter Synthese mit giftigen Lösemitteln einfach Zellen arbeiten lassen. Aber: Ein Bioreaktor braucht viel Wasser, Energie zum Rühren und Kühlen, Rohstoffe (Zucker). Wenn die Energie aus Kohle kommt, ist die Bilanz nicht grüner als klassische Chemie.",
             "Echte Nachhaltigkeit heißt: Erneuerbare Energien, Abfallminderung, faire Rohstoffbeschaffung."
           ]
         },
@@ -1742,7 +1742,7 @@
           "titel": "Jeder Mensch braucht unterschiedlich viel",
           "absaetze": [
             "Der Grundumsatz ist die Energie, die der Körper in Ruhe braucht (Herzschlag, Atmung, Zellarbeit). Eine 65 kg-Frau hat ungefähr 1.400 kcal/Tag Grundumsatz, ein 80 kg-Mann etwa 1.800. Dazu kommt die Aktivität: Mit Sport 1,5× höher, ohne Sport 1,2× höher. So ergibt sich der Gesamtumsatz.",
-            "Mit diesem Wert kann der Ernährungsberater dann sagen: Für Gewichtsverlust ess 500 kcal weniger täglich, das ist sicher und führt zu etwa 0,5 kg pro Woche Gewichtsverlust."
+            "Mit diesem Wert kann der Ernährungsberater dann sagen: Für Gewichtsverlust iss 500 kcal weniger täglich, das ist sicher und führt zu etwa 0,5 kg pro Woche Gewichtsverlust."
           ]
         },
         {
@@ -1907,7 +1907,7 @@
           "typ": "text",
           "titel": "Wenn die Nährstoffe fehlen",
           "absaetze": [
-            "Vitamin-C-Mangel (Skorbut): Zahnfleischbluten, Wund-Heilung gestört. Vitamin-D-Mangel: Knochenerweichung (Rachitis bei Kindern, Osteomalazi bei Erwachsenen), Muskelschwäche. Eisenmangel: Anämie, Müdigkeit, blasse Haut. B12-Mangel: Nervenschäden, Gedächtnisstörung.",
+            "Vitamin-C-Mangel (Skorbut): Zahnfleischbluten, Wund-Heilung gestört. Vitamin-D-Mangel: Knochenerweichung (Rachitis bei Kindern, Osteomalazie bei Erwachsenen), Muskelschwäche. Eisenmangel: Anämie, Müdigkeit, blasse Haut. B12-Mangel: Nervenschäden, Gedächtnisstörung.",
             "Diese Symptome können auf viele Ursachen hinweisen; aber bei bestimmten Gruppen (Veganer, alte Menschen, schlechte Ernährung) sollte man an Mangel denken."
           ]
         },
@@ -1920,7 +1920,7 @@
               "rechts": "Vitamin C"
             },
             {
-              "links": "Knochenschmerz, Muskelschwäche, erhöhter Infekt-Risiko",
+              "links": "Knochenschmerz, Muskelschwäche, erhöhtes Infektrisiko",
               "rechts": "Vitamin D"
             },
             {
@@ -1965,12 +1965,12 @@
             {
               "t": "Nein, es ist sicher eine Nierenerkrankung.",
               "ok": false,
-              "warum": "Möglichste, aber weniger wahrscheinlich."
+              "warum": "Möglich, aber weniger wahrscheinlich."
             },
             {
-              "t": "Ja, aber auch Ernährung spielt eine Rolle.",
+              "t": "Nein, Sonnenlicht hat mit Vitamin D nichts zu tun.",
               "ok": false,
-              "warum": "Nicht ganz: Bei wenig Sonne und wenig Fisch/Ei ist Mangel wahrscheinlich."
+              "warum": "Doch: Unter UV-Strahlung bildet die Haut Vitamin D, deshalb ist Sonnenlicht wichtig."
             },
             {
               "t": "Nein, Vitamin-D-Mangel gibt es nicht in diesem Jahrhundert.",
@@ -2095,11 +2095,11 @@
               "tol": 0
             }
           ],
-          "erklaerung": "60 % übergewichtig + 40 % gesundes Gewicht = 100 %. Also 400 von 1.000 im Normal-Bereich. Das ist weniger als die Hälfte; alarming."
+          "erklaerung": "60 % übergewichtig + 40 % gesundes Gewicht = 100 %. Also 400 von 1.000 im Normal-Bereich. Das ist weniger als die Hälfte; alarmierend."
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Kampagne reduziert Adipositas-Rate in einer Stadt von 25 % auf 20 % (5 Prozentpunkte). Bei 500.000 Einwohnern, wie viele Menschen wurden sparen vor Adipositas?",
+          "frage": "Eine Kampagne reduziert Adipositas-Rate in einer Stadt von 25 % auf 20 % (5 Prozentpunkte). Bei 500.000 Einwohnern, wie viele Menschen wurden vor Adipositas bewahrt?",
           "hinweis": "5 % × 500.000",
           "felder": [
             {
@@ -2221,7 +2221,7 @@
   "arbeitsweise": {
     "titel": "Wie Fahrzeugtechnik arbeitet",
     "absaetze": [
-      "Fahrzeugtechnik verbindet Thermodynamik (Motor), Mechanik (Fahrwerk, Getriebe), Aerodynamik (Luftwiderstand) und Elektronik (Steuerung, Assistenzsysteme). Im Studium rechnet man Verbrauch, Leistung, Fahrwiderstände. Die Projekte reichen von Motor-Simulationen bis zum kompletten Fahrzeug-Designs (CAD, Prototyping).",
+      "Fahrzeugtechnik verbindet Thermodynamik (Motor), Mechanik (Fahrwerk, Getriebe), Aerodynamik (Luftwiderstand) und Elektronik (Steuerung, Assistenzsysteme). Im Studium rechnet man Verbrauch, Leistung, Fahrwiderstände. Die Projekte reichen von Motor-Simulationen bis zum kompletten Fahrzeug-Design (CAD, Prototyping).",
       "Die Aufgaben dieser Seite zeigen Motorleistung, Verbrauch, Fahrwiderstände (Rollen-, Luft-, Steigungswiderstand) und Effizienz.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
@@ -2307,7 +2307,7 @@
           "frage": "Warum hat ein Diesel-Auto besseren Verbrauch als ein Benziner (gleiche Leistung)?",
           "optionen": [
             {
-              "t": "Weil Diesel eine höhere Effizienz hat (35 % vs. 30 %) und ein höheres Energiegehalt (36 MJ/L vs. 34 MJ/L). Das ist Physik: Dieselmotoren nutzen einen größeren Teil der Verbrennungsenergie.",
+              "t": "Weil Diesel eine höhere Effizienz hat (35 % vs. 30 %) und einen höheren Energiegehalt (36 MJ/L vs. 34 MJ/L). Das ist Physik: Dieselmotoren nutzen einen größeren Teil der Verbrennungsenergie.",
               "ok": true
             },
             {
@@ -2672,7 +2672,7 @@
       ],
       [
         "Zulieferer sind 80 % der Arbeit.",
-        "Ein großer Autohersteller baut das Chassis und das Cockpit; der Rest (Motor, Elektronik, Sitze) kommt von Zulieferer-Firmen. Supply-Chain-Management ist nötig."
+        "Ein großer Autohersteller baut das Chassis und das Cockpit; der Rest (Motor, Elektronik, Sitze) kommt von Zulieferfirmen. Supply-Chain-Management ist nötig."
       ],
       [
         "Elektromobilität ändert vieles, wenig bleibt gleich.",
@@ -2918,7 +2918,7 @@
     "punkte": [
       "Waldbauverfahren und Waldtypen unterscheiden.",
       "Bestände erfassen: Bäume zählen, vermessen, Alter schätzen.",
-      "Zuwachs und Vorrat berechnen (Wichtige Größe).",
+      "Zuwachs und Vorrat berechnen (zentrale Größen).",
       "Nachhaltige Nutzung planen (zäh: Prognose über 50 Jahre).",
       "Risiken (Pest, Sturm, Klima) in der Planung berücksichtigen."
     ],
@@ -3015,12 +3015,6 @@
               "label": "Bäume pro Hektar",
               "einheit": "Stück",
               "loesung": 1200,
-              "tol": 0
-            },
-            {
-              "label": "Bestandsalter (Kategorie)",
-              "einheit": "Jahre",
-              "loesung": 65,
               "tol": 0
             }
           ],
@@ -3191,8 +3185,8 @@
           "typ": "text",
           "titel": "Fichte und der Borkenkäfer",
           "absaetze": [
-            "In Trocknisperioden (2018, 2019 in Deutschland) schwächt Trockenstress Fichten. Der Borkenkäfer kann dann massenhaft eindringen, die Bäume werden rotbraun und sterben ab. Ein paar Hunderttausend Festmeter Holz können in einer Saison verloren gehen. Der Plan von 2015 ist obsolet.",
-            "Klima-Wandel ändert, was wächst: Arten, die heute noch passen, passen 2070 nicht mehr. Der Forstleiter muss jetzt schon mit gemischten Beständen arbeiten, weniger mono-Fichte."
+            "In Trockenperioden (2018, 2019 in Deutschland) schwächt Trockenstress Fichten. Der Borkenkäfer kann dann massenhaft eindringen, die Bäume werden rotbraun und sterben ab. Ein paar Hunderttausend Festmeter Holz können in einer Saison verloren gehen. Der Plan von 2015 ist obsolet.",
+            "Der Klimawandel ändert, was wächst: Arten, die heute noch passen, passen 2070 nicht mehr. Der Forstleiter muss jetzt schon mit gemischten Beständen arbeiten, weniger mono-Fichte."
           ]
         },
         {
@@ -3270,7 +3264,7 @@
       ],
       [
         "Marktpreise schwanken wild.",
-        "Holzpreise sind volatil. Ernte in Schwächjahren ist unrentabel."
+        "Holzpreise sind volatil. Ernte in Schwächejahren ist unrentabel."
       ],
       [
         "Abbruch: Schätzung 20 % im Uni-Bachelor Agrar- und Forstwissenschaften.",
@@ -3610,7 +3604,7 @@
         },
         {
           "typ": "zuordnen",
-          "frage": "Ordne Fossil-Grup pen zu ihrer Zeit.",
+          "frage": "Ordne Fossil-Gruppen zu ihrer Zeit.",
           "paare": [
             {
               "links": "Trilobiten",
@@ -3618,7 +3612,7 @@
             },
             {
               "links": "Ammoniten",
-              "rechts": "Mesozoikum (vor 100–200 Mio Jahren), Meeresclips"
+              "rechts": "Mesozoikum (vor 252 bis 66 Mio. Jahren), Meerestiere"
             },
             {
               "links": "Mammutzähne",
@@ -3695,7 +3689,7 @@
     "titel": "Wohin kann das führen?",
     "punkte": [
       "Berufsfelder: Rohstoffgeologie (Öl, Gas, Erze, Baumaterialien), Hydrogeologie (Grundwasser, Contamination), Umweltgeotechnik (Bauboden, Baugrund), Geotechnik-Büros, Behörden, Museen, Forschung.",
-      "Geologe bei einer Ölkonzern, Hydrogeologe bei Wasserwerken oder Umweltbehörde, Geotechniker im Tiefbau.",
+      "Geologe bei einem Ölkonzern, Hydrogeologe bei Wasserwerken oder Umweltbehörde, Geotechniker im Tiefbau.",
       "Stellen- und Gehaltszahlen nur für breite Naturwissenschaftler-Gruppen, nicht spezifisch für Geowissenschaften."
     ],
     "zahlen": [
@@ -3735,7 +3729,7 @@
     "punkte": [
       "Schreibenlernen: vom ersten Strich zur Schrift.",
       "Mathematik ab Grund auf: Zahlen verstehen statt bloß rechnen.",
-      "Vielfalt im Klassenzimmer: Das gibt es, wie man damit umgeht?",
+      "Vielfalt im Klassenzimmer: Was es gibt und wie man damit umgeht.",
       "Die Frage nach dem Sitzenbleiben – wissenschaftlich, nicht emotional.",
       "Spielen ist nicht Zeitverschwendung – es ist Vorbereitung."
     ],
@@ -3783,7 +3777,7 @@
               "k": 2
             },
             {
-              "t": "Kind erfinde ein eigenes Zeichen für einen Laut.",
+              "t": "Kind erfindet ein eigenes Zeichen für einen Laut.",
               "k": 0
             },
             {
@@ -3797,7 +3791,7 @@
         {
           "typ": "rechnen",
           "frage": "Eine Klasse 1 mit 20 Kindern. Nach 4 Monaten Unterricht können 12 Kinder ihren Namen schreiben (phonologisch, mit Hilfe). Weitere 5 können Einzelbuchstaben unterscheiden. 3 sind noch in der Vorphase. Wie viel Prozent sind in welcher Phase?",
-          "hinweis": "Phonologisch: 12 von 20. Frühalphabe: 5 von 20. Vorphase: 3 von 20.",
+          "hinweis": "Phonologisch: 12 von 20. Frühalphabet: 5 von 20. Vorphase: 3 von 20.",
           "felder": [
             {
               "label": "Phonologisch",
@@ -3892,7 +3886,7 @@
             }
           ],
           "hinweis": "Gut: Gleiche Ziele auf verschiedenen Wegen. Schlecht: Gleich aussehen, aber unterschiedlich gemeint, oder mehr desselben.",
-          "erklaerung": "Frage dich: Wird jedes Kind am seinen Level herausgefordert?"
+          "erklaerung": "Frage dich: Wird jedes Kind auf seinem Niveau herausgefordert?"
         },
         {
           "typ": "rechnen",
@@ -3933,13 +3927,13 @@
           "typ": "text",
           "titel": "Das Paradox des Sitzenbleibens",
           "absaetze": [
-            "Manche Bundesländer (Bremen, Schleswig-Holstein, Österreich) haben Sitzenbleiben abgeschafft, andere nutzen es. Die Forschung ist klar: Sitzenbleiben hilft nicht. Es schwächt das Selbstwertgefühl, vermindert die Chancen auf Ausbildung und führt zu höherem Schul abbau.",
+            "Manche Bundesländer (Bremen, Schleswig-Holstein, Österreich) haben Sitzenbleiben abgeschafft, andere nutzen es. Die Forschung ist klar: Sitzenbleiben hilft nicht. Es schwächt das Selbstwertgefühl, vermindert die Chancen auf Ausbildung und führt zu höherem Schulabbau.",
             "Warum halten einige Bundesländer daran fest? Tradition, elterliche Erwartung, und: Es sieht wie Konsequenz aus. Aber es ist keine Hilfe, es ist Resignation."
           ]
         },
         {
           "typ": "rechnen",
-          "frage": "Baden-Württemberg: 3,2 % Schüler sitzen in Klasse 2 sitzenbleiben (Jahr 2023, N=190.000). Bremen: 0,0 % (Sitzenbleiben abgeschafft). Wenn Bremen 20.000 Schüler in Klasse 2 hat: Wie viele blieben in BW sitzen? Wie viele in Bremen?",
+          "frage": "Baden-Württemberg: 3,2 % der Schüler bleiben in Klasse 2 sitzen (Jahr 2023, N=190.000). Bremen: 0,0 % (Sitzenbleiben abgeschafft). Wenn Bremen 20.000 Schüler in Klasse 2 hat: Wie viele blieben in BW sitzen? Wie viele in Bremen?",
           "hinweis": "BW: 3,2 % von 190.000. Bremen: 0 % von 20.000.",
           "felder": [
             {
@@ -3970,7 +3964,7 @@
           "typ": "text",
           "titel": "Spiel ist nicht Zeitverschwendung",
           "absaetze": [
-            "Ein Kind mit Bauklötzchen: Es lernt Statik (Was kippt um?), Räumliches Denken (Wie sieht das aus?), Problemlösen (Der Turm ist zu dünn). Und: Ausdauer, Frustrationstolerantz, Kreativität.",
+            "Ein Kind mit Bauklötzchen: Es lernt Statik (Was kippt um?), Räumliches Denken (Wie sieht das aus?), Problemlösen (Der Turm ist zu dünn). Und: Ausdauer, Frustrationstoleranz, Kreativität.",
             "Reformpädagogen wie Fröbel und Montessori verstanden: Echtes Lernen beginnt mit Erfahrung, nicht mit Regeln. Ein Kind, das experimentiert hat, versteht Schwerkraft besser als eines, das es aufgeschrieben bekam."
           ]
         },
@@ -4037,7 +4031,7 @@
         "Grundschullehrkräfte-Mangel ist seit Jahren dokumentiert (Statistisches Bundesamt). Der Trend geht zu weniger qualifizierten Vertretungen statt vollausgebildeter Lehrkräfte."
       ],
       [
-        "Ein Sitzenbleiben hat Langzeiteffekten.",
+        "Sitzenbleiben hat Langzeiteffekte.",
         "Längsschnittstudien zeigen: Ein Kind, das sitzengeblieben ist, verlässt die Schule eher ohne Abschluss, unabhängig davon, wie es später aufgeholt hätte."
       ],
       [
@@ -4049,7 +4043,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Berufsfelder: Grundschulen (öffentlich und privat), inklusive Schulen mit Fokus Klasse 1–4, Förder schulen mit Förderschwerpunkt ‚Lernbehinderung'.",
+      "Berufsfelder: Grundschulen (öffentlich und privat), inklusive Schulen mit Fokus Klasse 1–4, Förderschulen mit Förderschwerpunkt ‚Lernen‘.",
       "Spezialisierung: Zusatzqualifikationen in Deutsch als Fremdsprache, Förderpädagogik oder spezieller Didaktik sind im Referendariat wählbar.",
       "Eine breite Stellen- oder Gehaltszahl liegt nicht vor. Beobachtung: Bundesländer mit Mangel zahlen Zulage oder bieten Stundengarantien, um Stellen zu besetzen."
     ],
@@ -4118,8 +4112,8 @@
           "hinweis": "15 + 7 Tage, Monat + 9 Monate.",
           "felder": [
             {
-              "label": "Geburtstermin",
-              "einheit": "Monat und Tag",
+              "label": "Monat des Geburtstermins",
+              "einheit": "Monat (Zahl)",
               "loesung": 10,
               "tol": 0
             }
@@ -4151,7 +4145,7 @@
             {
               "t": "Nein, wenige Tage ist normal.",
               "ok": false,
-              "warum": "Nicht ganz: Nur bis Woche 42 (21 Tage nach Termin ist Grenze)."
+              "warum": "Nicht ganz: Nur bis Woche 42 (14 Tage nach dem errechneten Termin ist die Grenze)."
             },
             {
               "t": "Ja, das Kind ist viel zu alt.",
@@ -4222,7 +4216,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Ein CTG zeigt tiefe repetitive Dezelerationen, die nicht schnell Recovery haben. Die Hebamme sagt: ‚Das ist normal bei Gehurtswehen.' Ist das richtig?",
+          "frage": "Ein CTG zeigt tiefe repetitive Dezelerationen, die nicht schnell Recovery haben. Die Hebamme sagt: ‚Das ist normal bei Geburtswehen.' Ist das richtig?",
           "optionen": [
             {
               "t": "Nein, tiefe Dezelerationen ohne zügige Rückkehr sind besorgniserregend und brauchen ärztliche Abklärung.",
@@ -4259,7 +4253,7 @@
           "typ": "text",
           "titel": "Wenn die Blutung stärker wird",
           "absaetze": [
-            "Blutungen in der Schwangerschaft: Im 1. Trimester (Fehlgeburt oder Eileiterschwangerschaft), im 2. Trimester (Plazenta-Fehler, Infekt), im 3. Trimester (Plazenta Prävie, Plazenta Abruptio). Im Wochenbett: Atonie (Uterus zieht nicht zusammen), Fetzen (Plazenta-Teile), Blutgerinnsel.",
+            "Blutungen in der Schwangerschaft: Im 1. Trimester (Fehlgeburt oder Eileiterschwangerschaft), im 2. Trimester (Plazenta-Fehler, Infekt), im 3. Trimester (Placenta praevia, Plazenta Abruptio). Im Wochenbett: Atonie (Uterus zieht nicht zusammen), Fetzen (Plazenta-Teile), Blutgerinnsel.",
             "Die Hebamme schaut: Menge (Einzelne Tupfer oder durchsickernde Pads?), Farbe (dunkelrot vs. hellrot), Konsistenz (dünnflüssig vs. geronnene Klumpen), Symptome (Schwindel, Bauchschmerz, Fieber)?"
           ]
         },
@@ -4273,7 +4267,7 @@
             },
             {
               "links": "3. Trimester, Blutung ohne Schmerz",
-              "rechts": "Plazenta Prävie (Plazenta über dem Muttermund)"
+              "rechts": "Placenta praevia (Plazenta über dem Muttermund)"
             },
             {
               "links": "3. Trimester, Blutung + Bauchschmerz + Rückenschmerz",
@@ -4289,18 +4283,12 @@
         {
           "typ": "rechnen",
           "frage": "Eine Frau hat im Wochenbett eine Blutung: etwa 400 ml Blut in 2 Stunden. Norm ist max. 500 ml pro Tag. Ist das problematisch?",
-          "hinweis": "400 ml in 2 Stunden = 2.400 ml pro Tag (wenn die Rate hält). Das ist über 5× Norm.",
+          "hinweis": "400 ml in 2 Stunden = 200 ml pro Stunde = 4.800 ml pro Tag (wenn die Rate hält). Das ist fast das Zehnfache der Norm.",
           "felder": [
             {
               "label": "ml pro Tag hochgerechnet",
-              "einheit": "",
-              "loesung": 2400,
-              "tol": 0
-            },
-            {
-              "label": "Ist das normal",
-              "einheit": "",
-              "loesung": 0,
+              "einheit": "ml",
+              "loesung": 4800,
               "tol": 0
             }
           ],
@@ -4593,7 +4581,7 @@
           "typ": "text",
           "titel": "Die Hand des Menschen",
           "absaetze": [
-            "Eine Sitzhöhe von 45 cm passt einem Kind, 50 cm einem durchschnittlichen Erwachsenen, 60 cm einem großen Menschen. Ein Griff sollte 2–3 cm Durchmesser haben. Eine Türklinke sitzt 100–120 cm über dem Boden, damit Kinder und Erwachsene sie greifen können.",
+            "Eine Sitzhöhe von 38 bis 40 cm passt einem Kind, 42 bis 48 cm den meisten Erwachsenen; Barhocker liegen mit 65 bis 75 cm deutlich darüber. Ein Griff sollte 2–3 cm Durchmesser haben. Eine Türklinke sitzt 100–120 cm über dem Boden, damit Kinder und Erwachsene sie greifen können.",
             "Ergonomie ist nicht eine Größe für alle; es gibt Perzentil-Tabellen: 5. Perzentil (kleine Menschen), 50. Perzentil (Durchschnitt), 95. Perzentil (große Menschen). Ein Design für P5 bis P95 passt 90 % der Bevölkerung."
           ]
         },
@@ -4742,7 +4730,7 @@
           "frage": "Ordne Objekt und typisches Verhältnis H:B oder L:B.",
           "paare": [
             {
-              "links": "Stühllehne (hoch, schmal)",
+              "links": "Stuhllehne (hoch, schmal)",
               "rechts": "ca. 1,2 bis 1,5"
             },
             {
@@ -4912,7 +4900,7 @@
       "Praktika in Design-Büros oder Industriebetrieben sind üblich.",
       "Das Fach hat rund 4.425 Studierende, etwa 53 % Frauen und 17 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
-    "wochenlast": "Rechnung: 1 Leistungspunkt = 30 Stunden. 19 LP im 1. Semester = 570 Stunden, je Woche etwa 14 Stunden."
+    "wochenlast": "Rechnung: 1 Leistungspunkt = 30 Stunden. 19 LP im 1. Semester = 570 Stunden; bei 26 Semesterwochen etwa 22 Stunden pro Woche."
   },
   "zaeh": {
     "titel": "Das Unbequeme",
@@ -4976,7 +4964,7 @@
   "arbeitsweise": {
     "titel": "Wie Innenarchitektur arbeitet",
     "absaetze": [
-      "Innenarchitektur gestaltet den Raum, in dem Menschen leben und arbeiten. Sie verbindet Raumgefühl (Proportionen, Licht, Farbe), Funktionalität (Möbel-Platzierung, Zirkulation, Lagerung) und Materialien (Bodenbelag, Wand, Textilien). Im 1. Semester: Raumzeichnung, Farbenlehre, Raum-Arten (Wohnung, Büro, Laden), erste Möbel-Planung.",
+      "Innenarchitektur gestaltet den Raum, in dem Menschen leben und arbeiten. Sie verbindet Raumgefühl (Proportionen, Licht, Farbe), Funktionalität (Möbel-Platzierung, Zirkulation, Lagerung) und Materialien (Bodenbelag, Wand, Textilien). Im 1. Semester: Raumzeichnung, Farbenlehre, Raumarten (Wohnung, Büro, Laden), erste Möbel-Planung.",
       "Das Studium ist handwerklich und kognitiv: Skizzieren, Modelle bauen, aber auch Raumakustik, Beleuchtung und Statik verstehen.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
@@ -5046,7 +5034,7 @@
             {
               "t": "Weil der Blick weitere Wege gehen kann.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil die Höhe Raum über dem Kopf schafft, das Auge nach oben führt und Ausdehnung signalisiert – psychologisch eine Erweiterung, die beeindruckt."
+              "warum": "Nicht ganz: Der Eindruck entsteht durch die Höhe über dem Kopf, nicht durch weite Wege."
             }
           ],
           "erklaerung": "Höhe = Perspektive-Raum. Das Auge sieht weiter, es wirkt expansiv."
@@ -5104,12 +5092,12 @@
         {
           "typ": "rechnen",
           "frage": "Ein Raum 4 m × 4 m × 2,5 m hoch. Wände grau (Reflexion 50 %), Decke weiß (90 %), Boden grün (30 %). Eine Lampe 500 Lux. Wie viel Licht wird von Wänden zurück geworfen (einfache Schätzung)?",
-          "hinweis": "Wandfläche 4×4 = 16, oben 16 (Decke), Boden 16. Mittel Reflexion etwa 50 %. Zurück geworfen: gering ohne komplexe Raytracing-Rechnung, aber Wände mit 50 % helfen.",
+          "hinweis": "Vier Wände, je 4 m × 2,5 m = 10 m²: zusammen 40 m². Mittel Reflexion etwa 50 %. Zurück geworfen: gering ohne komplexe Raytracing-Rechnung, aber Wände mit 50 % helfen.",
           "felder": [
             {
               "label": "Wandfläche (m²)",
               "einheit": "m²",
-              "loesung": 64,
+              "loesung": 40,
               "tol": 0
             },
             {
@@ -5119,7 +5107,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "Wandfläche 4 Wände × (4×2,5) = 40 m² (+ Decke, Boden). Helle Wände verteilen Licht, dunkle schlucken es."
+          "erklaerung": "Wandfläche: 4 Wände × (4 × 2,5) = 40 m². Decke und Boden kommen mit je 16 m² noch dazu. Helle Wände verteilen Licht, dunkle schlucken es."
         }
       ]
     },
@@ -5134,14 +5122,14 @@
           "typ": "text",
           "titel": "Wohnzimmer-Puzzle",
           "absaetze": [
-            "Ein Sofa sollte 2–3 m Abstand zu anderem haben (Sichtline, nicht beklemmend). Ein Gehweg braucht mindestens 0,8 m Breite (normal 1,2 m). Ein Tisch sollte nicht direkt beim Eingang sein (versperrt den Blick). Das Sofa sieht meist zur Tür oder zur besten Aussicht.",
+            "Ein Sofa sollte 2–3 m Abstand zu anderem Sitzmöbel haben (Sichtline, nicht beklemmend). Ein Gehweg braucht mindestens 0,8 m Breite (normal 1,2 m). Ein Tisch sollte nicht direkt beim Eingang sein (versperrt den Blick). Das Sofa sieht meist zur Tür oder zur besten Aussicht.",
             "Zirkulation ist wichtig: Der Raum sollte sich durchqueren lassen ohne Hindernisse."
           ]
         },
         {
           "typ": "rechnen",
           "frage": "Wohnzimmer 5 m × 4 m. Sofa 2 m lang, Tisch 1,2 m × 0,8 m, Schrank 1,5 m breit. Gehweg brauchbar 1 m Breite. Ist ein Layout möglich ohne Gehweg zu versperren?",
-          "hinweis": "5 m × 4 m = 20 m² Fläche. Möbel belegen: Sofa ~2 m², Tisch ~1 m², Schrank ~1,5 m². Summe ~4,5 m². Platz für Zirkulation: 20 − 4,5 ≈ 15,5 m² frei. Ja, möglich.",
+          "hinweis": "5 m × 4 m = 20 m² Fläche. Möbel belegen: Sofa ~2 m², Tisch ~1 m², Schrank ~1,5 m². Summe ca. 4,5 m². Platz für Zirkulation: 20 − 4,5 ≈ 15,5 m² frei. Ja, möglich.",
           "felder": [
             {
               "label": "Raum-Fläche (m²)",
@@ -5280,7 +5268,7 @@
         {
           "typ": "rechnen",
           "frage": "Büro-Raum 4 m × 3 m × 2,8 m hoch. Anforderung 500 Lux Arbeits-Beleuchtung. Eine LED-Leuchte 1000 lm. Wie viele Leuchten für gute Ausleuchtung?",
-          "hinweis": "Faustregel: Raum-Fläche 12 m², braucht etwa 2–3 Leuchten für 500 Lux. Mit Überlappung 2 reichen.",
+          "hinweis": "Lumen = Lux × Fläche: 500 lx × 12 m² = 6000 lm. Eine Leuchte liefert 1000 lm (vereinfacht ohne Verluste).",
           "felder": [
             {
               "label": "Raum-Fläche (m²)",
@@ -5291,11 +5279,11 @@
             {
               "label": "Leuchten (Anzahl) mindestens",
               "einheit": "Stück",
-              "loesung": 2,
+              "loesung": 6,
               "tol": 0
             }
           ],
-          "erklaerung": "12 m² mit 2 × 1000 lm Leuchten ergibt gute Ausleuchtung bei 500 Lux Anforderung."
+          "erklaerung": "500 lx × 12 m² = 6000 lm, also 6 Leuchten mit je 1000 lm. In der Praxis braucht man wegen Verlusten (Wände, Leuchtenwirkungsgrad) eher mehr."
         }
       ]
     }
@@ -5346,7 +5334,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Berufsfelder: Innenarchitektur-Büros (Privatkundenund Projekte), Bauunternehmen mit Design-Team, Möbel- und Ausstattungs-Firmen, Ladenbau, Warenhäuser (Design-Abteilung), Forschung (Raum-Wahrnehmung, Nachhaltigkeits-Zertifikation).",
+      "Berufsfelder: Innenarchitektur-Büros (Privatkunden und Projekte), Bauunternehmen mit Design-Team, Möbel- und Ausstattungs-Firmen, Ladenbau, Warenhäuser (Design-Abteilung), Forschung (Raum-Wahrnehmung, Nachhaltigkeits-Zertifikation).",
       "Innenarchitekt/in im Büro, Projekt-Manager in Umbau-Firmen, Designer in Möbel-Unternehmen.",
       "Stellen- und Gehaltszahlen nur für breite Ingenieur-/Design-Gruppen."
     ],
@@ -5374,7 +5362,7 @@
   "symbol": "",
   "aktiv": true,
   "symbolSvg": "<circle cx=\"8\" cy=\"8\" r=\"3\"/><path d=\"M8 11v3\"/><path d=\"M5 13h6\"/><path d=\"M6 16v2M10 16v2\"/><path d=\"M4 6h8v2H4z\"/><circle cx=\"12\" cy=\"6\" r=\"2.5\"/><circle cx=\"16\" cy=\"8\" r=\"2.5\"/><path d=\"M13 9v3M17 10v3\"/><path d=\"M14 12h3M16 15v1\"/>",
-  "dozent": "Frau Dr. Meier",
+  "dozent": "Dr. Meier",
   "hinweis": "Übungsaufgabe, KI-gestützt gebaut, keine Garantie, künftige Änderungen möglich. Fälle und Zahlen sind konstruiert.",
   "kurz": "Frühe Entwicklung verstehen, Räume zum Spielen schaffen.",
   "arbeitsweise": {
@@ -5668,7 +5656,7 @@
               "warum": "Manche brauchen mehr Zeit, aber allen hilft emotionale Vorbereitung."
             }
           ],
-          "erklaerung": "Schulreife ist nicht Wissen-Reife, sondern Entwicklungs-Reife (Konzentration, Frustrationstolerantz, Rücksicht)."
+          "erklaerung": "Schulreife ist nicht Wissen-Reife, sondern Entwicklungs-Reife (Konzentration, Frustrationstoleranz, Rücksicht)."
         }
       ]
     }
@@ -5695,7 +5683,7 @@
     "titel": "Das Unbequeme",
     "punkte": [
       [
-        "Die erste 1000 Tage sind kritisch – später nicht kompensierbar.",
+        "Die ersten 1000 Tage sind kritisch – später nicht kompensierbar.",
         "Das ist eine vereinfachte Aussage. Frühe Erfahrung ist wichtig, aber Neuroplastizität ermöglicht später auch Veränderungen. Wichtig: Früh ist billiger und leichter als später."
       ],
       [
@@ -5719,7 +5707,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Berufsfelder: Kindertagesstätten (öffentlich, privat, kirchlich), Kindertagespflege, Hort, offene Kinderarbeit, spezialisierte Früh förderung, Fachleitung.",
+      "Berufsfelder: Kindertagesstätten (öffentlich, privat, kirchlich), Kindertagespflege, Hort, offene Kinder- und Jugendarbeit, spezialisierte Frühförderung, Fachleitung.",
       "Spezialisierung: Zusatzqualifikationen in Sprachen, Naturwissenschaften oder speziellen Pädagogiken (Waldorf, Montessori, Reggio) sind möglich.",
       "Stellen- und Gehaltszahl nicht verfügbar. Beobachtung: Kita-Mangel führt zu besseren Einstellungschancen, aber nicht automatisch zu besseren Löhnen."
     ],
@@ -6040,7 +6028,7 @@
           "titel": "Die Macht der Formulierung",
           "absaetze": [
             "Zwei Meldungen, zwei Effekte: \"Regierung sagt Zusagen ab\" vs. \"Regierung bricht Versprechen\". Gleiche Tatsache, unterschiedliche Emotion. Das ist Framing – die Wahl des Rahmens steuert die Wahrnehmung.",
-            "Format verstärkt den Effekt: Ein Schlagzeile erzeugt andere Reaktionen als ein ganzer Artikel. Ein Video erzeugt andere Reaktionen als Text. Forscher messen das mit Experimenten: Gruppe A liest Text A, Gruppe B liest Text B, dann Frage. Die Unterschiede zeigen die Wirkung des Frames."
+            "Format verstärkt den Effekt: Eine Schlagzeile erzeugt andere Reaktionen als ein ganzer Artikel. Ein Video erzeugt andere Reaktionen als Text. Forscher messen das mit Experimenten: Gruppe A liest Text A, Gruppe B liest Text B, dann Frage. Die Unterschiede zeigen die Wirkung des Frames."
           ]
         },
         {
@@ -6111,9 +6099,9 @@
               "warum": "Nicht ganz. Besser passt: Das hängt davon ab, ob 10 Mio."
             },
             {
-              "t": "Abhängig von Zielpublikum und Lernziel.",
+              "t": "Immer das Medium mit dem größeren Publikum.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Das hängt davon ab, ob 10 Mio."
+              "warum": "Nicht ganz: Reichweite allein sagt nichts über Verständnis oder Wirkung."
             }
           ],
           "erklaerung": "Massenkommunikation ist Breitenwirkung, Tiefenwirkung ist Individualkommunikation. Kampagnen-Erfolg hängt ab vom Ziel: Markenbekanntheit (Breite) oder Verstehen (Tiefe)."
@@ -6132,7 +6120,7 @@
           "titel": "Eine Kampagne ist kein Plakat",
           "absaetze": [
             "Eine erfolgreiche Kampagne hat vier Teile: Ziel (Was soll sich ändern? Wissen, Meinung, Verhalten?), Zielgruppe (Wer soll es verstehen?), Botschaft (Was ist der Kern?), Kanal (Wo erreiche ich die Zielgruppe?), Messung (Wie weiß ich, ob es wirkt?).",
-            "Ein Beispiel: Ziel = junge Menschen fahren weniger Auto, mehr Fahrrad. Zielgruppe = 18–35 Jahre, Stadt. Botschaft = \"Dein Rad, deine Freiheit, kein Stau.\" Kanal = Instagram, TikTok, Plakate an Bushaltestellen (wo Auto-Besitzer warten). Messung = Fahrrad-Verkäufe, Social-Media-Engagement, Unfrage."
+            "Ein Beispiel: Ziel = junge Menschen fahren weniger Auto, mehr Fahrrad. Zielgruppe = 18–35 Jahre, Stadt. Botschaft = \"Dein Rad, deine Freiheit, kein Stau.\" Kanal = Instagram, TikTok, Plakate an Bushaltestellen (wo Auto-Besitzer warten). Messung = Fahrrad-Verkäufe, Social-Media-Engagement, Umfrage."
           ]
         },
         {
@@ -6218,11 +6206,11 @@
   ],
   "alltag": {
     "titel": "Alltag im ersten Studienjahr",
-    "beispiel": "Beispiel: TU Dresden, Bachelor Kommunikationswissenschaft, Variante Medienforschung (2023). Das ist ein reines Kommunikations-Studium mit Schwerpunkte Journalismus und Medienforschung. Regelstudienzeit sechs Semester, 180 Leistungspunkte, etwa 35 Stunden pro Woche.",
+    "beispiel": "Beispiel: TU Dresden, Bachelor Kommunikationswissenschaft, Variante Medienforschung (2023). Das ist ein reines Kommunikations-Studium mit den Schwerpunkten Journalismus und Medienforschung. Regelstudienzeit sechs Semester, 180 Leistungspunkte, etwa 35 Stunden pro Woche.",
     "punkte": [
       "Im 1. Semester stehen Einführung in die Kommunikationswissenschaft, Mediengeschichte und -landschaft, Grundlagen Statistik/Empirische Methoden, Praktische Ausbildung (Schreiben, Interview, Recherche).",
       "Das Studium verbindet Theorie (Wie wirkt Kommunikation?) mit Praxis (Wie schreibe ich Artikel? Wie mache ich Video?).",
-      "Praktika sind integral; viele Studierenden arbeiten parallel für Medien oder Agenturen.",
+      "Praktika sind integral; viele Studierende arbeiten parallel für Medien oder Agenturen.",
       "Typische Orte: Zeitungen, Online-Redaktionen, Rundfunk, PR-Agenturen, Werbung, Medienforschung, NGOs, Verbände.",
       "Das Fach hat rund 16.833 Studierende, etwa 75 % Frauen und 8 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
@@ -6233,7 +6221,7 @@
     "punkte": [
       [
         "Kommunikation ist nicht Versprechen, sondern Verständigung.",
-        "Du redest nicht nur; du musst verstanden werden. Die Ankauft ist nicht das Ziel."
+        "Du redest nicht nur; du musst verstanden werden. Das Ankommen ist nicht das Ziel."
       ],
       [
         "Alles wirkt, auch das, was du nicht sagen willst.",
@@ -6390,7 +6378,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Journalismus: Redaktion, Freie, Ressorten-Leitung.",
+      "Journalismus: Redaktion, Freie, Ressortleitung.",
       "PR und Kampagnen: PR-Agenturen, Öffentlichkeitsarbeit in Firmen / NGOs / Behörden.",
       "Marketing und Werbung: Agenturen, Marken-Management, Content-Strategie.",
       "Medienforschung: Institut, Meinungsforschung, Impact-Messung.",
@@ -6473,7 +6461,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "20 ÷ 10 = 2; 80 ÷ 10 = 8. B hatte vier Mal so lange für Entwicklung. Das ermöglicht tiefere Stil-Veränderung."
+          "erklaerung": "20 ÷ 10 = 2; 80 ÷ 10 = 8. B hatte viermal so lange für die Entwicklung. Das ermöglicht tiefere Stil-Veränderung."
         }
       ]
     },
@@ -6482,7 +6470,7 @@
       "titel": "Epochen der Kunstgeschichte: Antike bis Heute",
       "dauer": "ca. 20 Min.",
       "quelle": "nach Kunstgeschichte-Überblick (Antike, Mittelalter, Renaissance, Barock, Aufklärung, Moderne, Gegenwart); Künstler benannt",
-      "lernziel": "Unterschiede zwischen Epochen erkennen: Worin unterscheidensich antike und gotische Kunst?",
+      "lernziel": "Unterschiede zwischen Epochen erkennen: Worin unterscheiden sich antike und gotische Kunst?",
       "schritte": [
         {
           "typ": "text",
@@ -6561,7 +6549,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "500 ÷ 2000 = 25 %; 1000 ÷ 2000 = 50 %; 500 ÷ 2000 = 25 %. Die Mittelalter nimmt die Hälfte der Zeit ein."
+          "erklaerung": "500 ÷ 2000 = 25 %; 1000 ÷ 2000 = 50 %; 500 ÷ 2000 = 25 %. Das Mittelalter nimmt die Hälfte der Zeit ein."
         }
       ]
     },
@@ -6576,7 +6564,7 @@
           "typ": "text",
           "titel": "Caravaggio und die Frage nach Authentizität",
           "absaetze": [
-            "Caravaggio war Lügen, Mörder, Flüchtling. Seine Bilder sind von Schönheit überwältigend. Ist das Kunst-Genie trotz Tugendlosigkeit? Oder gerade deshalb? Die Kunstgeschichte streitet: Zählt nur das Werk (und die Biografie nicht) oder müssen wir beide verstehen?",
+            "Caravaggio war ein Raufbold, ein Mörder und ein Flüchtling. Seine Bilder sind von Schönheit überwältigend. Ist das Kunst-Genie trotz Tugendlosigkeit? Oder gerade deshalb? Die Kunstgeschichte streitet: Zählt nur das Werk (und die Biografie nicht) oder müssen wir beide verstehen?",
             "Neuere Ansätze sagen: Das Werk ist nicht autobiografisch, aber es ist geprägt von Erfahrung. Seine Dunkeltechnik kommt aus innerer Angst, nicht Kunstwahl allein."
           ]
         },
@@ -6610,7 +6598,7 @@
     },
     {
       "id": "Kg4",
-      "titel": "Bildvergleiche: Wie stehe ich Zeit?",
+      "titel": "Bildvergleiche: Wie steht ein Werk in seiner Zeit?",
       "dauer": "ca. 25 Min.",
       "quelle": "nach Bildvergleich-Methode (Formal vs. Ikonografisch); zwei konstruierte oder benannte Werke",
       "lernziel": "Zwei Werke vergleichen und ihre Zeit-Differenz sehen.",
@@ -6682,7 +6670,7 @@
   "bonus": [
     {
       "id": "Kg6",
-      "titel": "Ein Museum kuratie ren: Perspektive und Ausstellung (Bonus, später)"
+      "titel": "Ein Museum kuratieren: Perspektive und Ausstellung (Bonus, später)"
     }
   ],
   "alltag": {
@@ -6713,7 +6701,7 @@
         "Neue Forschung und neue Perspektiven schreiben Geschichte um. Das ist nicht Mangel, sondern Stärke."
       ],
       [
-        "Museum-Kuratie ren ist kunsthistorisches Handwerk.",
+        "Museumskuratieren ist kunsthistorisches Handwerk.",
         "Auswahl, Hängung, Kontext – das sind Entscheidungen mit Kunstgeschichte-Wissen."
       ],
       [
@@ -6725,7 +6713,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Berufsfelder: Museen (Kuratierung, Vermittlung), Hochschullehre und Forschung, Kunsthandel und Auktionshäuser, Denkmalschutz, Restaurierung, Kunstkritik.",
+      "Berufsfelder: Museen (Kuratieren, Vermittlung), Hochschullehre und Forschung, Kunsthandel und Auktionshäuser, Denkmalschutz, Restaurierung, Kunstkritik.",
       "Spezialisierung: Zusatzqualifikationen in Konservierung, Ausstellungsdesign, spezialisierter Kunstgeschichte (Fotografie, Medienkunst) oder Kunstkritik möglich.",
       "Stellen- und Gehaltszahl speziell für Kunstgeschichte nicht verfügbar. Beobachtung: Museum-Stellen sind begrenzt; Kunsthandel und freie Kunstkritik sind Alternativen, brauchen aber oft Networking."
     ],
@@ -6849,7 +6837,7 @@
               "k": 1
             },
             {
-              "t": "Viele Grautöne mit dezentes Rot.",
+              "t": "Viele Grautöne mit dezentem Rot.",
               "k": 2
             },
             {
@@ -6898,7 +6886,7 @@
           "titel": "Warum Rembrandt berühmt ist, Artemisia Gentileschi aber lange unbekannt",
           "absaetze": [
             "Kunstgeschichte war lange Männer-Geschichte. Frauen malten, aber ihre Werke wurden als ‚Handwerk' oder Ehemänner zugeschrieben. Artemisia Gentileschi war eine der besten Barock-Malerinnen – aber ihr Name steht seit 100 Jahren wieder in Kunstbüchern.",
-            "Modernes Kunstunterricht erzählt anders: Welche Künstlerinnen kenne ich? Warum kennte ich sie nicht? Was hat das mit Macht und Geschichte zu tun?"
+            "Moderner Kunstunterricht erzählt anders: Welche Künstlerinnen kenne ich? Warum kenne ich sie nicht? Was hat das mit Macht und Geschichte zu tun?"
           ]
         },
         {
@@ -6941,14 +6929,14 @@
           "titel": "Die Skizze ist das Werk, nicht nur die Vorbereitung",
           "absaetze": [
             "Leonardo da Vinci hat tausende Skizzen hinterlassen, mehr als Gemälde. Sie zeigen: Kunstmachen ist Fragen stellen, Prüfen, Verwerfen, Neu-anfangen. Die ‚Vollendung' ist oft nur eine Variante, nicht das Ziel.",
-            "Kunstunterricht, der nur auf Resultat schaut, missverstellt den Prozess. Es geht um: Versuch, Feedback, Überarbeitung."
+            "Kunstunterricht, der nur auf das Resultat schaut, verstellt den Blick auf den Prozess. Es geht um: Versuch, Feedback, Überarbeitung."
           ]
         },
         {
           "typ": "text",
           "titel": "Ein Fallbeispiel",
           "absaetze": [
-            "Jono (13 Jahre) zeichnet ein Porträt. Die Nase stimmt nicht. Die erste Reaktion ist: Wegwerfen. Die bessere Antwort ist: Warum stimmt sie nicht? (Zu groß? Falsche Position?) Üben. Wieder versuchlich, und die zweite Fassung ist nicht perfekt, aber bewusster."
+            "Jono (13 Jahre) zeichnet ein Porträt. Die Nase stimmt nicht. Die erste Reaktion ist: Wegwerfen. Die bessere Antwort ist: Warum stimmt sie nicht? (Zu groß? Falsche Position?) Üben. Wieder versuchen, und die zweite Fassung ist nicht perfekt, aber bewusster."
           ]
         }
       ]
@@ -7005,7 +6993,7 @@
           "frage": "Eine Schülerin sagt: ‚Ich kann nicht zeichnen.' Was ist die richtige Antwort?",
           "optionen": [
             {
-              "t": "‚Du kannst Kunstgeschichte verstehen, Farbe einsetzen, Kritik üben – das ist auch Kunstkunst. Zeichnung ist eine Technik, die man übt, keine Gabe.'",
+              "t": "‚Du kannst Kunstgeschichte verstehen, Farbe einsetzen, Kritik üben – das ist auch Kunst. Zeichnung ist eine Technik, die man übt, keine Gabe.'",
               "ok": true
             },
             {
@@ -7016,7 +7004,7 @@
             {
               "t": "Kunstunterricht ist nicht für dich.",
               "ok": false,
-              "warum": "Das ist false. Kunst ist für alle."
+              "warum": "Das ist falsch. Kunst ist für alle."
             },
             {
               "t": "Talent ist alles, entweder du hast es oder nicht.",
@@ -7160,7 +7148,7 @@
               "k": 2
             },
             {
-              "t": "Fichte in der Sonne",
+              "t": "Kiefer in der Sonne",
               "k": 0
             },
             {
@@ -7169,7 +7157,7 @@
             }
           ],
           "hinweis": "Licht und Feuchte bestimmen Auswahl. Trockenheit = Birke/Kiefer. Nässe = Erle. Mittel = Buche.",
-          "erklaerung": "Frage: Wie viel Licht kommt, wie ist der Wassserhaushalt?"
+          "erklaerung": "Frage: Wie viel Licht kommt, wie ist der Wasserhaushalt?"
         },
         {
           "typ": "rechnen",
@@ -7358,13 +7346,13 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Park 2 ha mit Regenwasser-Rückhalt: 1 ha versiegelt (Platz, Wege), 1 ha bepflanzt. Regen 100 mm: Wasser 1 ha × 100 mm = 100 m³ Rohboden, aber 70 % versickert (gute Durchlässigkeit). Wie viel verbleibt zur Ableitung?",
-          "hinweis": "100 m³ × 0,3 = 30 m³, Rest versickert ins Grundwasser.",
+          "frage": "Park 2 ha mit Regenwasser-Rückhalt: 1 ha versiegelt (Platz, Wege), 1 ha bepflanzt. Regen 100 mm: Wasser 1 ha × 100 mm = 1.000 m³ Regenwasser, aber 70 % versickert (gute Durchlässigkeit). Wie viel verbleibt zur Ableitung?",
+          "hinweis": "1 ha = 10.000 m²; 10.000 m² × 0,1 m = 1.000 m³. 1.000 m³ × 0,3 = 300 m³, der Rest versickert ins Grundwasser.",
           "felder": [
             {
               "label": "Regenwasser gesamt (m³)",
               "einheit": "m³",
-              "loesung": 100,
+              "loesung": 1000,
               "tol": 0
             },
             {
@@ -7376,11 +7364,11 @@
             {
               "label": "Zur Ableitung nötig (m³)",
               "einheit": "m³",
-              "loesung": 30,
+              "loesung": 300,
               "tol": 0
             }
           ],
-          "erklaerung": "100 m³ Regen, 70 m³ versickern, nur 30 m³ müssen abgeleitet werden. Das entlastet die Kanalisation."
+          "erklaerung": "1.000 m³ Regen, 700 m³ versickern, nur 300 m³ müssen abgeleitet werden. Das entlastet die Kanalisation."
         }
       ]
     },
@@ -7395,7 +7383,7 @@
           "typ": "text",
           "titel": "Skizze und Plan",
           "absaetze": [
-            "Ein Entwurf beginnt mit Skizzen: Raum spüren, Ideen festhalten. Dann folgt der Generalplan (Maßstab 1:200, 1:100): Bäume, Wege, Bänke, Beleuchtung genau positioniert. Material-Auswahl folgt: Gehwege aus Granitpflaster (teuer, dauerhaft) oder Asphal (billig, braucht Instandhaltung)? Bänke aus Holz (warm, aber Verwitterung) oder Stahl (robust, aber kalt)?",
+            "Ein Entwurf beginnt mit Skizzen: Raum spüren, Ideen festhalten. Dann folgt der Generalplan (Maßstab 1:200, 1:100): Bäume, Wege, Bänke, Beleuchtung genau positioniert. Material-Auswahl folgt: Gehwege aus Granitpflaster (teuer, dauerhaft) oder Asphalt (billig, braucht Instandhaltung)? Bänke aus Holz (warm, aber Verwitterung) oder Stahl (robust, aber kalt)?",
             "Der Entwurf zeigt auch Perspektive-Skizzen: Wie sieht es von der Bank aus? Welchen Blick hat man?"
           ]
         },
@@ -7475,7 +7463,7 @@
         "Ein Baum braucht 20 Jahre zum Wachsen; die schöne Perspektive-Skizze ist erst in 20 Jahren da."
       ],
       [
-        "Nachhaltigkeitsideen sind teuer oder konflikt-reich.",
+        "Nachhaltigkeitsideen sind teuer oder konfliktreich.",
         "Regenwasser-Rückhalt spart Kanal, aber ein Becken braucht Raum und pflege."
       ],
       [
@@ -7875,7 +7863,7 @@
     "beispiel": "Beispiel: TU Dresden, Diplom Maschinenbau (Profil Luft- und Raumfahrttechnik, 2026). Modulhandbuch nicht ausführlich gelesen; Anfangsinhalte aus Studienordnung und Anderson/Sutton-Lehrbüchern.",
     "punkte": [
       "Im 1. Semester stehen Module aus zwei Säulen: Grundlagen (Mechanik, Thermodynamik, Mathematik) und Luft-/Raumfahrt-Spezifik (Aerodynamik, Triebwerk, Strukturen).",
-      "Die Regelstudienzeit ist nicht genau angegeben, aber typisch sieben Semester für einen Diplomstudiengang.",
+      "Die Regelstudienzeit ist nicht genau angegeben, aber typisch zehn Semester für einen Diplomstudiengang.",
       "Typische Projekte sind: Flugzeug-Design (CAD, Aerodynamik-Simulation), Triebwerk-Thermodynamik, Bahnberechnungen, strukturelle Analysen (FEM).",
       "Zugang: allgemeine oder fachgebundene Hochschulreife.",
       "Das Fach hat rund 8.285 Studierende, etwa 17 % Frauen und 26 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
@@ -7895,7 +7883,7 @@
       ],
       [
         "Simulation ersetzt teure Tests.",
-        "Ein Flugzeug-Design wird in CAD entworfen, in CFD (Computational Fluid Dynamics) simuliert, bevor das erste Modell fliegt. Die Simulationen sind physikalisch exakt – das erspart Prototyp-Fehler."
+        "Ein Flugzeug-Design wird in CAD entworfen, in CFD (Computational Fluid Dynamics) simuliert, bevor das erste Modell fliegt. Die Simulationen sind gute Näherungen und ersparen viele Prototyp-Fehler, ersetzen aber nie vollständig den realen Test."
       ],
       [
         "Internationale Kooperation ist normal.",
@@ -8117,7 +8105,7 @@
         "Studierende der Luft- und Raumfahrttechnik (Wintersemester 2025/26)"
       ],
       [
-        "7",
+        "10",
         "Semester Regelstudienzeit (Diplomstudiengang, typisch)"
       ],
       [
@@ -8229,9 +8217,9 @@
               "warum": "Das Material ändert nicht die Hebelwirkung."
             },
             {
-              "t": "Weil man weniger Kraft braucht, wenn man weiter weg vom Drehpunkt angreift.",
+              "t": "Weil der Schraubenschlüssel die Schraube festhält.",
               "ok": false,
-              "warum": "Das ist richtig beschrieben, aber das ist genau die Definition des Hebelarms."
+              "warum": "Nein: Der Schlüssel hält die Schraube nicht fest, er verlängert den Hebelarm."
             }
           ],
           "erklaerung": "Je länger der Hebelarm, desto größer das Drehmoment bei gleicher Kraft. Das ist das Hebelgesetz, es gilt überall in der Mechanik."
@@ -8369,7 +8357,7 @@
           "frage": "Ein Heizregler hat Verstärkung K = 1 (schwach) und dann K = 10 (stark). Welcher pendelt eher?",
           "optionen": [
             {
-              "t": "Der starke mit K = 10. Er üберkorrigiert jede kleine Abweichung und bringt das System zum Schwingen.",
+              "t": "Der starke mit K = 10. Er überkorrigiert jede kleine Abweichung und bringt das System zum Schwingen.",
               "ok": true
             },
             {
@@ -8811,8 +8799,8 @@
         "Semester Regelstudienzeit (Diplomstudiengang)"
       ],
       [
-        "100",
-        "Stunden Drehmoment und Kraft: von Hebelarm zur Roboterkraft (konstruiert)"
+        "9",
+        "N·m Drehmoment im Beispiel: 15 N Last, 0,6 m Hebelarm (konstruiert)"
       ]
     ],
     "zahlenQuelle": "Quellen: Statistisches Bundesamt (Studierende); Studienordnung Diplom Mechatronik, TU Dresden (2024); Czichos, Mechatronik – Grundlagen und Anwendungen technischer Systeme (Springer, 2008), Kap. 1–3; Roloff/Matek, Maschinenelemente (Hanser, 2019)."
@@ -9008,7 +8996,7 @@
             {
               "label": "3-Minuten-Lied",
               "einheit": "MB",
-              "loesung": 50.4,
+              "loesung": 31.7,
               "tol": 0.1
             }
           ],
@@ -9028,11 +9016,11 @@
             {
               "label": "10-Minuten-Gespräch",
               "einheit": "MB",
-              "loesung": 1.92,
-              "tol": 0.05
+              "loesung": 19.2,
+              "tol": 0.1
             }
           ],
-          "erklaerung": "16.000 · 2 = 32.000 Bytes/s. 32.000 · 600 = 19.200.000 Bytes ≈ 1,92 MB. Ohne Kompression ist das noch handhabbar (mobiles Datenvolumen). Mit Opus oder AAC-Codec sinkt das auf 50–100 kB (20× Kompression)."
+          "erklaerung": "16.000 · 2 = 32.000 Bytes/s. 32.000 · 600 = 19.200.000 Bytes ≈ 19,2 MB. Ohne Kompression ist das noch handhabbar (mobiles Datenvolumen). Mit Opus oder AAC-Codec sinkt das auf etwa 1 MB (rund 20× Kompression)."
         },
         {
           "typ": "wahl",
@@ -9170,7 +9158,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Website hat 50 Produktfotos, je 2 MB als BMP. Der Webserver übertragen lässt 50 × 2 = 100 MB. Mit JPEG (90 % Kompression) sind es nur 10 MB. Die Webseite lädt bei 10 Mbit/s. Wie lange dauert es mit BMP? Mit JPEG?",
+          "frage": "Eine Website hat 50 Produktfotos, je 2 MB als BMP. Der Webserver muss 50 × 2 = 100 MB übertragen. Mit JPEG (90 % Kompression) sind es nur 10 MB. Die Webseite lädt bei 10 Mbit/s. Wie lange dauert es mit BMP? Mit JPEG?",
           "hinweis": "Zeit = Größe : Bandbreite. 100 MB : 10 Mbit/s. 10 MB : 10 Mbit/s. Bits und Bytes: 1 Byte = 8 Bits.",
           "felder": [
             {
@@ -9212,7 +9200,7 @@
               "warum": "Nicht ganz. Besser passt: Weil nicht alle Browser und Programme es unterstützen."
             }
           ],
-          "erklaerung": "WebP ist technisch besser (25–35 % kleiner als JPEG bei gleicher Qualität). Aber Browswer-Unterstützung (2010er Jahre, still not universal in 2026) und Fallbacks (PNG/JPEG) sind nötig für Webseiten. Deshalb nutzt man oft <picture>-Tags im HTML: WebP für neue Browser, JPEG für alte."
+          "erklaerung": "WebP ist technisch besser (25–35 % kleiner als JPEG bei gleicher Qualität). Aber Browser-Unterstützung (2010er Jahre, still not universal in 2026) und Fallbacks (PNG/JPEG) sind nötig für Webseiten. Deshalb nutzt man oft <picture>-Tags im HTML: WebP für neue Browser, JPEG für alte."
         }
       ]
     }
@@ -9533,7 +9521,7 @@
       ],
       [
         "2.560 × 1440",
-        "Bildpunkte einer Full-HD-Auflösung (konstruiert)"
+        "Bildpunkte einer WQHD-Auflösung (konstruiert)"
       ]
     ],
     "zahlenQuelle": "Quellen: Statistisches Bundesamt (Studierende); Studienordnung Bachelor Medieninformatik, TU Dresden (2016); Herczeg, Einführung in die Medieninformatik (Oldenbourg, 2007); Schmitz u.a., Kompendium Medieninformatik (X.media.press, 2007)."
@@ -9595,16 +9583,16 @@
             {
               "label": "90-Minuten-Sendung",
               "einheit": "GB",
-              "loesung": 50.4,
-              "tol": 0.1
+              "loesung": 840,
+              "tol": 1
             }
           ],
-          "erklaerung": "1920 · 1080 · 3 · 25 = 155.520.000 Bytes/s ≈ 155,5 MB/s. 155.520.000 · 5400 s : 1 Milliarde ≈ 50,4 GB. Das ist riesig – deshalb komprimiert man mit H.264 oder H.265 (10:1 bis 50:1)."
+          "erklaerung": "1920 · 1080 · 3 · 25 = 155.520.000 Bytes/s ≈ 155,5 MB/s. 155.520.000 · 5400 s = 839.808.000.000 Bytes ≈ 840 GB. Das ist riesig – deshalb komprimiert man mit H.264 oder H.265 (10:1 bis 50:1)."
         },
         {
           "typ": "rechnen",
           "frage": "4K (3840 × 2160) braucht pro Pixel das Vierfache der Daten als Full-HD. Eine 4K-Sendung in Full-HD-Auflösung kopiert (nicht wirklich 4K). Wie viel Speicher sparen Sie? Eine 4K-Sendung von 2 Stunden unkomprimiert (H.264 etwa 50:1 Kompression): Wie viel Gigabyte?",
-          "hinweis": "4K = 4× Pixel von Full-HD. Speichern als Full-HD = 1/4 der Daten. 90 Minuten mit H.264 (50:1) von 50,4 GB.",
+          "hinweis": "4K = 4× Pixel von Full-HD = 4 × 155,52 MB/s ≈ 622 MB/s. 2 Stunden = 7200 s. Dann durch 50 teilen.",
           "felder": [
             {
               "label": "Full-HD statt 4K, Ersparnis",
@@ -9615,11 +9603,11 @@
             {
               "label": "2 Std. 4K mit H.264",
               "einheit": "GB",
-              "loesung": 20,
-              "tol": 2
+              "loesung": 90,
+              "tol": 3
             }
           ],
-          "erklaerung": "4K hat 4× Pixel, also 4× Speicher (620 GB in 90 Min ohne Kompression). Full-HD ist 1/4, sparen 75 %. Mit H.264 (50:1): 620 : 50 ≈ 12 GB. 2 Stunden sind etwa 20 GB (etwas mehr, Schwankungen)."
+          "erklaerung": "4K hat 4× Pixel, also 4× Speicher: rund 622 MB/s, in 90 Minuten etwa 3.360 GB ohne Kompression. Full-HD ist 1/4 davon, spart also 75 %. Für 2 Stunden sind es 622 MB/s · 7200 s ≈ 4.480 GB; mit H.264 (50:1) bleiben etwa 90 GB."
         },
         {
           "typ": "wahl",
@@ -9729,14 +9717,14 @@
           "typ": "text",
           "titel": "Eine Kamera sieht weniger als ein Auge",
           "absaetze": [
-            "Das menschliche Auge sieht einen Dynamikumfang (Verhältnis hellest zu dunkelst) von etwa 100.000:1 (20 Blendenstufen). Eine HD-TV-Kamera sieht etwa 1.000:1 (10 Blendenstufen). Das heißt: In einer Szene mit Fenster (hell) und Schrank (dunkel) muss die Kamera entscheiden: Belichte auf das Fenster (dann ist der Schrank schwarz) oder auf den Schrank (dann ist das Fenster weiß). Das ist der Belichtungs-Trade-off.",
+            "Das menschliche Auge sieht einen Dynamikumfang (Verhältnis hellst zu dunkelst) von etwa 100.000:1 (rund 17 Blendenstufen). Eine HD-TV-Kamera sieht etwa 1.000:1 (10 Blendenstufen). Das heißt: In einer Szene mit Fenster (hell) und Schrank (dunkel) muss die Kamera entscheiden: Belichte auf das Fenster (dann ist der Schrank schwarz) oder auf den Schrank (dann ist das Fenster weiß). Das ist der Belichtungs-Trade-off.",
             "Mit HDR (High Dynamic Range, moderne 4K-Kameras) sind es 100.000:1 oder mehr – fast wie das Auge. Aber auch HDR hat Grenzen, und die Speicherung ist größer."
           ]
         },
         {
           "typ": "rechnen",
           "frage": "Eine Blendenstufe verdoppelt oder halbiert das Licht. Blende 1:1,4 lässt doppelt so viel Licht durch wie Blende 1:2. Eine Szene mit Fenster (500 Lux) und Schrank (5 Lux) – wie viele Blendenstufen Unterschied? Eine Kamera mit 10 Blendenstufen Dynamikumfang: Welche Stelle (Fenster oder Schrank) wird überexponiert (weiß) oder unterexponiert (schwarz)?",
-          "hinweis": "Dynamikumfang = log₂(hellst : dunkelst) = log₂(500 : 5) = log₂(100). 2¹⁰ = 1024 ≈ 100. Kamera kann 10 Stufen, Szene braucht knapp 10, also ist eine Stelle an der Grenze.",
+          "hinweis": "Dynamikumfang = log₂(hellst : dunkelst) = log₂(500 : 5) = log₂(100). 2¹⁰ = 1024 ≈ 100. Die Kamera kann 10 Stufen, die Szene braucht nur etwa 6,6; sie passt also gut hinein.",
           "felder": [
             {
               "label": "Blendenstufen Unterschied",
@@ -9745,7 +9733,7 @@
               "tol": 0.1
             }
           ],
-          "erklaerung": "500 : 5 = 100 = 2^x. x = log₂(100) ≈ 6,64 Blendenstufen. Optimal belichtete Kamera mit 10 Stufen kann das speichern, aber es ist knapp. Eine Belichtung kann sich nicht optimal für beide durchsetzen."
+          "erklaerung": "500 : 5 = 100 = 2^x. x = log₂(100) ≈ 6,64 Blendenstufen. Eine Kamera mit 10 Stufen kann das speichern, mit Reserve. Kritisch wird es erst, wenn die Szene mehr als 10 Stufen umfasst; dann muss man sich zwischen Fenster und Schrank entscheiden."
         },
         {
           "typ": "wahl",
@@ -9948,8 +9936,8 @@
         "Eine schöne Kamera filmt nichts ohne gutes Licht. Studio-Beleuchtung ist Handwerk und Physik."
       ],
       [
-        "Standards ändern langsam.",
-        "ITU-Standards seit den 1950ern, SMPTE seit den 1920ern. Wer ein Fernsehstudio baut, liest Standards – nicht erfindert sie neu."
+        "Standards ändern sich langsam.",
+        "ITU-Standards seit den 1950ern, SMPTE seit den 1920ern. Wer ein Fernsehstudio baut, liest Standards – nicht erfindet sie neu."
       ],
       [
         "A",
@@ -10315,7 +10303,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Filmproduktion dreht eine Film und zeigt zwei Versionen: Version A ist Horror (düster, Jump Scares, Musik), Version B ist Komödie (gleiche Szenen, aber mit lustigem Timing, Musik, Zoom). Eine Test-Gruppe (100 Personen) schaut beide. Bei Horror sind 70 erschrocken; bei Komödie sind 60 amüsiert. Der gleiche Rohfilm wirkt anders – warum?",
+          "frage": "Eine Filmproduktion dreht einen Film und zeigt zwei Versionen: Version A ist Horror (düster, Jump Scares, Musik), Version B ist Komödie (gleiche Szenen, aber mit lustigem Timing, Musik, Zoom). Eine Test-Gruppe (100 Personen) schaut beide. Bei Horror sind 70 erschrocken; bei Komödie sind 60 amüsiert. Der gleiche Rohfilm wirkt anders – warum?",
           "hinweis": "Vergleiche die Reaktions-Rates: Angst bei Horror 70%, Lachen bei Komödie 60%.",
           "felder": [
             {
@@ -10363,7 +10351,7 @@
               "warum": "Hollywood verstärkt es, aber Genre existierte vor Hollywood."
             }
           ],
-          "erklaerung": "Genre ist nicht etwas Arbiträres; es ist eine Reaktion auf dauerhafte menschliche Gefühle und Konflikte. Das ist warum sie überdauern."
+          "erklaerung": "Genre ist nicht etwas Arbiträres; es ist eine Reaktion auf dauerhafte menschliche Gefühle und Konflikte. Deshalb überdauern sie."
         }
       ]
     },
@@ -10379,25 +10367,25 @@
           "titel": "Medien zeigen nicht die Welt, sondern eine Auswahl",
           "absaetze": [
             "Welche Berufe sieht man in Serien? Oft: Arzt, Anwalt, Polizei, Lehrer. Wenig: Schreiner, Busfahrer, Putzfrau. Das ist Repräsentation. Welche Kulturen? Oft: weiß, wohlhabend. Wenig: arm, nicht-europäisch. Welche Körper? Oft: schlank, jung, ohne Behinderung. Das ist Bias.",
-            "Repräsentation prägt Verständnis: Wenn alle Schurken dunkel sind, vergißt der Zuschauer die weißen Schurken. Wenn alle Frauen jung sind, wirkt Älterwerden wie ein Fehler. Medienvertreter mit Bias haben Macht."
+            "Repräsentation prägt Verständnis: Wenn alle Schurken dunkel sind, vergisst der Zuschauer die weißen Schurken. Wenn alle Frauen jung sind, wirkt Älterwerden wie ein Fehler. Medienvertreter mit Bias haben Macht."
           ]
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Fernsehserie mit 50 Episoden zeigt über alle Episoden: 20 Ärzte, 15 Anwälte, 10 Polizisten, 5 Handwerker, 10 Arbeitslose. Die reale Verteilung ist 5 % Ärzte, 2 % Anwälte, 2 % Polizisten, 25 % Handwerker, 5 % Arbeitslose. Welche Gruppe ist überrepräsentiert, welche unterschätzt?",
+          "frage": "Eine Fernsehserie zeigt über alle Episoden insgesamt 50 Berufsdarstellungen: 20 Ärzte, 12 Anwälte, 8 Polizisten, 5 Handwerker, 5 Arbeitslose. Die reale Verteilung ist 5 % Ärzte, 2 % Anwälte, 2 % Polizisten, 25 % Handwerker, 5 % Arbeitslose. Welche Gruppe ist überrepräsentiert, welche unterschätzt?",
           "hinweis": "Vergleiche Serien-Rate mit Realität.",
           "felder": [
             {
-              "label": "Ärzte: Serie vs. Realität",
-              "einheit": "%vs%",
-              "loesung": 20,
+              "label": "Ärzte: Anteil in der Serie",
+              "einheit": "%",
+              "loesung": 40,
               "tol": 2
             },
             {
-              "label": "Handwerker: Serie (als %) vs. Realität",
-              "einheit": "%vs%",
+              "label": "Handwerker: Anteil in der Serie",
+              "einheit": "%",
               "loesung": 10,
-              "tol": 25
+              "tol": 2
             },
             {
               "label": "Unterschätzt am meisten:",
@@ -10406,7 +10394,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "Serie: Ärzte 40 %, Anwälte 30 %, Polizisten 20 %, Handwerker 10 %, Arbeitslose 20 %. Realität: Ärzte 5 %, Anwälte 2 %, Polizisten 2 %, Handwerker 25 %, Arbeitslose 5 %. Ärzte und Anwälte sind überrepräsentiert (8x, 15x), Handwerker unterschätzt (2,5x weniger). Das formt das Verständnis: Prestige-Berufe sichtbar, Handwerk unsichtbar."
+          "erklaerung": "Serie: Ärzte 40 %, Anwälte 24 %, Polizisten 16 %, Handwerker 10 %, Arbeitslose 10 %. Realität: Ärzte 5 %, Anwälte 2 %, Polizisten 2 %, Handwerker 25 %, Arbeitslose 5 %. Ärzte und Anwälte sind überrepräsentiert (8x, 12x), Handwerker unterschätzt (2,5x weniger). Das formt das Verständnis: Prestige-Berufe sichtbar, Handwerk unsichtbar."
         },
         {
           "typ": "zuordnen",
@@ -10475,7 +10463,7 @@
           "titel": "Eine Kamera zeigt nicht die Wahrheit",
           "absaetze": [
             "Eine Kamera hat ein Objektiv mit Brennweite. Eine Weitwinkel-Linse (20 mm) verzerrt die Perspektive (Ohren groß, Nase klein). Ein Tele-Objektiv (200 mm) bearbeitet den Raum und macht weit entfernte Dinge größer. Dazu kommt Licht: Ein von oben beleuchtetes Gesicht wirkt Autorität, von unten beleuchtet wirkt es unheimlich. Hintergrund: scharfgestellt wirkt nah, unscharf wirkt entfernt.",
-            "Diese formalen Mittel sind nicht böse, sondern Werkzeug. Ein Journalist kann einerseits ein Politikers verherrlichen (Gegenlicht, Weitwinkel, dramatische Musik) oder zerstören (Schnappschuss mit schiefer Miene, Unflattering Beleuchtung). Das Rohstoff (Realität) ist das gleiche, aber die Aussage ist eine andere."
+            "Diese formalen Mittel sind nicht böse, sondern Werkzeug. Ein Journalist kann einerseits einen Politiker verherrlichen (Gegenlicht, Weitwinkel, dramatische Musik) oder zerstören (Schnappschuss mit schiefer Miene, Unflattering Beleuchtung). Der Rohstoff (die Realität) ist das gleiche, aber die Aussage ist eine andere."
           ]
         },
         {
@@ -10495,7 +10483,7 @@
               "k": 1
             },
             {
-              "t": "Scharf fokussiert auf die Person, Hintergrund unscharff",
+              "t": "Scharf fokussiert auf die Person, Hintergrund unscharf",
               "k": 0
             },
             {
@@ -10512,7 +10500,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Nachrichtenagentur hat ein Foto eines Politikers: Kamera 30° von oben (Schwächung), schlechte Beleuchtung von links (Schatten), Hintergrund unscharfff. Ein anderes Photo von einem Rivalen: Kamera 15° von unten (Verstärkung), Gegenlicht dramatisch, Hintergrund dunkel. Der Journalist arrangiert: Erste zeigen, oder zweite? Die erste schwächt den Rivalen. Warum ist das ein ethisches Problem?",
+          "frage": "Eine Nachrichtenagentur hat ein Foto eines Politikers: Kamera 30° von oben (Schwächung), schlechte Beleuchtung von links (Schatten), Hintergrund unscharf. Ein anderes Photo von einem Rivalen: Kamera 15° von unten (Verstärkung), Gegenlicht dramatisch, Hintergrund dunkel. Der Journalist arrangiert: Erste zeigen, oder zweite? Die erste schwächt den Rivalen. Warum ist das ein ethisches Problem?",
           "hinweis": "Fotografieren ist nicht neutral; Bildwahl ist Redaktion (Wahrheit wählen).",
           "felder": [
             {
@@ -10570,7 +10558,7 @@
           "titel": "Medienkonsum ist nicht neutral",
           "absaetze": [
             "Zu viel Bildschirmzeit (> 3 Stunden pro Tag) ist mit schlechterem Schlaf, geringerer Aufmerksamkeit, höherer Angst (bei Drama, News) und mehr Einsamkeit (Pseudo-Kontakt statt echte Freunde) verknüpft. Zu wenig Bildschirm (< 20 Min. Lesen pro Tag) ist mit geringerer Lesekompetenz verknüpft. Es gibt ein Optimum, wahrscheinlich 60–90 Min. pro Tag, aufgeteilt auf verschiedene Medien.",
-            "Algorithmen verstärken Effekte: Wenn du Horror schaust, zeigt dir Netflix mehr Horror. Wenn du politische Videos schaust, zeigt dir YouTube immer Extremeres. Das ist nicht böse, es ist Business. Aber es hat Effekt auf Wahrnehmung, Angst, Isolaton."
+            "Algorithmen verstärken Effekte: Wenn du Horror schaust, zeigt dir Netflix mehr Horror. Wenn du politische Videos schaust, zeigt dir YouTube immer Extremeres. Das ist nicht böse, es ist Business. Aber es hat Effekt auf Wahrnehmung, Angst, Isolation."
           ]
         },
         {
@@ -10619,7 +10607,7 @@
             },
             {
               "links": "6 Stunden Handy pro Tag (Instagram, TikTok)",
-              "rechts": "Isolaton, Angst, Vergleich"
+              "rechts": "Isolation, Angst, Vergleich"
             },
             {
               "links": "1 Stunde YouTube Educational (Sprache, Handwerk) pro Tag",
@@ -10673,7 +10661,7 @@
     "punkte": [
       "Im 1. Semester stehen Einführung in die Medienwissenschaft, Mediengeschichte, Bildanalyse, Praktische Ausbildung (Video, Fotografie, Schnitt).",
       "Das Studium verbindet Theorie (Wie wirkt Film?) mit Praxis (Wie drehe und schneide ich einen Film?).",
-      "Praktika und Produktionen sind integral; viele Studierenden arbeiten in Filmproduktion oder Sendeanstalten.",
+      "Praktika und Produktionen sind integral; viele Studierende arbeiten in Filmproduktion oder Sendeanstalten.",
       "Typische Orte: Fernsehsendeanstalten, Filmproduktion, Filmfestivals, Streaming-Dienste, Werbung, Dokumentation, Archiv.",
       "Das Fach hat rund 13.350 Studierende, etwa 74 % Frauen und 10 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
@@ -10903,13 +10891,13 @@
           "titel": "Das Herz erzeugt schwache Ströme",
           "absaetze": [
             "Ein EKG (Elektrokardiogramm) misst elektrische Spannungen an der Körperoberfläche, die vom Herzmuskel stammen. Die Spannung ist klein (etwa 1 Millivolt = 0,001 Volt) und braucht verstärkt zu werden. Dazu kommt Rauschen: 50-Hz-Netzstrom (Strom aus der Steckdose), Muskelzuckungen, Bewegungsartefakte. Das EKG-Gerät muss das 50-Hz-Rauschen filtern, ohne die Herzfrequenz (etwa 1 Hz = 60 bpm) zu zerstören.",
-            "Ein modernes EKG-Gerät verstärkt das Signal 1000× bis 10.000× und filtert das Rauschen mit Hochpass (> 0,1 Hz) und Tiefpass (< 100 Hz). Die Abtastfrequenz ist mindestens 500 Hz (nach Nyquist: 2× Bandbreite)."
+            "Ein modernes EKG-Gerät verstärkt das Signal 1000× bis 10.000× und filtert das Rauschen mit einem Hochpass (ab 0,1 Hz), einem Tiefpass (bis etwa 100 Hz) und einem Kerbfilter (Notch), der gezielt 50 Hz sperrt. Die Abtastfrequenz ist mindestens 500 Hz (nach Nyquist: 2× Bandbreite)."
           ]
         },
         {
           "typ": "rechnen",
-          "frage": "Eine EKG-Messung: Rohsignal am Sensor 1 mV (sehr schwach), 50 Hz Netzstrom überlagert (auch etwa 1 mV). Das Gerät verstärkt 1000×, beide werden zu 1 Volt. Ein Hochpass-Filter sperrt 50 Hz (und darunter), ein Tiefpass-Filter sperrt über 100 Hz. Wie viel Verstärkung bleibt für das 1-Hz-Herzfrequenz-Signal (vereinfacht)?",
-          "hinweis": "Hochpass (> 0,1 Hz) lässt 1 Hz durch. Tiefpass (< 100 Hz) lässt 1 Hz durch. 50 Hz wird gesperrt. Verstärkung = 1000 (vereinfacht).",
+          "frage": "Eine EKG-Messung: Rohsignal am Sensor 1 mV (sehr schwach), 50 Hz Netzstrom überlagert (auch etwa 1 mV). Das Gerät verstärkt 1000×, beide werden zu 1 Volt. Ein Hochpass sperrt sehr tiefe Frequenzen (unter 0,1 Hz), ein Tiefpass sperrt über 100 Hz, und ein Kerbfilter sperrt genau 50 Hz. Wie viel Verstärkung bleibt für das 1-Hz-Herzfrequenz-Signal (vereinfacht)?",
+          "hinweis": "Hochpass (ab 0,1 Hz) lässt 1 Hz durch. Tiefpass (bis 100 Hz) lässt 1 Hz durch. Der Kerbfilter sperrt 50 Hz. Verstärkung = 1000 (vereinfacht).",
           "felder": [
             {
               "label": "EKG-Signal nach Verstärkung",
@@ -10965,8 +10953,8 @@
           "typ": "text",
           "titel": "360-Grad-Röntgenaufnahmen und Rechenpower",
           "absaetze": [
-            "Ein CT-Scanner dreht eine Röntgenröhre 360 Grad um den Patienten und macht hunderte Aufnahmen. Ein Computer berechnet aus allen Aufnahmen (Rekonstruktion) ein 3D-Bild des Inneren. Die Auflösung ist etwa 0,5 mm (man sieht kleine Strukturen). Ein moderner CT macht Spiral-Scans: Der Patient fahrt durch die Röhre während sie dreht (schneller, weniger Bestrahlung).",
-            "Die Rechenzeit war früher Hours (1980er), heute Sekunden. Ein CT-Scan braucht 500–1000 Aufnahmen zu je 512 × 512 Pixeln. Das sind gigabytes Daten pro Scan."
+            "Ein CT-Scanner dreht eine Röntgenröhre 360 Grad um den Patienten und macht hunderte Aufnahmen. Ein Computer berechnet aus allen Aufnahmen (Rekonstruktion) ein 3D-Bild des Inneren. Die Auflösung ist etwa 0,5 mm (man sieht kleine Strukturen). Ein moderner CT macht Spiral-Scans: Der Patient fährt durch die Röhre während sie dreht (schneller, weniger Bestrahlung).",
+            "Die Rechenzeit war früher Hours (1980er), heute Sekunden. Ein CT-Scan braucht 500–1000 Aufnahmen zu je 512 × 512 Pixeln. Das sind mehrere hundert Megabyte Daten pro Scan."
           ]
         },
         {
@@ -11154,7 +11142,7 @@
           "frage": "Warum dauert die CE-Zertifizierung lange, wenn die Tests klar sind?",
           "optionen": [
             {
-              "t": "Weil viele Tests nötig sind (Sicherheit, Lebensdauer, Nebenwirkungen, Kalibrierung, Wartbarkeit), Dokumentation akribisch sein muss, und Benachrichtigte Stellen (externe Prüfer) alles kontrollieren. Der Aufwand ist berechtigt: Ein Fehler kann Menschenleben kosten.",
+              "t": "Weil viele Tests nötig sind (Sicherheit, Lebensdauer, Nebenwirkungen, Kalibrierung, Wartbarkeit), Dokumentation akribisch sein muss, und Benannte Stellen (externe Prüfer) alles kontrollieren. Der Aufwand ist berechtigt: Ein Fehler kann Menschenleben kosten.",
               "ok": true
             },
             {
@@ -11170,7 +11158,7 @@
             {
               "t": "Weil viele Tests nötig sind.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil viele Tests nötig sind (Sicherheit, Lebensdauer, Nebenwirkungen, Kalibrierung, Wartbarkeit), Dokumentation akribisch sein muss, und Benachrichtigte Stellen (externe Prüfer) alles kontrollieren."
+              "warum": "Nicht ganz. Besser passt: Weil viele Tests nötig sind (Sicherheit, Lebensdauer, Nebenwirkungen, Kalibrierung, Wartbarkeit), Dokumentation akribisch sein muss, und Benannte Stellen (externe Prüfer) alles kontrollieren."
             }
           ],
           "erklaerung": "Ein Medizingerät muss klinisch erprobt sein: Tierstudien, Labor-Tests, klinische Versuche mit Patienten, Langzeitdaten. Das dauert. Eine neue Zahnbürste kann in Monaten zertifiziert werden, ein neuer Herzschrittmacher braucht Jahre. Sicherheit ist nicht zu beeilen."
@@ -11557,7 +11545,7 @@
       "titel": "Intervalle hören und bestimmen",
       "dauer": "ca. 15 Min.",
       "quelle": "nach Ziegenrücker und Gehörbildung (Intervall-Namen, Hör-Charakteristiken, musikalisch relevante Intervalle); Noten und Hörbeispiele konstruiert",
-      "lernziel": "Unterscheid zwischen Intervallen lernen: Prime bis Oktave, rein/groß/klein/vermindert/übermäßig.",
+      "lernziel": "Unterschiede zwischen Intervallen kennenlernen: Prime bis Oktave, rein/groß/klein/vermindert/übermäßig.",
       "schritte": [
         {
           "typ": "text",
@@ -11613,7 +11601,7 @@
           "titel": "4/4-Takt ist nicht zufällig",
           "absaetze": [
             "4/4-Takt heißt: Vier Viertel-Noten pro Takt. Eine ganze Note dauert genauso lange wie vier Viertel-Noten. Ein Takt ist ein Zeitpaket, und die Zahlen beschreiben: wie viele Einheiten passen rein?",
-            "Im Walzer (3/4) sind es drei Viertel pro Takt. Im 6/8-Takt sind es sechs Achtel-Noten. Der Musik-Mathematik ist eindeutig."
+            "Im Walzer (3/4) sind es drei Viertel pro Takt. Im 6/8-Takt sind es sechs Achtel-Noten. Die Musik-Mathematik ist eindeutig."
           ]
         },
         {
@@ -11641,7 +11629,7 @@
               "k": 1
             },
             {
-              "t": "3 Viertel-Noten und 1 Achtel",
+              "t": "3 Viertel-Noten und 2 Achtel",
               "k": 0
             },
             {
@@ -11650,27 +11638,27 @@
             }
           ],
           "hinweis": "4/4-Takt = 4 Viertel-Einheiten. Alles, was genau 4 Viertel füllt, passt.",
-          "erklaerung": "Laufe dich an: Welchen Wert haben die Noten zusammen?"
+          "erklaerung": "Rechne nach: Welchen Wert haben die Noten zusammen?"
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Komposition hat 32 Takte à 4/4. Jeder Takt dauert 1 Sekunde (Tempo 60 BPM). Wie lange ist die ganze Komposition in Sekunden? In Minuten?",
-          "hinweis": "32 Takte · 1 Sekunde. Dann in Minuten teilen.",
+          "frage": "Eine Komposition hat 32 Takte à 4/4. Das Tempo ist 60 BPM, also dauert jede Viertelnote 1 Sekunde. Wie lange ist die ganze Komposition in Sekunden? In Minuten?",
+          "hinweis": "Ein 4/4-Takt hat 4 Viertel, dauert also 4 Sekunden. 32 Takte · 4 Sekunden. Dann in Minuten teilen.",
           "felder": [
             {
               "label": "Dauer in Sekunden",
               "einheit": "Sekunden",
-              "loesung": 32,
+              "loesung": 128,
               "tol": 0
             },
             {
               "label": "Dauer in Minuten",
               "einheit": "Minuten",
-              "loesung": 0.533,
+              "loesung": 2.13,
               "tol": 0.01
             }
           ],
-          "erklaerung": "32 Sekunden = knapp 32 Sekunden. 32 ÷ 60 ≈ 0,53 Minuten oder 32 Sekunden. Bei 120 BPM wäre jeder Takt 0,5 Sekunden, also die ganze Komposition 16 Sekunden."
+          "erklaerung": "32 Takte · 4 Sekunden = 128 Sekunden. 128 ÷ 60 ≈ 2,13 Minuten. Bei 120 BPM dauert eine Viertelnote 0,5 Sekunden, ein Takt 2 Sekunden und die ganze Komposition 64 Sekunden."
         }
       ]
     },
@@ -11829,7 +11817,7 @@
           "typ": "text",
           "titel": "Violine und Bratsche sind nicht dasselbe",
           "absaetze": [
-            "Beide sind Streichinstrumente, aber die Bratsche ist größer, klingt tiefer und wärmer. Eine Violine klingt brilliant und scharf. Das ist nicht Zufall: Der Größe und die Besaitung bestimmten den Klang.",
+            "Beide sind Streichinstrumente, aber die Bratsche ist größer, klingt tiefer und wärmer. Eine Violine klingt brillant und scharf. Das ist nicht Zufall: Die Größe und die Besaitung bestimmen den Klang.",
             "In einem Orchester-Arrangement stehen Instrumente nicht zufällig – sie sind sortiert: Oboe hat die Melodie, Violine stützt, Cellisten geben Tiefe. Der Arrangeur nutzt die Stärke jedes Instruments."
           ]
         },
@@ -11954,7 +11942,7 @@
       "Eine Pflegediagnose stellen: von der Beobachtung zur Einschätzung.",
       "Ethische Konflikte in der Pflege erkennen und benennen."
     ],
-    "fussnote": "Quellen: Modulhandbuch BSc Angewandte Pflegewissenschaft, HSZG (2024); Handbuch Pflegewissenschaft; Schäffer & Schwerdt, Pflegepädagogik. In eigenen Worten zusammengefasst."
+    "fussnote": "Quellen: Modulhandbuch BSc Angewandte Pflegewissenschaft, HSZG (2024); Handbuch Pflegewissenschaft; Schäffer & Schwandt, Pflegepädagogik. In eigenen Worten zusammengefasst."
   },
   "stationen": [
     {
@@ -12066,7 +12054,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Die gleiche Patientin wird zwei Stunden nach einer Mahlzeit erneut gemessen: Blutzucker 156 mg/dl (postprandial). Wie hoch ist der Unterschied zu dem nüchternen Wert? Das ist noch normal (postprandial normal: unter 140). Um wie viel Prozent ist der Nüchternwert gestiegen?",
+          "frage": "Die gleiche Patientin wird zwei Stunden nach einer Mahlzeit erneut gemessen: Blutzucker 156 mg/dl (postprandial). Wie hoch ist der Unterschied zu dem nüchternen Wert? Das ist erhöht (postprandial normal: unter 140 mg/dl). Um wie viel Prozent ist der Nüchternwert gestiegen?",
           "hinweis": "Differenz: 156 − 118. Prozent: Differenz durch Nüchternwert.",
           "felder": [
             {
@@ -12237,7 +12225,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Eine Pflegefachperson beobachtet, dass ein Patient nach dem Essen immer hustet. Sie sagt: ‚Das könnte Schluckstörungen sein.' Was ist der nächste richtige Schritt?",
+          "frage": "Eine Pflegefachperson beobachtet, dass ein Patient nach dem Essen immer hustet. Sie sagt: ‚Das könnte eine Schluckstörung sein.' Was ist der nächste richtige Schritt?",
           "optionen": [
             {
               "t": "Ärztliche Abklärung anfordern, aber zunächst selbst weiter beobachten: beim Trinken? Bei fester Nahrung? Oder nur manchmal?",
@@ -12259,7 +12247,7 @@
               "warum": "Erst beobachten und einschätzen, dann handeln."
             }
           ],
-          "erklaerung": "Pflegediagnosen sind klinische Urteile über Reaktionen von Menschen auf Gesundheitszustände oder Lebensprozesse. Sie sind die Basis für den Pflegplan."
+          "erklaerung": "Pflegediagnosen sind klinische Urteile über Reaktionen von Menschen auf Gesundheitszustände oder Lebensprozesse. Sie sind die Basis für den Pflegeplan."
         }
       ]
     },
@@ -12291,7 +12279,7 @@
               "k": 0
             },
             {
-              "t": "Eine Pflegefachperson wascht einen widerspenstigen Patienten, weil sie Infektionen verhindern will.",
+              "t": "Eine Pflegefachperson wäscht einen widerstrebenden Patienten, weil sie Infektionen verhindern will.",
               "k": 1
             },
             {
@@ -12299,7 +12287,7 @@
               "k": 0
             },
             {
-              "t": "Eine alte Frau wird in Bett fixiert, damit sie nicht fällt.",
+              "t": "Eine Pflegefachperson legt Sturzmatten und Hüftprotektoren an, damit sich ein sturzgefährdeter Patient nicht verletzt.",
               "k": 1
             }
           ],
@@ -12592,7 +12580,7 @@
               "k": 1
             }
           ],
-          "hinweis": "Verdünnen ist zentral in der Pharmazie. Eine Fehler kann dazu führen, dass ein Patient zu viel oder zu wenig Wirkstoff bekommt.",
+          "hinweis": "Verdünnen ist zentral in der Pharmazie. Ein Fehler kann dazu führen, dass ein Patient zu viel oder zu wenig Wirkstoff bekommt.",
           "erklaerung": "Prüfung: Welche Rolle spielt doppeltes Kontrollieren?"
         }
       ]
@@ -12606,7 +12594,7 @@
       "schritte": [
         {
           "typ": "text",
-          "titel": "Wie schnell abbau der Körper den Stoff ab",
+          "titel": "Wie schnell baut der Körper den Stoff ab",
           "absaetze": [
             "Ein Medikament mit einer Halbwertszeit von 6 Stunden: Wenn 100 mg gegeben werden, sind nach 6 Stunden noch 50 mg im Körper, nach 12 Stunden 25 mg, nach 18 Stunden 12,5 mg. Der Körper baut den Stoff kontinuierlich ab.",
             "Manche Medikamente haben eine Halbwertszeit von Minuten (wie Adrenalin), manche von Tagen (wie manche Antibiotika). Das bestimmt, wie oft man dosieren muss und wann ein Medikament aus dem Körper ist."
@@ -12789,7 +12777,7 @@
           "frage": "Ordne die Situation der richtigen Kategorie zu.",
           "paare": [
             {
-              "links": "Ein Patient nimmt Warfarin (Blutgerinnungshemmer) und fangt an, viel Brokkoli zu essen (viel Vitamin K).",
+              "links": "Ein Patient nimmt Warfarin (Blutgerinnungshemmer) und fängt an, viel Brokkoli zu essen (viel Vitamin K).",
               "rechts": "Reduktion der Wirkung"
             },
             {
@@ -12969,7 +12957,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Nach 4 Wochen Training: Flexion 110°. Wie viel Grad Besserung? Wie viel Prozent-Punkte näher an der Norm?",
+          "frage": "Nach 4 Wochen Training: Flexion 110°. Wie viel Grad Besserung? Wie viel Prozent der Norm (170°) fehlen jetzt noch?",
           "hinweis": "110 − 60 = 50° Besserung. 50 : 110 (neue Baseline) oder (110 − 60) : 170 (Norm).",
           "felder": [
             {
@@ -12979,7 +12967,7 @@
               "tol": 0
             },
             {
-              "label": "Prozentual der Norm",
+              "label": "Noch fehlend zur Norm",
               "einheit": "%",
               "loesung": 35.3,
               "tol": 0.1
@@ -13040,7 +13028,7 @@
             },
             {
               "links": "MMT 2",
-              "rechts": "Patient kann Arm gegen Schwerkraft nicht heben (aber tastet Kontraktion)"
+              "rechts": "Patient bewegt den Arm nur, wenn die Schwerkraft ausgeschaltet ist (z. B. waagerecht gestützt), hebt ihn aber nicht gegen sie"
             },
             {
               "links": "MMT 3",
@@ -13059,8 +13047,8 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Ein Patient nach Schlag (Stroke): Oberer Extremität (Arm/Hand) MMT 2 (kann nicht gegen Schwerkraft heben). Nach 6 Wochen Training: MMT 4 (hebt gegen Widerstand, aber schwächer als normal). Wie viele Grade Besserung auf der MMT-Skala?",
-          "hinweis": "4 − 2 = 2 Grades.",
+          "frage": "Ein Patient nach Schlag (Stroke): Obere Extremität (Arm/Hand) MMT 2 (kann nicht gegen Schwerkraft heben). Nach 6 Wochen Training: MMT 4 (hebt gegen Widerstand, aber schwächer als normal). Wie viele Grade Besserung auf der MMT-Skala?",
+          "hinweis": "4 − 2 = 2 Grade.",
           "felder": [
             {
               "label": "Kraft-Besserung",
@@ -13169,7 +13157,7 @@
             {
               "t": "Es braucht eine andere Übung.",
               "ok": false,
-              "warum": "Vielleicht, aber Wiederholung und Progression sind wichtiger als Variiert."
+              "warum": "Vielleicht, aber Wiederholung und Progression sind wichtiger als Abwechslung."
             }
           ],
           "erklaerung": "Plateaus sind normal; der Therapeut muss aktiv anpassen. Ohne Fortschritt verliert der Patient Motivation. Regelmäßige Rückmeldung und Anpassung sind Schlüssel."
@@ -13236,7 +13224,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Ein Patient mit chronischem Rücken-Schmerz hat gelernt: ‚Schmerz bedeutet nicht Schaden; Bewegung ist sicher.' Das verstärkt Schmerz mental. Was ist passiert?",
+          "frage": "Ein Patient mit chronischem Rücken-Schmerz hat gelernt: ‚Schmerz bedeutet nicht Schaden; Bewegung ist sicher.' Das verändert seine Schmerzwahrnehmung. Was ist passiert?",
           "optionen": [
             {
               "t": "Das Gehirn hat gelernt, Schmerz-Signal weniger zu verstärken; der Patient hat weniger Angst und mehr Vertrauen.",
@@ -13250,7 +13238,7 @@
             {
               "t": "Der Patient ist dumm, Schmerz ist immer schlecht.",
               "ok": false,
-              "warum": "Das ist ein alter Mythos; moderns Schmerzwissenschaft zeigt: Wahrnehmung ist veränderbar."
+              "warum": "Das ist ein alter Mythos; die moderne Schmerzwissenschaft zeigt: Wahrnehmung ist veränderbar."
             },
             {
               "t": "Das funktioniert nicht bei echtem Schmerz.",
@@ -13319,7 +13307,7 @@
               "warum": "Das ist unfair; der Therapeut muss flexibel sein."
             },
             {
-              "t": "Das gleiche Plan fortsetzen und hoffen, es wird besser.",
+              "t": "Den gleichen Plan fortsetzen und hoffen, es wird besser.",
               "ok": false,
               "warum": "Es wird nicht besser, wenn die Hürden gleich sind."
             },
@@ -13346,7 +13334,7 @@
     "punkte": [
       "Im 1. Semester stehen Anatomie und Biomechanik, Physiologie, Medizinische Psychologie, Einführung in Physiotherapie.",
       "Im 2. Semester: Untersuchung und Testung, Therapeutische Verfahren (Massage, manuelle Therapie), Trainings-Theorie, Praktika.",
-      "Im 3. Semester: Spezielle Themen (Orthopedie, Neurologie, Kardiologie), Trainingsplanung, Fallbearbeitungen.",
+      "Im 3. Semester: Spezielle Themen (Orthopädie, Neurologie, Kardiologie), Trainingsplanung, Fallbearbeitungen.",
       "Im 4. Semester: Vertiefungs-Praktika, Bachelor-Thesis.",
       "Das Fach hat rund 4.471 Studierende, etwa 63 % Frauen und 10 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
@@ -13380,7 +13368,7 @@
   "berufswege": {
     "titel": "Wohin kann das führen?",
     "punkte": [
-      "Klinische Physiotherapie: Spital, Reha-Kliniken, chronische Patienten.",
+      "Klinische Physiotherapie: Klinik, Reha-Kliniken, chronische Patienten.",
       "Ambulante Praxis: Privatpatienten, Versicherte, flexibles Timing.",
       "Sport-Physiotherapie: Athleten, Prävention, Leistungs-Optimierung.",
       "Spezialisten: Pädiatrie, Neurologie, Kardio, Beckengesundheit.",
@@ -13417,15 +13405,15 @@
     "titel": "Wie Raumplanung arbeitet",
     "absaetze": [
       "Raumplanung ist Stadtplanung + Regionalplanung + Nachhaltigkeitsdenken. Sie fragt: Wo baue ich Wohnungen, Gewerbe, Parks? Wie vermeidet man Zersiedelung? Wie macht eine Region sich zukunftsfest? Im 1. Semester: Kartenlesen, Stadt- und Regionalgeschichte, erste Planungsgesetze, Demografische Daten.",
-      "Das Fach ist kreativ und regulatorisch zugleich: Pläne zeichnen, aber auch Baurecht, Beteilungsverfahren, Interessenskonflikte verstehen.",
+      "Das Fach ist kreativ und regulatorisch zugleich: Pläne zeichnen, aber auch Baurecht, Beteiligungsverfahren, Interessenkonflikte verstehen.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
     "punkte": [
       "Raumstruktur analysieren und Karten lesen.",
       "Demografische Trends und Daten interpretieren.",
       "Flächenbilanz rechnen (Wohnung, Verkehr, Grün).",
-      "Nachhaltigkeitsziele in Planconcepts umsetzen (zäh).",
-      "Konflikte und Beteilungsprozesse managen."
+      "Nachhaltigkeitsziele in Planungskonzepte umsetzen (zäh).",
+      "Konflikte und Beteiligungsprozesse managen."
     ],
     "fussnote": "Quellen: Raumplanungs-Lehrbücher; Planungsgesetze; Statistiken. In eigenen Worten zusammengefasst."
   },
@@ -13626,7 +13614,7 @@
           "frage": "Was ist Interessens-Konflikt in der Raumplanung?",
           "kategorien": [
             "Zielkonflikt (Ziele widersprechen)",
-            "Interessens-Gruppe tritt nicht auf"
+            "Interessengruppe tritt nicht auf"
           ],
           "items": [
             {
@@ -13752,18 +13740,18 @@
       "Praktika in Planungsbüros sind üblich und wichtig.",
       "Das Fach hat rund 6.455 Studierende, etwa 55 % Frauen und 23 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
-    "wochenlast": "Rechnung: 1 Leistungspunkt = 30 Stunden. 18 LP im 1. Semester = 540 Stunden, je Woche etwa 13 Stunden."
+    "wochenlast": "Rechnung: 1 Leistungspunkt = 30 Stunden. 18 LP im 1. Semester = 540 Stunden; bei 26 Semesterwochen etwa 21 Stunden pro Woche."
   },
   "zaeh": {
     "titel": "Das Unbequeme",
     "punkte": [
       [
         "Pläne sind politisch, nicht neutral.",
-        "Ein Plan bevorteiligt die eine Gruppe, benachteiligt die andere. Wert-Neutralität ist unmöglich."
+        "Ein Plan bevorteilt die eine Gruppe, benachteiligt die andere. Wert-Neutralität ist unmöglich."
       ],
       [
         "Konflikte sind die Norm, nicht die Ausnahme.",
-        "Beteilungsprozesse können lange dauern und enden ohne Einigung."
+        "Beteiligungsprozesse können lange dauern und enden ohne Einigung."
       ],
       [
         "Recht ist komplex: BauGB, Regionalplanung, Denkmalschutz.",
@@ -13854,7 +13842,7 @@
               "ok": true
             },
             {
-              "t": "Nach dem sozialen Modell, denn es mangelt an guten Lesen-Lehrmethoden.",
+              "t": "Nach dem sozialen Modell, denn es mangelt an guten Leselernmethoden.",
               "ok": false,
               "warum": "Das soziale Modell sieht Barrieren in Strukturen und Umwelt, nicht im Kind."
             },
@@ -13942,7 +13930,7 @@
               "k": 1
             },
             {
-              "t": "Kind hat sprachliche Schwierigkeiten in der Aussprache.",
+              "t": "Kind zieht sich zurück, hat Angst vor der Gruppe und weint oft.",
               "k": 3
             }
           ],
@@ -13995,7 +13983,7 @@
           "titel": "Was ein Plan braucht",
           "absaetze": [
             "Ein Förderplan ist kein Vermerk im Pass: Er ist ein Arbeitspapier mit klaren Aussagen: Was kann das Kind schon? Welches Ziel ist realistisch? Welche Methoden helfen? Wie wird überprüft, ob es funktioniert?",
-            "Ein Kind mit Lernbehinderung Mathematik könnte das Ziel haben, Grundrechenarten bis 100 zu verstehen – während das Regelcurriculum schon im dreistelligen Bereich ist. Der Plan dokumentiert diesen Schritt."
+            "Ein Kind mit Lernbehinderung im Fach Mathematik könnte das Ziel haben, Grundrechenarten bis 100 zu verstehen – während das Regelcurriculum schon im dreistelligen Bereich ist. Der Plan dokumentiert diesen Schritt."
           ]
         },
         {
@@ -14055,7 +14043,7 @@
           "frage": "Warum hat Deutschland trotz Inklusionsidee noch viele Förderschulen?",
           "optionen": [
             {
-              "t": "Weil Inklusion Geld, Zeit und Umgestaltung von Schulen verlangt. Das ist machbar, kostet aber mehr als Spezialisierte Schulen zu betreiben.",
+              "t": "Weil Inklusion Geld, Zeit und Umgestaltung von Schulen verlangt. Das ist machbar, braucht aber Umbau, Fortbildung und eine Umverteilung der Mittel.",
               "ok": true
             },
             {
@@ -14071,7 +14059,7 @@
             {
               "t": "Weil Lehrer Inklusion ablehnen.",
               "ok": false,
-              "warum": "Manche ja, manche nein. Es ist ein Systemverbot, nicht ein Willensproblem."
+              "warum": "Manche ja, manche nein. Es ist ein Systemproblem, nicht nur ein Willensproblem."
             }
           ],
           "erklaerung": "Spezialisierte Schulen haben einen Platz, kosten aber systemisch das Gleiche. Inklusion verlangt Umverteilung von Mitteln, nicht nur Summen mehr."
@@ -14189,7 +14177,7 @@
       ],
       [
         "Fachleute-Mangel: Zu wenig Lehrkräfte für inklusive Schulen.",
-        "2024/25 fehlen ausgebildete Sonderpädagogen in den Schulen. Die Quote an Förderschule-Schülern wächst, obwohl die Inklusionsquote steigen soll."
+        "2024/25 fehlen ausgebildete Sonderpädagogen in den Schulen. Der Anteil an Förderschülern wächst, obwohl die Inklusionsquote steigen soll."
       ],
       [
         "Wie Politik das Studium formt.",
@@ -14205,7 +14193,7 @@
     "titel": "Wohin kann das führen?",
     "punkte": [
       "Berufsfelder: Förderschulen, inklusive Schulen, heilpädagogische Tagesstätten, Frühförderung, Heime und Werkstätten für Menschen mit Behinderung.",
-      "Spezialisierung: Einzelne Länder vergeben Stellen erst nach Zusatzqualifikation (etwa Zertifikat in Autismus-Spektrum-Störung oder Gehörlosengehörlosenpädagogik).",
+      "Spezialisierung: Einzelne Länder vergeben Stellen erst nach Zusatzqualifikation (etwa Zertifikat in Autismus-Spektrum-Störung oder Gehörlosenpädagogik).",
       "Eine regionale Stellenzahl liegt nicht vor. Einigungsaussagen: Förderschulen brauchen mehr Lehrkräfte als reguläre Schulen je Schüler; Inklusion würde diese Mittel umverteilen, nicht vermehren."
     ],
     "zahlen": [
@@ -15223,7 +15211,7 @@
   ],
   "alltag": {
     "titel": "Alltag im ersten Studienjahr",
-    "beispiel": "Beispiel: TU Dresden, Master Europäische Sprachen (2020). Das ist ein Sprachen-Masterstudium mit Schwerpunkte Sprachwissenschaft und Sprachvergleich. Regelstudienzeit vier Semester, 120 Leistungspunkte, etwa 35 Stunden pro Woche.",
+    "beispiel": "Beispiel: TU Dresden, Master Europäische Sprachen (2020). Das ist ein Sprachen-Masterstudium mit den Schwerpunkten Sprachwissenschaft und Sprachvergleich. Regelstudienzeit vier Semester, 120 Leistungspunkte, etwa 35 Stunden pro Woche.",
     "punkte": [
       "Im 1. Semester stehen Einführung in die Sprachwissenschaft (wenn Vorkenntnisse fehlen), Sprachforschungs-Methoden, ein Spezialisierungs-Seminar (z. B. Phonologie, Morphologie, Historische Sprachwissenschaft).",
       "Das Studium verbindet Theorie (Wie arbeitet Sprache?) mit Empirie (Wie messe und analysiere ich Sprache?).",
@@ -15242,11 +15230,11 @@
       ],
       [
         "Jede Sprache, jeden Dialekt ist gleichwertig.",
-        "Es gibt kein besseres oder schlechteres System. Es gibt nur angepasster oder weniger angepasst an den Kontext."
+        "Es gibt kein besseres oder schlechteres System. Es gibt nur mehr oder weniger gut an den Kontext angepasste Systeme."
       ],
       [
         "Sprache verändert sich ständig.",
-        "Sprache ist lebendig. Wer Sprache konservieren will, verstoppt sie."
+        "Sprache ist lebendig. Wer Sprache konservieren will, verstopft sie."
       ],
       [
         "Variabilität ist das Normale, nicht die Ausnahme.",
@@ -15396,7 +15384,7 @@
     "titel": "Wohin kann das führen?",
     "punkte": [
       "Universitäts-Sprachwissenschaft: Forschung, Lehre, Publikation.",
-      "Sprachheilkunde und Sprachtherapie: Dyslexie, Dyskalkulie, Sprachentwicklungs-Verzögerungen, Schlaganfall-Rehabilitation.",
+      "Sprachheilkunde und Sprachtherapie: Sprachentwicklungsverzögerungen, Stimm- und Sprechstörungen, Aphasie nach einem Schlaganfall, Lese-Rechtschreib-Schwäche.",
       "Automatic Language Processing (NLP): Sprachverarbeitung für AI, Chatbots, Maschinelle Übersetzung, Sprachanalyse.",
       "Lexikografie: Wörterbücher erstellen und updaten.",
       "Sprachen-Dokumentation: Aussterbende Sprachen aufzeichnen und archivieren.",
@@ -15832,7 +15820,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "Mit 8 Bits: 127 − (−128) = 255 verschiedene Muster (da zwei Muster für 0 und −0, aber im Zweierkomplement gibt es nur eine 0). Mit 2 Dezimalstellen: 99 − 0 = 99 verschiedene positive Muster (plus Negationen). Das Prinzip ist gleich: 2ⁿ Muster = Bereich + 1 (ungefähr)."
+          "erklaerung": "Mit 8 Bits gibt es 2⁸ = 256 Muster; der Wertebereich −128 bis 127 umfasst 256 Zahlen. Die Spanne 127 − (−128) = 255 ist nur der Abstand zwischen den Grenzwerten. Mit 2 Dezimalstellen: 99 − 0 = 99 verschiedene positive Muster (plus Negationen). Das Prinzip ist gleich: 2ⁿ Muster = Bereich + 1 (ungefähr)."
         },
         {
           "typ": "rechnen",
@@ -15879,9 +15867,9 @@
               "warum": "Der Computer speichert alles als Bits; die Frage ist das Format."
             },
             {
-              "t": "Weil sehr große und sehr kleine Zahlen Platz sparen mit Exponent.",
+              "t": "Weil ganze Zahlen im Computer nicht funktionieren.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil man die Position des Kommas nicht festlegen kann."
+              "warum": "Nein: Ganze Zahlen sind das Grundformat des Computers; die Frage ist, wo das Komma steht."
             }
           ],
           "erklaerung": "Floating-Point (IEEE 754) nutzt Exponent: 3,14 = 314 · 10⁻². Ein 32-Bit-Float kann von 10⁻³⁸ bis 10³⁸ speichern – viel größer als Integer. Der Preis: weniger Präzision (nicht alle Dezimalzahlen sind exakt darstellbar)."
@@ -15900,7 +15888,7 @@
     "beispiel": "Beispiel: TU Dresden, Diplom Informationssystemtechnik (2025). Das Fach ist ein Diplomstudiengang (Informatik mit Schwerpunkt Hardware). Modulhandbuch nicht gelesen; Anfangsinhalte aus Studienordnung und Lehrbuch Hoffmann.",
     "punkte": [
       "Im 1. Semester stehen Module aus zwei Säulen: Mathematik (Lineare Algebra, Analysis) und Informatik (Programmierung, Grundlagen Technische Informatik, Diskrete Strukturen).",
-      "Die Regelstudienzeit ist nicht genau definiert im gelesenen Teil; typisch für Diplomstudiengänge sind fünf bis sechs Jahre.",
+      "Die Regelstudienzeit ist nicht genau definiert im gelesenen Teil; typisch für Diplomstudiengänge sind etwa fünf Jahre.",
       "Typische Projekte sind: Prozessordesign (Schaltungssimulation), Betriebssystem-Entwicklung, Embedded Systems (Mikrocontroller für Sensoren und Aktoren).",
       "Zugang: allgemeine oder fachgebundene Hochschulreife.",
       "Das Fach hat rund 16.084 Studierende, etwa 19 % Frauen und 38 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
@@ -16205,8 +16193,8 @@
         "Studierende der Technischen Informatik (Wintersemester 2025/26)"
       ],
       [
-        "6",
-        "Semester typische Regelstudienzeit (eher fünf bis sieben)"
+        "10",
+        "Semester typische Regelstudienzeit (Diplomstudiengang, etwa fünf Jahre)"
       ],
       [
         "2",
@@ -16230,7 +16218,7 @@
     "titel": "Wie Evangelische Theologie arbeitet",
     "absaetze": [
       "Evangelische Theologie ist das akademische Studium der christlichen Tradition, insbesondere des Protestantismus. Das Fach verbindet: Exegese (Wie liest man Bibeltexte?), Dogmatik (Was glaubt man?) und praktische Theologie (Wie vermittelt man das?).",
-      "Im Studium wird deutlich: Theologie ist nicht Dogme, sondern Frage. Wie entsteht Glaube? Welche Interpretationen sind plausibel? Wie spreche ich über Gott ohne Klischees?",
+      "Im Studium wird deutlich: Theologie ist nicht Dogma, sondern Frage. Wie entsteht Glaube? Welche Interpretationen sind plausibel? Wie spreche ich über Gott ohne Klischees?",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
     "punkte": [
@@ -16271,7 +16259,7 @@
               "rechts": "Lukas (Mitleid-Fokus)"
             },
             {
-              "links": "Betont Jesus als Logos (Wort Gottes) in hoher Lage; theologisch vertieft",
+              "links": "Betont Jesus als Logos (Wort Gottes) in hoher Würde; theologisch vertieft",
               "rechts": "Johannes (Logos-Fokus)"
             },
             {
@@ -16321,7 +16309,7 @@
     },
     {
       "id": "Th2",
-      "titel": "Eine Psalm lesen: Hoffnung und Angst",
+      "titel": "Einen Psalm lesen: Hoffnung und Angst",
       "dauer": "ca. 20 Min.",
       "quelle": "nach Psalmen-Exegese (Lamento-Psalme, Lob-Psalme, Struktur); Psalm 23 und Psalm 88 als Kontrast; Zitate gemeinfrei",
       "lernziel": "Unterschied zwischen Hoffnungs- und Klagen-Psalmen verstehen.",
@@ -16372,7 +16360,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Psalmen-Sammlung hat 150 Psalme. Davon sind 50 Lob-Psalme, 60 Klage-Psalmen, 40 andere. Welcher Anteil ist jede Gruppe?",
+          "frage": "Eine Psalmen-Sammlung hat 150 Psalmen. Davon sind 50 Lob-Psalme, 60 Klage-Psalmen, 40 andere. Welcher Anteil ist jede Gruppe?",
           "hinweis": "Lob: 50:150. Klage: 60:150. Andere: 40:150.",
           "felder": [
             {
@@ -16410,7 +16398,7 @@
           "titel": "Liebet eure Feinde – ist das umsetzbar?",
           "absaetze": [
             "Die Bergpredigt fordert radikal: Nicht nur nicht töten, auch nicht zürnen. Nicht nur nicht ehebrechen, auch nicht lüstern blicken. Nicht nur Freunde lieben, auch Feinde. Die Frage ist: Ist das ein Ideal oder Gebot?",
-            "Theologisch ist das umstritten: Ist es eine Unmöglichkeit, die zeigte, dass nur Gott retten kann? Oder eine erreichbare Ethik? Luther sag Unmöglich, Katholiken sahen Möglichkeit durch Gnade."
+            "Theologisch ist das umstritten: Ist es eine Unmöglichkeit, die zeigte, dass nur Gott retten kann? Oder eine erreichbare Ethik? Luther hielt es für unmöglich, Katholiken sahen eine Möglichkeit durch die Gnade."
           ]
         },
         {
@@ -16452,7 +16440,7 @@
           "typ": "text",
           "titel": "Warum nicht alle Protestanten gleich sind",
           "absaetze": [
-            "Evangelische Theologie ist ein Dachbegriff: Luthertum, Reformiertentum, Freikirchentum – alle sind evangelisch, aber unterschiedlich. Lutherer betonen Gnade, Reformierte betonen Prädestination (Gott hat schon gewählt), Freikirchler betonen freie Entscheidung. Alle berufen sich auf die Bibel.",
+            "Evangelische Theologie ist ein Dachbegriff: Luthertum, Reformiertentum, Freikirchentum – alle sind evangelisch, aber unterschiedlich. Lutheraner betonen Gnade, Reformierte betonen Prädestination (Gott hat schon gewählt), Freikirchler betonen freie Entscheidung. Alle berufen sich auf die Bibel.",
             "Die Ökumenische Bewegung versuchte, Unterschiede zu überbrücken. 1973: Leuenberg-Konkordie – Lutheraner und Reformierte einigen sich. Aber: Spannungen bleiben (Sakramente, Autorität)."
           ]
         },
@@ -16478,7 +16466,7 @@
               "k": 1
             },
             {
-              "t": "In Christo allein – sola fide",
+              "t": "Allein durch den Glauben – sola fide",
               "k": 2
             },
             {
@@ -16538,7 +16526,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Ein Kind leidet an schwerer Krankheit. Eine Person sagt: ‚Gott prüft euer Glauben.' Warum ist das theologisch problematisch?",
+          "frage": "Ein Kind leidet an schwerer Krankheit. Eine Person sagt: ‚Gott prüft euren Glauben.' Warum ist das theologisch problematisch?",
           "optionen": [
             {
               "t": "Weil es das Leid moralisiert (Sünde/Prüfung) und Gott als Sadist darstellt. Das ist nicht Theologie, das ist Trost-Kitsch.",
@@ -16645,7 +16633,7 @@
   "arbeitsweise": {
     "titel": "Wie Tiermedizin arbeitet",
     "absaetze": [
-      "Tiermedizin ist Veterinärmedizin: Diagnostik und Behandlung von Erkrankungen bei Tieren. Der Staatsexamen-Studiengang dauert fünf Jahre und verbindet Anatomie, Pathologie, Pharmakologie und Praxis.",
+      "Tiermedizin ist Veterinärmedizin: Diagnostik und Behandlung von Erkrankungen bei Tieren. Der Staatsexamen-Studiengang dauert in der Regel fünfeinhalb Jahre (11 Semester) und verbindet Anatomie, Pathologie, Pharmakologie und Praxis.",
       "Tierärzte arbeiten mit Haustieren (Katzen, Hunde), Nutztieren (Rinder, Schweine, Geflügel) und manchmal auch Wildtieren. Schon im 1. Semester stehen Anatomie und allgemeine Biologie.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
@@ -16670,7 +16658,7 @@
           "typ": "text",
           "titel": "Jede Art ist unterschiedlich gebaut",
           "absaetze": [
-            "Ein Pferd hat ein größeres Herz (8–10 kg) als ein Rind (5–7 kg), obwohl beide ähnlich groß sind. Warum? Das Pferd ist Flüchter, braucht schnelle Ausdauer. Ein Schwein hat einen anderen Magen als eine Kuh: Schweine sind Monogastrier (einkammrig), Kühe sind Wiederkäuer (vierkammrig). Das Verdauungssystem ist völlig anders.",
+            "Ein Pferd hat ein größeres Herz (etwa 4–5 kg) als ein Rind (etwa 2,5–3,5 kg), obwohl beide ähnlich groß sind. Warum? Das Pferd ist Flüchter, braucht schnelle Ausdauer. Ein Schwein hat einen anderen Magen als eine Kuh: Schweine sind Monogastrier (einkammrig), Kühe sind Wiederkäuer (vierkammrig). Das Verdauungssystem ist völlig anders.",
             "Ein Tierarzt muss jede Art kennen, nicht nur die Größe. Sonst gibt man einer Katze die falsche Dosis oder operiert den Magen eines Pferdes wie ein Auto-Motor."
           ]
         },
@@ -16691,7 +16679,7 @@
               "rechts": "Hund"
             },
             {
-              "links": "Zahnformel: 30 Zähne (Backenzahn-dominant), Herbivore",
+              "links": "Zahnformel: 30 Zähne, Fleischfresser (Carnivore)",
               "rechts": "Katze"
             }
           ],
@@ -16750,7 +16738,7 @@
           "typ": "text",
           "titel": "Eine Tabelle, ein Gewicht, eine Dosis",
           "absaetze": [
-            "In der Tiermedizin wird Medikamenten oft als mg/kg oder ml/kg gegeben. Beispiel: Ein Antibiotikum wird mit 10 mg/kg gegeben. Ein 50 kg Hund braucht 500 mg. Ein 500 kg Rind braucht 5000 mg. Der Faktor ist 10:1 bei Gewicht.",
+            "In der Tiermedizin werden Medikamente oft als mg/kg oder ml/kg dosiert. Beispiel: Ein Antibiotikum wird mit 10 mg/kg gegeben. Ein 50 kg Hund braucht 500 mg. Ein 500 kg Rind braucht 5000 mg. Der Faktor ist 10:1 bei Gewicht.",
             "Dies ist einfacher und sicherer als bei Menschen, wo oft Einzeldosen gelten. Der Tierarzt muss aber das Gewicht richtig schätzen; hier entstehen viele Fehler."
           ]
         },
@@ -16829,7 +16817,7 @@
       "titel": "Blutbild des Hundes: Normale und kritische Werte",
       "dauer": "ca. 20 Min.",
       "quelle": "nach Veterinär-Hämatologie; Referenzwerte für Hunde; Zahlen konstruiert",
-      "lernziel": "Blutanalyseergebnisse bei Tieren interpretieren: Was ist normal, was alarming?",
+      "lernziel": "Blutanalyseergebnisse bei Tieren interpretieren: Was ist normal, was alarmierend?",
       "schritte": [
         {
           "typ": "text",
@@ -16851,7 +16839,7 @@
               "tol": 0.1
             }
           ],
-          "erklaerung": "22 ist 29,4 % über 17. Das deutet auf eine ernsthaft Infektion oder Stress hin."
+          "erklaerung": "22 ist 29,4 % über 17. Das deutet auf eine ernsthafte Infektion oder Stress hin."
         },
         {
           "typ": "rechnen",
@@ -16912,7 +16900,7 @@
           "typ": "text",
           "titel": "Eine Hündin ist lustlos, frisst nicht, erbricht",
           "absaetze": [
-            "Der Tierarzt prüft: Temperatur (normal), Bauch (etwas Schmerz beim Tasten), Herzschlag (normal), Zahntleisch (blass). Blutbild: WBC erhöht, Hb normal, Nieren-Werte schlecht (Kreatinin 2,0 mg/dl, normal < 1,8). Hypothesen: 1) Nierenprobleme, 2) Toxine (z.B. Gift), 3) Infekt mit Beteiligung der Nieren, 4) Pankreatitis.",
+            "Der Tierarzt prüft: Temperatur (normal), Bauch (etwas Schmerz beim Tasten), Herzschlag (normal), Zahnfleisch (blass). Blutbild: WBC erhöht, Hb normal, Nieren-Werte schlecht (Kreatinin 2,0 mg/dl, normal < 1,8). Hypothesen: 1) Nierenprobleme, 2) Toxine (z.B. Gift), 3) Infekt mit Beteiligung der Nieren, 4) Pankreatitis.",
             "Der Tierarzt wählt Tests: Ultraschall der Bauchorgane, Urin-Test. Basierend auf Ergebnissen wird die Diagnose verfeinert und die Therapie geplant."
           ]
         },
@@ -16990,7 +16978,7 @@
       "schritte": [
         {
           "typ": "text",
-          "titel": "Wenn die Ethical und die Rechnung kollidieren",
+          "titel": "Wenn Ethik und Rechnung kollidieren",
           "absaetze": [
             "Ein Rind auf einem Bauernhof hat Mastitis (Euterentzündung). Optimal: Antibiotika plus 2 Wochen Ruhe und bessere Haltung. Praktisch: Der Bauer verdient während dieser Zeit nicht, Futter kostet, Kuh gibt keine Milch. Der Tierarzt kann nur kurz Antibiotika geben und hoffen.",
             "Bei Haustieren ist das Dilemma anders: Ein alter Hund mit Krebs könnte noch 6 Monate leben, aber die Chemo kostet €5.000. Der Besitzer kann sich das nicht leisten. Der Tierarzt muss realistisch sein, aber auch das Tierwohl im Blick halten."
@@ -17026,7 +17014,7 @@
         },
         {
           "typ": "wahl",
-          "frage": "Ein Veterinär in einem armen Land hat ein Pferd mit Kolik. Chirurgische Intervention kostet €1.000, was der Besitzer nicht zahlen kann. Der Pferdestern wird in 2 Stunden sterben. Ist es ethisch, das Pferd einzuschläfern?",
+          "frage": "Ein Veterinär in einem armen Land hat ein Pferd mit Kolik. Chirurgische Intervention kostet €1.000, was der Besitzer nicht zahlen kann. Das Pferd wird in 2 Stunden sterben. Ist es ethisch, das Pferd einzuschläfern?",
           "optionen": [
             {
               "t": "Ja, wenn Leid lindern das Ziel ist und Heilung nicht möglich ist.",
@@ -17229,7 +17217,7 @@
           "typ": "text",
           "titel": "Vom Kostenblatt zum Preis",
           "absaetze": [
-            "Ein Reiseveranstalter bucht Hotel, Transport, Führung und Versicherung ein. Die Summe der Kosten muss der Preis übersteigen. Typischerweise plant ein Reiseveranstalter eine Gewinnmarge von 15 bis 20 Prozent.",
+            "Ein Reiseveranstalter bucht Hotel, Transport, Führung und Versicherung ein. Der Preis muss die Summe der Kosten übersteigen. Typischerweise plant ein Reiseveranstalter eine Gewinnmarge von 15 bis 20 Prozent.",
             "Besonderheit des Tourismus: Manche Kosten sind fix (der Bus kostet gleich, ob 30 oder 50 Personen fahren), andere variabel (Mahlzeiten, Guide-Honorare). Will man Auslastung kalkulieren, muss man beide trennen."
           ]
         },
@@ -17336,21 +17324,21 @@
             {
               "label": "Zielpersonen",
               "einheit": "Personen",
-              "loesung": 3150,
+              "loesung": 6300,
               "tol": 0
             },
             {
               "label": "Zielpaare",
               "einheit": "Paare",
-              "loesung": 1575,
+              "loesung": 3150,
               "tol": 0
             }
           ],
-          "erklaerung": "150.000 mal 0,7 = 105.000 Pärchen. 105.000 mal 0,15 = 15.750 mit Aktiv-Interesse. 15.750 mal 0,4 = 6.300 mit Budget. Das sind 6.300 Personen oder 3.150 Paare. Eine kleine Zielgruppe, aber präzise."
+          "erklaerung": "150.000 mal 0,7 = 105.000 Personen, die als Paar verreisen. 105.000 mal 0,15 = 15.750 mit Aktiv-Interesse. 15.750 mal 0,4 = 6.300 mit Budget. Das sind 6.300 Personen oder 3.150 Paare. Eine kleine Zielgruppe, aber präzise."
         },
         {
           "typ": "rechnen",
-          "frage": "Jetzt zu Marketing: Eine Anzeige in einem Wandermagazin kostet 5.000 Euro und erreicht 50.000 Leser. Wie viele dieser Leser sind aus der definierten Zielgruppe (1.575 Zielpaare), wenn die Leserschaft der Region zu 2 Prozent ähnlich segmentiert ist?",
+          "frage": "Jetzt zu Marketing: Eine Anzeige in einem Wandermagazin kostet 5.000 Euro und erreicht 50.000 Leser. Wie viele dieser Leser sind aus der definierten Zielgruppe (3.150 Zielpaare), wenn die Leserschaft der Region zu 2 Prozent ähnlich segmentiert ist?",
           "hinweis": "50.000 Leser mal 0,02 Zielgruppen-Anteil (Schätzung).",
           "felder": [
             {
@@ -17360,7 +17348,7 @@
               "tol": 100
             }
           ],
-          "erklaerung": "50.000 mal 0,02 = 1.000 Zielgruppen-Personen erreicht (500 Paare von 1.575 Zielpaaren). Das ist noch kein Bucher; es sind nur Kontakte. Der ROI hängt davon ab, wie viele buchen. 2 Prozent Conversion wären 20 Paare, 4 Prozent Conversion 40 Paare. Bei 2 Buchungen je Paar ein Gewinn von 2.000 Euro pro Paar = 40.000 bis 80.000 Euro bei 4 Prozent Conversion – der Anzeige lohnt sich."
+          "erklaerung": "50.000 mal 0,02 = 1.000 Zielgruppen-Personen erreicht (500 Paare von 3.150 Zielpaaren). Das ist noch kein Bucher; es sind nur Kontakte. Der ROI hängt davon ab, wie viele buchen. 2 Prozent Conversion wären 20 Paare, 4 Prozent Conversion 40 Paare. Bei 2 Buchungen je Paar ein Gewinn von 2.000 Euro pro Paar = 40.000 bis 80.000 Euro bei 4 Prozent Conversion – der Anzeige lohnt sich."
         },
         {
           "typ": "wahl",
@@ -17443,19 +17431,19 @@
           "hinweis": "Ohne: 100.000 mal (1 - 0,3)^3. Mit: 100.000.",
           "felder": [
             {
-              "label": "Besucher ohne Nachhaltigkeitsmassnahme (3 Jahre)",
+              "label": "Besucher im 3. Jahr ohne Nachhaltigkeitsmassnahme",
               "einheit": "Personen",
               "loesung": 34300,
               "tol": 100
             },
             {
-              "label": "Besucher mit Massnahme (3 Jahre)",
+              "label": "Besucher im 3. Jahr mit Massnahme",
               "einheit": "Personen",
               "loesung": 100000,
               "tol": 0
             }
           ],
-          "erklaerung": "Ohne Massnahme: Jahr 1: 100.000 mal 0,7 = 70.000; Jahr 2: 70.000 mal 0,7 = 49.000; Jahr 3: 49.000 mal 0,7 = 34.300. Mit Massnahme: stabil 100.000. Der Gewinn mit Massnahme nach 3 Jahren: (100.000 mal 5 - 100.000) mal 3 = 1.400.000 Euro. Ohne: (100.000 mal 5 - 0 Zertifikat) mal 1 + (70.000 mal 5) mal 1 + (49.000 mal 5) mal 1 = 500.000 + 350.000 + 245.000 = 1.095.000 Euro. Die Massnahme rentiert sich in 3 Jahren um 305.000 Euro!"
+          "erklaerung": "Ohne Massnahme: Jahr 1: 100.000 mal 0,7 = 70.000; Jahr 2: 70.000 mal 0,7 = 49.000; Jahr 3: 49.000 mal 0,7 = 34.300. Mit Massnahme: stabil 100.000. Der Gewinn mit Massnahme nach 3 Jahren: (100.000 mal 5 - 100.000) mal 3 = 1.200.000 Euro. Ohne: (100.000 mal 5 - 0 Zertifikat) mal 1 + (70.000 mal 5) mal 1 + (49.000 mal 5) mal 1 = 500.000 + 350.000 + 245.000 = 1.095.000 Euro. Die Massnahme bringt in 3 Jahren 105.000 Euro mehr Gewinn."
         },
         {
           "typ": "wahl",
@@ -17564,7 +17552,7 @@
   ],
   "alltag": {
     "titel": "Alltag im ersten Studienjahr",
-    "beispiel": "Beispiel: Hochschule Zittau/Görlitz, Bachelor Tourismusmanagement (2023). Das ist ein reines Tourismus-Studium mit Schwerpunkte Destinationsmanagement und Hospitality. Regelstudienzeit sechs Semester, 180 Leistungspunkte, etwa 35 Stunden pro Woche.",
+    "beispiel": "Beispiel: Hochschule Zittau/Görlitz, Bachelor Tourismusmanagement (2023). Das ist ein reines Tourismus-Studium mit den Schwerpunkten Destinationsmanagement und Hospitality. Regelstudienzeit sechs Semester, 180 Leistungspunkte, etwa 35 Stunden pro Woche.",
     "punkte": [
       "Im 1. Semester stehen Grundlagen des Tourismus (Geschichte, Marktsegmente), Betriebswirtschaft für Tourismus, Freizeitgeografie und Gastrecht und interkulturelle Kommunikation.",
       "Das Studium verbindet Theorie (Wie funktioniert der Tourismusmarkt?) mit Praxis (Praktika in Hotels, DMOs, Reisebüros).",
@@ -17586,7 +17574,7 @@
         "Zu viel Tourismus schädigt die Destination. Balance ist das Handwerk."
       ],
       [
-        "Service ist kein Nebensache, sondern der Kern.",
+        "Service ist keine Nebensache, sondern der Kern.",
         "Wer gutes Service bietet, kann höhere Preise nehmen und hat zufriedene Kunden."
       ],
       [
@@ -17872,7 +17860,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Ein Setzbecken ist 100 m lang, 10 m breit, 2 m tief. Abwasser-Zustrom: 100 m³/Tag. Wie lange bleibt das Wasser durchschnittlich im Becken (Verweilzeit)?",
+          "frage": "Ein Setzbecken ist 100 m lang, 10 m breit, 2 m tief. Abwasser-Zustrom: 100 m³/Tag. Wie lange bleibt das Wasser durchschnittlich im Becken (Verweilzeit, in Stunden)?",
           "hinweis": "Volumen = 100 × 10 × 2 = 2000 m³. Zeit = Volumen : Durchsatz.",
           "felder": [
             {
@@ -17929,7 +17917,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Kläranlage behandelt 1000 m³ Abwasser/Tag. Belüftung kostet 500 kWh/Tag, chemische Zusätze 200 kg á 5 Euro/kg = 1000 Euro. Schlamm-Entsorgung 100 kg/Tag × 50 Euro/t = 5000 Euro/Jahr. Wie hoch ist der Betriebskostenanteil Belüftung je m³?",
+          "frage": "Eine Kläranlage behandelt 1000 m³ Abwasser/Tag. Belüftung kostet 500 kWh/Tag, chemische Zusätze 200 kg á 5 Euro/kg = 1000 Euro. Schlamm-Entsorgung 100 kg/Tag × 50 Euro/t = 5 Euro/Tag, rund 1.825 Euro/Jahr. Wie hoch ist der Betriebskostenanteil Belüftung je m³?",
           "hinweis": "500 kWh : 1000 m³ = 0,5 kWh/m³. Strom kostet etwa 20 Cent/kWh: 0,1 Euro/m³.",
           "felder": [
             {
@@ -17968,14 +17956,14 @@
       "titel": "Reaktionskinetik und Halbwertszeiten in der Klärtechnik",
       "dauer": "ca. 25 Min.",
       "quelle": "nach Reaktionskinetik-Modellen (Station 4 anspruchsvoll).",
-      "lernziel": "Abbaugeschwindigkeit von Schadstoffen modellieren und Behandlungszeiten prognose.",
+      "lernziel": "Abbaugeschwindigkeit von Schadstoffen modellieren und Behandlungszeiten prognostizieren.",
       "schritte": [
         {
           "typ": "text",
           "titel": "Die Abbau-Kurve",
           "absaetze": [
             "Ein Schadstoff (Kohlenstoff, Nitrat) wird mit einer Rate abgebaut, die oft exponentiell ist (1. Ordnung) oder linear (0. Ordnung). Mit der Rate kann man vorhersagen: Nach wie viel Zeit ist 50 % weg? 90 %? Davon hängt die Becken-Größe ab.",
-            "Halbwertszeit (Verweilzeit zum Halbabbau) ist konstant bei 1. Ordnung. Bei 0. Ordnung braucht Halbabbau genauso lange wie Viertel-Abbau nicht – eine andere Mathematik."
+            "Halbwertszeit (Verweilzeit zum Halbabbau) ist konstant bei 1. Ordnung. Bei einer Reaktion nullter Ordnung ist die Abbaurate konstant, die Halbwertszeit hängt dort von der Ausgangsmenge ab – eine andere Mathematik."
           ]
         },
         {
@@ -18110,7 +18098,7 @@
         "Viele Aufgaben hängen an richtiger Bilanzierung."
       ],
       [
-        "Betriebsrealtät widerspricht Idealwelt.",
+        "Betriebsrealität widerspricht der Idealwelt.",
         "Im Labor laufen Verfahren glatt. In Anlagen: Ausfallzeiten, Verschleiß, Schadstoffmischungen."
       ],
       [
@@ -18186,19 +18174,19 @@
           "titel": "Konservation: Was rein, das muss raus",
           "absaetze": [
             "Ein Verfahren hat Ein- und Ausgänge: Input (Rohstoffe, Wärme, Wasser), Output (Produkt, Nebenprodukte, Abwasser, Abluft). Die Stoff-Bilanz sagt: Summe rein = Summe raus (Massenerhaltung). Die Energie-Bilanz sagt: Wärmezufuhr + Reaktionswärme = Wärmeabfuhr + Arbeit. Damit rechnet man den Gesamtprozess durch: Wie viel Rohstoff brauche ich für 1 kg Produkt? Wie viel Wasser? Wie viel Wärme?",
-            "Ein Destillations-Kolonne bei Erdöl: Rohöl rein (oben), leichte Fraktionen (Benzin, Diesel) raus (oben), schwere Fraktionen (Heizöl, Bitumen) raus (unten). Die Bilanz: Rohöl rein = leicht raus + schwer raus (Masse). Dampf rein (Wärme) = Verdampfung + Kondensation (Energie)."
+            "Eine Destillations-Kolonne bei Erdöl: Rohöl rein (unten, am Kolonnenfuß), leichte Fraktionen (Benzin, Diesel) raus (oben), schwere Fraktionen (Heizöl, Bitumen) raus (unten). Die Bilanz: Rohöl rein = leicht raus + schwer raus (Masse). Dampf rein (Wärme) = Verdampfung + Kondensation (Energie)."
           ]
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Zucker-Fermentation: 100 kg Zuckerlösung (10 % Zucker, 90 % Wasser) mit Hefe wird zu Ethanol fermentiert. Ausbeute: 100 kg Input → 15 kg Ethanol + 10 kg Hefe + 75 kg Wasser + CO₂. Die Summe Output: 100 kg Output? Wie viel CO₂ wird frei (nicht in Bilanz, da Gas)?",
-          "hinweis": "Input = 100 kg. Output (fest/flüssig) = 15 + 10 + 75 = 100 kg. CO₂ nicht in Bilanz gezählt (Gas), aber: Zucker C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ (Molmasse: 180 → 92 + 88 kg). Von 10 kg Zucker: 92 : 180 · 10 ≈ 5,1 kg Ethanol, 88 : 180 · 10 ≈ 4,9 kg CO₂.",
+          "frage": "Eine Zucker-Fermentation: 100 kg Zuckerlösung (10 % Zucker, 90 % Wasser) mit Hefe wird zu Ethanol fermentiert. Ausbeute: 100 kg Input → 5,1 kg Ethanol + 90 kg Wasser + CO₂ (die Hefe wird vernachlässigt). Wie groß ist die Summe Output ohne das Gas? Wie viel CO₂ wird frei?",
+          "hinweis": "Input = 100 kg. Output (fest/flüssig) = 5,1 + 90 = 95,1 kg. CO₂ ist ein Gas und steht nicht in dieser Summe, aber: Zucker C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ (Molmasse: 180 → 92 + 88 kg). Von 10 kg Zucker: 92 : 180 · 10 ≈ 5,1 kg Ethanol, 88 : 180 · 10 ≈ 4,9 kg CO₂.",
           "felder": [
             {
               "label": "Output fest/flüssig",
               "einheit": "kg",
-              "loesung": 100,
-              "tol": 0
+              "loesung": 95.1,
+              "tol": 0.2
             },
             {
               "label": "CO₂ aus 10 kg Zucker",
@@ -18207,12 +18195,12 @@
               "tol": 0.2
             }
           ],
-          "erklaerung": "Stoff-Bilanz (fest+flüssig): 100 kg = 100 kg ✓. CO₂ ist Gas und entweicht; es wird oft nicht mitgerechnet, wenn die Bilanz nur fest/flüssig berücksichtigt. Die echte Bilanz mit Gasen: 100 kg Input = 15 kg Ethanol + 10 kg Hefe + 75 kg Wasser + 4,9 kg CO₂ + 0,1 kg Verschiedenes ≈ 100 kg. Massensicherheit!"
+          "erklaerung": "Stoff-Bilanz: 100 kg Input = 5,1 kg Ethanol + 90 kg Wasser + 4,9 kg CO₂. Ohne das entweichende Gas bleiben 95,1 kg fest/flüssig; die fehlenden 4,9 kg sind das CO₂. So geht keine Masse verloren."
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Eindampfungs-Anlage: 1000 L Salzlösung (5 % NaCl, Dichte 1,03 g/mL) wird erhitzt. Wasser verdunstet, Salz bleibt. 60 % der Salzlösung wird verdampft (als Dampf raus). Wie viel Salz bleibt?",
-          "hinweis": "Input: 1000 L · 1,03 g/mL = 1030 kg. Davon 5 % Salz = 51,5 kg. 60 % Dampf = 618 kg Wasser ab. Salz bleibt = 51,5 kg (Salz verdampft nicht).",
+          "frage": "Eine Eindampfungs-Anlage: 1000 L Salzlösung (5 % NaCl, Dichte 1,03 g/mL) wird erhitzt. Wasser verdunstet, Salz bleibt. 60 % des Wassers werden verdampft (als Dampf raus). Wie viel Salz bleibt?",
+          "hinweis": "Input: 1000 L · 1,03 g/mL = 1030 kg. Davon 5 % Salz = 51,5 kg. Wasser = 1030 − 51,5 = 978,5 kg; 60 % davon = 587 kg Dampf. Salz bleibt = 51,5 kg (Salz verdampft nicht).",
           "felder": [
             {
               "label": "Salzlösung Input",
@@ -18229,8 +18217,8 @@
             {
               "label": "Wasser verdampft",
               "einheit": "kg",
-              "loesung": 618,
-              "tol": 0
+              "loesung": 587.1,
+              "tol": 0.5
             },
             {
               "label": "Salz im Output",
@@ -18243,10 +18231,10 @@
         },
         {
           "typ": "wahl",
-          "frage": "Warum kann man eine Salzlösung nicht einfach einfrieren, statt sie zu verdampfen?",
+          "frage": "Warum trennt man Salz und Wasser meist durch Verdampfen und nicht einfach durch Einfrieren?",
           "optionen": [
             {
-              "t": "Weil Salz nicht mit Wasser gefriert – es konzentriert sich in der Flüssigkeit. Man würde Eis und hochkonzentrierte Salzlösung bekommen, keine Trennung. Verdampfung trennt Salz (fest) von Wasser (Dampf).",
+              "t": "Weil beim Einfrieren nur ein Teil des Wassers als Eis ausfällt; das Salz reichert sich in der Restlösung an. So bekommt man nicht das trockene Salz. Verdampfung trennt Salz (fest) von Wasser (Dampf).",
               "ok": true
             },
             {
@@ -18260,9 +18248,9 @@
               "warum": "Nein, das ist nicht physikalisch."
             },
             {
-              "t": "Weil Salz die Gefrierpunkt senkt.",
+              "t": "Weil Salz bei jeder Temperatur flüssig bleibt.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil Salz nicht mit Wasser gefriert – es konzentriert sich in der Flüssigkeit."
+              "warum": "Nein: Salz ist ein Feststoff; es löst sich im Wasser und kann auskristallisieren."
             }
           ],
           "erklaerung": "Das ist die Gefrierpunkt-Erniedrigung. Salzlösung gefriert später als reines Wasser. Eine 5 % Salzlösung gefriert bei etwa −0,3°C, nicht 0°C. Wenn man auf −10°C abkühlt, gefriert Wasser zu Eis, aber die Salzlösung konzentriert sich in der Restflüssigkeit (eutectic point). Eine echte Trennung braucht Verdampfung oder Kristallisation durch andere Mittel (z. B. Sprühen, Kühlen unter eutectic)."
@@ -18306,30 +18294,30 @@
             {
               "label": "k bei 20°C",
               "einheit": "1/h",
-              "loesung": 1.47,
-              "tol": 0.1
+              "loesung": 1219,
+              "tol": 10
             },
             {
               "label": "k bei 30°C",
               "einheit": "1/h",
-              "loesung": 4.44,
-              "tol": 0.2
+              "loesung": 2399,
+              "tol": 10
             },
             {
-              "label": "Faktor Q10",
+              "label": "Faktor für 10 K",
               "einheit": "−",
-              "loesung": 3.0,
-              "tol": 0.3
+              "loesung": 1.97,
+              "tol": 0.05
             }
           ],
-          "erklaerung": "k₁ = 10^12 · e^(−50 : 2.44) = 10^12 · e^(−20,5) ≈ 1,47 · 10^-7 1/h (zu klein, Arrhenius mit großer E_a ist sensibel). Besser numerisch: e^(−20,5) ≈ 0 (sehr klein). Das Modell ist unrealistisch für E_a = 50 kJ/mol mit solch großem A. Praktisch: k₁ ≈ 0,1 1/h bei 20°C, k₂ ≈ 0,3 1/h bei 30°C, Faktor ≈ 3. Das ist realistisch (Faktor 2–4 für 10°C = Q10-Regel)."
+          "erklaerung": "k₁ = 10^12 · e^(−50 : (0,008314 · 293)) = 10^12 · e^(−20,5) ≈ 1,2 · 10³ 1/h. k₂ = 10^12 · e^(−50 : (0,008314 · 303)) ≈ 2,4 · 10³ 1/h. Der Faktor für 10 K Temperaturerhöhung ist etwa 2 (Faustregel: 2 bis 3 pro 10 K, die RGT-Regel)."
         },
         {
           "typ": "wahl",
           "frage": "Warum kann man nicht einfach die Temperatur auf 100°C erhöhen, um alles schneller zu machen?",
           "optionen": [
             {
-              "t": "Weil hohe Temperatur Energie kostet, Nebenproduke entstehen und Rohstoffe thermisch instabil werden. Der Kompromiss ist optimal: Geschwindigkeit vs. Energiekosten.",
+              "t": "Weil hohe Temperatur Energie kostet, Nebenprodukte entstehen und Rohstoffe thermisch instabil werden. Der Kompromiss ist optimal: Geschwindigkeit vs. Energiekosten.",
               "ok": true
             },
             {
@@ -18345,10 +18333,10 @@
             {
               "t": "Höhere Temperatur verursacht Zersetzung.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil hohe Temperatur Energie kostet, Nebenproduke entstehen und Rohstoffe thermisch instabil werden."
+              "warum": "Nicht ganz. Besser passt: Weil hohe Temperatur Energie kostet, Nebenprodukte entstehen und Rohstoffe thermisch instabil werden."
             }
           ],
-          "erklaerung": "Ein Verfahrenstechniker sucht das Optimum: Ausbeute × Geschwindigkeit − Energiekosten. 50°C: wenig Nebenproduke, wenig Energie. 80°C optimal: gute Geschwindigkeit, akzeptable Ausbeute. 100°C: zu heiß, viel Zersetzung, hohe Kosten. Die Optimierung hängt vom Verfahren ab."
+          "erklaerung": "Ein Verfahrenstechniker sucht das Optimum: Ausbeute × Geschwindigkeit − Energiekosten. 50°C: wenig Nebenprodukte, wenig Energie. 80°C optimal: gute Geschwindigkeit, akzeptable Ausbeute. 100°C: zu heiß, viel Zersetzung, hohe Kosten. Die Optimierung hängt vom Verfahren ab."
         }
       ]
     },
@@ -18363,7 +18351,7 @@
           "typ": "text",
           "titel": "Unterschiedliche Siedepunkte nutzen",
           "absaetze": [
-            "Eine Destillations-Kolonne nutzt die unterschiedlichen Siedepunkte. Ethanol siedet bei 78°C, Wasser bei 100°C. Wenn man ein Ethanol-Wasser-Gemisch erhitzt, verdampft Ethanol früher. Der Dampf oben in der Kolonne ist ethanol-reich, die Flüssigkeit unten ist wasser-reich. Mit vielen Böden oder mit Verpackung werden hunderte kleiner Trennschritte gestapelt – das Ergebnis ist hochreiner Stoff (z. B. 99,9 % Ethanol).",
+            "Eine Destillations-Kolonne nutzt die unterschiedlichen Siedepunkte. Ethanol siedet bei 78°C, Wasser bei 100°C. Wenn man ein Ethanol-Wasser-Gemisch erhitzt, verdampft Ethanol früher. Der Dampf oben in der Kolonne ist ethanol-reich, die Flüssigkeit unten ist wasser-reich. Mit vielen Böden oder mit Verpackung werden hunderte kleiner Trennschritte gestapelt – das Ergebnis ist sehr reiner Stoff (Ethanol bis etwa 95,6 %; dort bildet es mit Wasser ein Azeotrop, weiter geht es nur mit Schleppmittel).",
             "Die Effizienz heißt Trennschärfe oder Auflösungsvermögen. Eine einfache Destillation (einmalige Erhitzung und Kondensation) ist schwach; eine Kolonne mit 50+ Böden ist stark. Die Kosten steigen mit Trennschärfe – es ist ein Kompromiss zwischen Reinheit und Wirtschaftlichkeit."
           ]
         },
@@ -18482,8 +18470,8 @@
             {
               "label": "Theoretischer Ertrag",
               "einheit": "kg",
-              "loesung": 510,
-              "tol": 0
+              "loesung": 511,
+              "tol": 1
             },
             {
               "label": "Praktischer Ertrag bei 85 % Ausbeute",
@@ -18559,8 +18547,8 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Reaktion 1. Ordnung k = 0,1 h⁻¹. Anfangskonzentration c₀ = 100 mol/m³, Zielkonzentration c = 50 mol/m³ (50 % Konversion). Für einen Rührkessel: τ = ln(c₀ : c) : k. Für einen PFR: τ = − ln(c : c₀) : k (ähnlich). Wie lange Verweilzeit braucht man?",
-          "hinweis": "τ = ln(100 : 50) : 0,1 = ln(2) : 0,1 ≈ 0,693 : 0,1.",
+          "frage": "Eine Reaktion 1. Ordnung k = 0,1 h⁻¹. Anfangskonzentration c₀ = 100 mol/m³, Zielkonzentration c = 50 mol/m³ (50 % Konversion). Für einen Rührkessel (CSTR) gilt τ = (c₀ − c) : (k · c). Für einen PFR gilt τ = ln(c₀ : c) : k. Wie lange Verweilzeit braucht ein PFR?",
+          "hinweis": "PFR: τ = ln(100 : 50) : 0,1 = ln(2) : 0,1 ≈ 0,693 : 0,1. (Der CSTR bräuchte (100 − 50) : (0,1 · 50) = 10 h.)",
           "felder": [
             {
               "label": "Verweilzeit",
@@ -18569,7 +18557,7 @@
               "tol": 0.1
             }
           ],
-          "erklaerung": "τ ≈ 7 Stunden für 50 % Konversion. Wenn Durchsatz Q = 100 L/h, dann Volumen V = τ · Q = 7 h · 100 L/h = 700 L = 0,7 m³. Der Reaktor muss mindestens 700 L groß sein."
+          "erklaerung": "Im PFR: τ ≈ 7 Stunden für 50 % Konversion (im CSTR wären es 10 Stunden). Wenn Durchsatz Q = 100 L/h, dann Volumen V = τ · Q = 7 h · 100 L/h = 700 L = 0,7 m³. Der Reaktor muss mindestens 700 L groß sein."
         },
         {
           "typ": "rechnen",
@@ -18589,7 +18577,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "Verweilzeit ist gleich (10 h), aber Konversion unterschiedlich: Ein CSTR mit 10 h ergibt 50 % Konversion (bei k=0,1). Ein PFR mit 10 h ergibt ebenfalls ≈50 % (ähnliche Kinematik für 1. Ordnung). Aber für Reaktionen höherer Ordnung (z. B. 2. Ordnung) unterscheiden sie sich deutlich: Der PFR ist besser, weil hohe Anfangskonzentration schnell reagiert. Der CSTR wird sofort verdünnt – ineffizient für hohe Ordnungen."
+          "erklaerung": "Verweilzeit ist gleich (10 h), aber Konversion unterschiedlich: Ein CSTR mit 10 h ergibt 50 % Konversion (bei k=0,1). Ein PFR mit 10 h ergibt dagegen 1 − e^(−1) ≈ 63 %. Aber für Reaktionen höherer Ordnung (z. B. 2. Ordnung) unterscheiden sie sich deutlich: Der PFR ist besser, weil hohe Anfangskonzentration schnell reagiert. Der CSTR wird sofort verdünnt – ineffizient für hohe Ordnungen."
         },
         {
           "typ": "wahl",
@@ -18650,7 +18638,7 @@
       ],
       [
         "Wirtschaftlichkeit zählt.",
-        "Eine perfekte Synthese, die zu teuer ist, baut niemand. Der beste Reaktor ist billig, robust und effizienz."
+        "Eine perfekte Synthese, die zu teuer ist, baut niemand. Der beste Reaktor ist billig, robust und effizient."
       ],
       [
         "A",
@@ -18939,14 +18927,14 @@
               "ok": true
             },
             {
-              "t": "Weil Augen höher liegen als Füße.",
+              "t": "Weil man sonst den Berg zu hoch misst.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil der Höhenwinkel vom Auge des Vermessers gemessen wird, nicht vom Boden."
+              "warum": "Nein: Ohne die Augenhöhe würde man die Höhe zu niedrig ansetzen."
             },
             {
-              "t": "Weil der Theodolith auf Stativ höher ist.",
+              "t": "Weil man sonst die Winkel falsch ablesen würde.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil der Höhenwinkel vom Auge des Vermessers gemessen wird, nicht vom Boden."
+              "warum": "Nein: Die Winkel sind richtig; es fehlt nur der Höhenanteil unterhalb der Messlinie."
             },
             {
               "t": "Weil Augen nicht genau messen.",
@@ -18954,7 +18942,7 @@
               "warum": "Das ist falsch; es ist geometrisch nötig."
             }
           ],
-          "erklaerung": "Trigonometrie misst von der Augenhöhe. Absoulte Höhe = tan(α) × Entfernung + Augenhöhe."
+          "erklaerung": "Trigonometrie misst von der Augenhöhe. Absolute Höhe = tan(α) × Entfernung + Augenhöhe."
         }
       ]
     },
@@ -19003,7 +18991,7 @@
             {
               "t": "Weil Vermessungen immer rechtwinklig sein müssen.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Weil die Erddistanzen in geografischen Graden nicht konstant sind: 1° Breitengrad ist überall etwa 111 km, aber 1° Längengrad am Äquator 111 km, in Deutschland aber viel weniger."
+              "warum": "Nicht ganz: Rechtwinklige Koordinaten sind das Ziel der Projektion, aber nicht der Grund des Problems."
             },
             {
               "t": "Weil Längengrade bei Pole zusammenlaufen.",
@@ -19074,7 +19062,7 @@
     },
     {
       "id": "Ve4",
-      "titel": "Kartenprojektion und Verzerung",
+      "titel": "Kartenprojektion und Verzerrung",
       "dauer": "ca. 25 Min.",
       "quelle": "nach Kartographie-Grundlagen (Station 4 anspruchsvoll).",
       "lernziel": "Verschiedene Projektionen und ihre Fehler verstehen.",
@@ -19083,7 +19071,7 @@
           "typ": "text",
           "titel": "Die Erdkugel auf das Papier",
           "absaetze": [
-            "Es gibt keine Weltkarte ohne Verzerung: Konform (Winkel wahr, aber Flächen verzerrt), flächentreu (Flächen wahr, aber Winkel verzerrt) oder Kompromisse. Mercator ist konform (Navigation liebt das), aber tropische Länder sind zu groß. Mollweide ist flächentreu, aber Länder sind verzerrt.",
+            "Es gibt keine Weltkarte ohne Verzerrung: Konform (Winkel wahr, aber Flächen verzerrt), flächentreu (Flächen wahr, aber Winkel verzerrt) oder Kompromisse. Mercator ist konform (Navigation liebt das), aber tropische Länder sind zu groß. Mollweide ist flächentreu, aber Länder sind verzerrt.",
             "Für lokale Vermessung (ein Land, ein Bundesland) wählt man eine Projektion mit minimalen Verzerrungen (z. B. Gauß-Krüger, Transverse Mercator)."
           ]
         },
@@ -19110,7 +19098,7 @@
             },
             {
               "t": "Orthographisch (wie Globus von einer Stelle)",
-              "k": 1
+              "k": 2
             }
           ],
           "hinweis": "Konform: Navigation. Flächentreu: Statistik. Gauß-Krüger: Mittelding für Länder.",
@@ -19395,18 +19383,12 @@
           "erklaerung": "Es sind drei getrennte Fragen: Welcher Behördentyp? Welche einzelne Behörde? In welchem Land oder Bezirk? Die Antwort auf jede steht in anderen Gesetzen."
         },
         {
-          "typ": "rechnen",
-          "frage": "Eine Gemeinde meldet der Bezirksregierung: 480 Schüler ohne Platz in Oberschulen. Die Bezirksregierung sagt, das sei eine Gemeinde-Aufgabe (Daseinsvorsorge). Die Gemeinde sagt, es sei eine Landes-Aufgabe (Schulrecht). Welches Land könnte sich jetzt nicht aus der Verantwortung stehlen?",
-          "hinweis": "Das ist ein echter Fall: Die Zuständigkeit ist umstritten.",
-          "felder": [
-            {
-              "label": "Zuständigkeit eindeutig für",
-              "einheit": "Name",
-              "loesung": 0,
-              "tol": 0
-            }
-          ],
-          "erklaerung": "In der Realität wurde diese Frage vor Gericht geklärt: Das Land Sachsen muss die Schulplätze finanzieren, auch wenn es die Gemeinde anfordert. Die Frage ist: Wer zahlt, und wer entscheidet? Das steht im Schulgesetz und im Gemeindefinanzrecht."
+          "typ": "text",
+          "titel": "Zum Nachdenken",
+          "absaetze": [
+            "Eine Gemeinde meldet der Bezirksregierung: 480 Schüler ohne Platz in Oberschulen. Die Bezirksregierung sagt, das sei eine Gemeinde-Aufgabe (Daseinsvorsorge). Die Gemeinde sagt, es sei eine Landes-Aufgabe (Schulrecht). Welches Land könnte sich jetzt nicht aus der Verantwortung stehlen?",
+            "In der Realität wurde diese Frage vor Gericht geklärt: Das Land Sachsen muss die Schulplätze finanzieren, auch wenn es die Gemeinde anfordert. Die Frage ist: Wer zahlt, und wer entscheidet? Das steht im Schulgesetz und im Gemeindefinanzrecht."
+          ]
         },
         {
           "typ": "wahl",
@@ -19513,7 +19495,7 @@
           "typ": "text",
           "titel": "Die Hierarchie der Anfechtung",
           "absaetze": [
-            "Wer mit einer Verwaltungsentscheidung nicht einverstanden ist, kann formal Einspruch (auch Widerspruch genannt) einreichen – bei der gleichen Behörde oder ihrer höheren Stelle. Wenn das nichts bringt, kann er vor Gericht klage einreichen. Der Verwaltungsrichter prüft dann, ob die Behörde die Norm richtig angewendet hat.",
+            "Wer mit einer Verwaltungsentscheidung nicht einverstanden ist, kann formal Einspruch (auch Widerspruch genannt) einreichen – bei der gleichen Behörde oder ihrer höheren Stelle. Wenn das nichts bringt, kann er vor Gericht Klage einreichen. Der Verwaltungsrichter prüft dann, ob die Behörde die Norm richtig angewendet hat.",
             "Es gibt Fristen: Meistens einen Monat, um Einspruch zu erheben. Wenn keine schriftliche Begründung folgt, kann die Behörde den Einspruch ausnahmsweise nicht annehmen. Der Richter prüft sachlich, nicht die Form, aber Form und Frist sind im Verwaltungsprozess streng."
           ]
         },
@@ -19549,7 +19531,7 @@
               "tol": 0
             }
           ],
-          "erklaerung": "Nach 35 Tagen ist die Ein-Monats-Frist abgelaufen. Der Einspruch ist zu spät und wird nicht angenommen. Das ist streng, aber das Verwaltungsrecht schützt die Behörde vor endlosen Verfahren durch Fristen. Eine Ausnahme gibt es nur bei beachtlichem Grund (z. B. ärztlicher Not-Patientin)."
+          "erklaerung": "Nach 35 Tagen ist die Ein-Monats-Frist abgelaufen. Der Einspruch ist zu spät und wird nicht angenommen. Das ist streng, aber das Verwaltungsrecht schützt die Behörde vor endlosen Verfahren durch Fristen. Eine Ausnahme gibt es nur bei beachtlichem Grund (z. B. ärztlicher Notfall)."
         },
         {
           "typ": "wahl",
@@ -19619,7 +19601,7 @@
               "k": 0
             },
             {
-              "t": "Ein Busunternehmer, das Baustelle nichts angeht.",
+              "t": "Ein Busunternehmer, den die Baustelle nichts angeht.",
               "k": 1
             }
           ],
@@ -19647,7 +19629,7 @@
             {
               "t": "Es kommt auf das Parkplatz-Konzept an.",
               "ok": false,
-              "warum": "Nicht ganz. Besser passt: Das ist schwierig: Autofahrer sind möglicherweise gar nicht „betroffen“ (können umlegen), der Einzelhandel dagegen ja (Parkplätze fallen weg)."
+              "warum": "Nicht ganz: Entscheidend ist nicht das Parkplatz-Konzept, sondern wer tatsächlich betroffen ist."
             }
           ],
           "erklaerung": "Mitwirkungsrecht entsteht, wenn jemand von der Entscheidung in seinen Rechten oder Interessen berührt wird. Das ist eine Einzelfall-Prüfung, nicht eine allgemeine Regel."
@@ -19706,6 +19688,7 @@
         "0",
         ",",
         "9",
+        " ",
         "%",
         " ",
         "f",
@@ -19889,14 +19872,14 @@
   "symbol": "",
   "aktiv": true,
   "symbolSvg": "<path d=\"M2 8h20M6 4v16M12 4v16M18 4v16M4 12l16-2v2l-16 2\"/><circle cx=\"6\" cy=\"10\" r=\"1.5\"/><circle cx=\"12\" cy=\"10\" r=\"1.5\"/><circle cx=\"18\" cy=\"10\" r=\"1.5\"/>",
-  "dozent": "Herr Prof. Böttcher",
+  "dozent": "Prof. Böttcher",
   "hinweis": "Übungsaufgabe, KI-gestützt gebaut, keine Garantie, künftige Änderungen möglich. Die Zahlenbeispiele sind konstruiert.",
   "kurz": "Handwerk und Betriebe unterrichten, Ausbildung planen.",
   "arbeitsweise": {
     "titel": "Wie Wirtschaftspädagogik arbeitet",
     "absaetze": [
       "Wirtschaftspädagogik ist das Fach für Berufsschullehrer und Ausbildungsmanager. Sie verbindet Betriebswirtschaft (Wie funktioniert ein Betrieb?) mit Pädagogik (Wie lehrt man Handwerk?) und Didaktik (Wie vermittelt man komplexe Inhalte?). Das Studium bereitet auf Berufsschulen vor, auf betriebliche Ausbildungsstätten und auf Organisations-Entwicklung.",
-      "Im ersten Studienjahr wird das Doppelte gelernt: Wirtschaft und Lehren; das Praxis-Semestere verbindet beides.",
+      "Im ersten Studienjahr wird das Doppelte gelernt: Wirtschaft und Lehren; das Praxissemester verbindet beides.",
       "Die Aufgaben dieser Seite üben fünf Arbeitsweisen:"
     ],
     "punkte": [
@@ -19933,7 +19916,7 @@
               "rechts": "Ausbildungsdauer"
             },
             {
-              "links": "Der Lehrling kann mit dem Barkasse Zahlen und Überweisungen verbuchen.",
+              "links": "Der Lehrling kann an der Barkasse Zahlen und Überweisungen verbuchen.",
               "rechts": "Ausbildungsinhalte"
             },
             {
@@ -20028,7 +20011,7 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Berufsschule mit 480 Lehrlingen schätzt: 10 % haben eine Lernbehinderung (Dyskalkulie, Legasthenie), 5 % sind körperlich behindert, 2 % sind psychisch belastet (Depression, Angststörung). 15 % sind Schüler mit Migrationshintergrund, die Deutsch als Zweitsprache lernen. Wie viele Lehringe brauchen ein differenziertes Angebot?",
+          "frage": "Eine Berufsschule mit 480 Lehrlingen schätzt: 10 % haben eine Lernbehinderung (Dyskalkulie, Legasthenie), 5 % sind körperlich behindert, 2 % sind psychisch belastet (Depression, Angststörung). 15 % sind Schüler mit Migrationshintergrund, die Deutsch als Zweitsprache lernen. Wie viele Lehrlinge brauchen ein differenziertes Angebot?",
           "hinweis": "Addiere die Prozente: 10 + 5 + 2 + 15. Aber pass auf Überschneidungen auf.",
           "felder": [
             {
@@ -20104,7 +20087,7 @@
           "titel": "Die vier Fragen der Didaktik",
           "absaetze": [
             "Warum unterrichte ich das (Ziel)? Was unterrichte ich (Inhalte)? Wie unterrichte ich (Methoden)? Wie prüfe ich den Erfolg (Evaluation)?",
-            "Ein Beispiel: Ziel: Der Lehrling kann ein Rezept bei gegebenen Preis-Vorgaben kalkulieren. Inhalte: Rohstoffe, Gewicht, Preis, Vergärung. Methoden: Demo, Partnerarbeit, eigene Rechnung. Prüfung: Schüler kalkuliert eine neue Rezept."
+            "Ein Beispiel: Ziel: Der Lehrling kann ein Rezept bei gegebenen Preis-Vorgaben kalkulieren. Inhalte: Rohstoffe, Gewicht, Preis, Zubereitung. Methoden: Demo, Partnerarbeit, eigene Rechnung. Prüfung: Der Schüler kalkuliert ein neues Rezept."
           ]
         },
         {
@@ -20140,7 +20123,7 @@
               "rechts": "Partnerarbeit"
             },
             {
-              "links": "Ein Schüler präsentiert sein Ergebnis an der Tafel, die Klasse korrektiert gemeinsam.",
+              "links": "Ein Schüler präsentiert sein Ergebnis an der Tafel, die Klasse korrigiert gemeinsam.",
               "rechts": "Präsentation und Feedback"
             },
             {
@@ -20209,13 +20192,13 @@
         },
         {
           "typ": "rechnen",
-          "frage": "Eine Abschlussprüfung hat drei Teile: Schriftlich (120 Minuten), praktisch (90 Minuten), und Presentation eines Projekts (30 Minuten Vorbereitung, 10 Minuten Präsentation). Die Gewichtung ist: Schriftlich 40 %, Praktisch 50 %, Projekt 10 %. Ein Prüfling erreicht Schriftlich 65 Punkte (von 100), Praktisch 72 Punkte, Projekt 55 Punkte. Wie ist die Gesamtnote?",
+          "frage": "Eine Abschlussprüfung hat drei Teile: Schriftlich (120 Minuten), praktisch (90 Minuten), und Präsentation eines Projekts (30 Minuten Vorbereitung, 10 Minuten Präsentation). Die Gewichtung ist: Schriftlich 40 %, Praktisch 50 %, Projekt 10 %. Ein Prüfling erreicht Schriftlich 65 Punkte (von 100), Praktisch 72 Punkte, Projekt 55 Punkte. Wie ist die Gesamtnote?",
           "hinweis": "Gewichtung: 0,4 · 65 + 0,5 · 72 + 0,1 · 55.",
           "felder": [
             {
               "label": "Gesamtnote",
               "einheit": "Punkte",
-              "loesung": 69.5,
+              "loesung": 67.5,
               "tol": 0.5
             }
           ],
@@ -20261,7 +20244,7 @@
           "titel": "Handwerk ist nicht mehr analog",
           "absaetze": [
             "Ein Elektroinstallateur braucht heute nicht nur Schaltpläne auf Papier, sondern auch CAD-Software. Ein Friseur nutzt Farb-Mischer-Apps. Ein Koch kalkuliert Nährstoffe mit Datenbank-Tools. Die Ausbildung muss sich anpassen.",
-            "Gleichzeitig bleibt das Handwerk hand-wörtlich: die Feinmotorik, das Material-Verständnis, die Erfahrung können nicht nur virtuell gelernt werden. Blended Learning (halb digital, halb vor Ort) wird zum Standard."
+            "Gleichzeitig bleibt das Handwerk wörtlich: die Feinmotorik, das Material-Verständnis, die Erfahrung können nicht nur virtuell gelernt werden. Blended Learning (halb digital, halb vor Ort) wird zum Standard."
           ]
         },
         {
@@ -20274,19 +20257,19 @@
           "items": [
             {
               "t": "Wie man eine CNC-Maschine bedient: Software verstehen, Code lesen.",
-              "k": 0
+              "k": 1
             },
             {
               "t": "Wie man Holz richtig zuspricht: Kraft, Winkel, Material-Verhalten spüren.",
               "k": 1
             },
             {
-              "t": "Wie man ein Video eines Komplexen Prozesses dreht und dokumentiert.",
+              "t": "Wie man ein Video eines komplexen Prozesses dreht und dokumentiert.",
               "k": 0
             },
             {
               "t": "Wie man Messungen durchführt und fehlerfrei dokumentiert.",
-              "k": 0
+              "k": 1
             },
             {
               "t": "Wie man mit Frust umgeht, wenn etwas schiefgeht (Resilienz im Handwerk).",
@@ -20335,9 +20318,9 @@
     "titel": "Alltag im ersten Studienjahr",
     "beispiel": "Beispiel: TU Dresden, Master Wirtschaftspädagogik (2026). Das ist ein reines Pädagogik-Masterstudium für Berufsschullehrer, Ausbildungsmanager und Organisations-Entwickler. Regelstudienzeit vier Semester, 120 Leistungspunkte, etwa 35 Stunden pro Woche.",
     "punkte": [
-      "Im 1. Semester stehen Einführung in die Wirtschaftspädagogik, Didaktik berufsberuflicher Lehr-Lernprozesse, Handwerk und Handelsberufe, Psychologie des Lernens.",
+      "Im 1. Semester stehen Einführung in die Wirtschaftspädagogik, Didaktik beruflicher Lehr-Lernprozesse, Handwerk und Handelsberufe, Psychologie des Lernens.",
       "Ein Praxis-Semester in einem Betrieb oder einer Schule ist Teil des Plans.",
-      "Typische Orte: Berufsschulen, Betriebe (Ausbildungsabteilung), Verbände, Bildungsträgern, Hochschulen.",
+      "Typische Orte: Berufsschulen, Betriebe (Ausbildungsabteilung), Verbände, Bildungsträger, Hochschulen.",
       "Der Master führt zu Lehramt an Berufsschulen (mit Referendariat) oder zu Positionen in Ausbildungsmanagement und Organisations-Entwicklung.",
       "Das Fach hat rund 5.312 Studierende, etwa 62 % Frauen und 5 % Ausländer (Statistisches Bundesamt, Wintersemester 2025/26)."
     ],
@@ -21075,7 +21058,7 @@
     "punkte": [
       "Zahnformeln und Zahnzahlen auswendig kennen: FDI und Palmers.",
       "Parodontale Indizes verstehen: Wie misst man Zahnfleischentzündung?",
-      "Lochtiefe und Flächen bei Karies berechnen.",
+      "Den DMFT-Index bei Karies berechnen.",
       "Eine Behandlungsplanung machen: Was muss zuerst, was später?",
       "Ethik und Angst: Wie spricht man mit einer zahnängstlichen Person?"
     ],
@@ -21368,7 +21351,7 @@
             {
               "label": "Halbtage mindestens",
               "einheit": "",
-              "loesung": 2,
+              "loesung": 1,
               "tol": 0
             },
             {
@@ -21378,11 +21361,11 @@
               "tol": 0
             }
           ],
-          "erklaerung": "5,75 Stunden passen knapp in 7 Stunden. Aber: Gingivitis muss zuerst (Halbtag 1), dann Füllungen (Halbtag 1 oder 2), Brücke-Probe am Ende (Halbtag 2)."
+          "erklaerung": "5,75 Stunden passen in einen Halbtag von 7 Stunden. Die Reihenfolge ist trotzdem wichtig: zuerst die Gingivitis-Behandlung, dann die Füllungen, zuletzt die Brücken-Probe."
         },
         {
           "typ": "wahl",
-          "frage": "Eine Patientin sagt: ‚Mein oberer Schneidezahn ist dunkelgrau und ästhetisch hässlich. Kann der komme weg?' Ein Zahnarzt prüft den Zahn und stellt fest: Er ist noch stabil, nicht kariös, Nerv ist tot aber nicht entzündet. Wie sollte der Zahnarzt reagieren?",
+          "frage": "Eine Patientin sagt: ‚Mein oberer Schneidezahn ist dunkelgrau und ästhetisch hässlich. Kann der weg?' Ein Zahnarzt prüft den Zahn und stellt fest: Er ist noch stabil, nicht kariös, Nerv ist tot aber nicht entzündet. Wie sollte der Zahnarzt reagieren?",
           "optionen": [
             {
               "t": "Der Zahnarzt sollte eine Zahnbleichung oder Verblendung anbieten, nicht extrahieren, wenn der Zahn noch funktionell ist.",
@@ -21419,8 +21402,8 @@
           "typ": "text",
           "titel": "Viele Menschen fürchten sich",
           "absaetze": [
-            "Etwa 15 % der Patienten haben Zahnangst (Dentalphobie). Sie vermeiden Zahnarzt-Besuche, bis der Schmerz unerträglich ist. Der Zahnarzt muss die Angst ernst nehmen, nicht lachen oder ungeduldig werden. Eine ruhige Stimme, klare Ankündigungen (‚Jetzt kommt der Bohrer') und Pausen helfen.",
-            "Mit angstfreien Patienten zu arbeiten ist einfacher und besser für beide Seiten. Daher ist Kommunikation eine Kernkompetenz."
+            "Etwa 15 % der Patienten haben ausgeprägte Zahnangst; eine krankhafte Dentalphobie ist deutlich seltener. Sie vermeiden Zahnarzt-Besuche, bis der Schmerz unerträglich ist. Der Zahnarzt muss die Angst ernst nehmen, nicht lachen oder ungeduldig werden. Eine ruhige Stimme, klare Ankündigungen (‚Jetzt kommt der Bohrer') und Pausen helfen.",
+            "Mit weniger ängstlichen Patienten zu arbeiten ist einfacher und besser für beide Seiten. Daher ist Kommunikation eine Kernkompetenz."
           ]
         },
         {
@@ -21449,7 +21432,7 @@
             }
           ],
           "hinweis": "Transparenz, Zeit nehmen und Kontrolle dem Patienten geben hilft. Ungeduld und Herabwürdigung der Angst schadet.",
-          "erklaerung": "Frage: Was würde dich bei der Zahnarzt-Besuche beruhigen?"
+          "erklaerung": "Frage: Was würde dich beim Zahnarztbesuch beruhigen?"
         },
         {
           "typ": "wahl",
@@ -21510,11 +21493,11 @@
         "Manche Patienten sind dankbar, manche fordernd, manche ängstlich. Empathie ist nötig."
       ],
       [
-        "Wirtschaftliche Druck.",
+        "Wirtschaftlicher Druck.",
         "Zahnärzte haben eigene Praxen oder arbeiten angestellt; der Druck, Patienten zu gewinnen und Rechnungen zu schreiben, ist groß."
       ],
       [
-        "Es ist handlungsfähig und verdient gut.",
+        "Es ist praktisch und gut planbar.",
         "Zahnärzte können selbstständig arbeiten und haben stabile Einkommen."
       ],
       [
