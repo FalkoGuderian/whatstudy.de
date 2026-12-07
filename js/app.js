@@ -525,6 +525,7 @@
       [T("Studentenausweis"), function () { startZiel = zeigeIch; zeigeStart(); }, '<rect x="2" y="5" width="20" height="14" rx="2.5"/><circle cx="8" cy="10.6" r="2"/><path d="M4.6 16.2c.5-1.9 1.9-2.8 3.4-2.8s2.9.9 3.4 2.8"/><path d="M14 10h5M14 13.4h3.5"/>'],
       [window.LANG === "en" ? "Introduction" : "Einführung", function () { window.Onboarding.wiederholen(zeigeKarte); }, '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/>'],
       [T("Einstellungen"), zeigeEinstellungen, '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/>'],
+      [window.FEEDBACK_TITEL(), function () { window.zeigeFeedback(); }, '<path d="M4 5h16v14H4z"/><path d="M4 6l8 7 8-7"/>'],
       [window.RECHTLICHES_TITEL(), function () { window.zeigeRechtliches(); }, '<path d="M12 3v18M6 21h12M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/>'],
       [T("Testmodus"), zeigeTestmodus, '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/>'],
       [T("App beenden"), beendenFrage, '<path d="M5 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17M3 21h18"/><path d="M16 6l3 1.2V20"/><circle cx="12.5" cy="12.5" r="1" fill="currentColor"/>']
